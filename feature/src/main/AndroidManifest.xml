@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 老白新增页面在这里登记，exported 一律 false（页面只由应用内部启动） -->
+    <application>
+        <activity
+            android:name=".PlaceholderActivity"
+            android:exported="false" />
+    </application>
+</manifest>

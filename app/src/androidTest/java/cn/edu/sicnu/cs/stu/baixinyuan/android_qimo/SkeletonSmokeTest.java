@@ -1,0 +1,95 @@
+package cn.edu.sicnu.cs.stu.baixinyuan.android_qimo;
+
+import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertFalse;
+import static org.junit.Assert.assertNotNull;
+import static org.junit.Assert.assertTrue;
+import static org.junit.Assert.fail;
+
+import android.content.Context;
+
+import androidx.test.ext.junit.runners.AndroidJUnit4;
+import androidx.test.platform.app.InstrumentationRegistry;
+
+import org.junit.Before;
+import org.junit.Test;
+import org.junit.runner.RunWith;
+
+import cn.edu.sicnu.cs.stu.baixinyuan.cet4.bank.BankProvider;
+import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.ContractException;
+import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.api.StudyFacade;
+import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.BankReport;
+import cn.edu.sicnu.cs.stu.baixinyuan.cet4.feature.FeatureHost;
+import cn.edu.sicnu.cs.stu.baixinyuan.cet4.store.StoreProvider;
+
+/**
+ * 骨架连通性测试：只验证「装配 + 契约 + 空实现」这条骨架是通的，
+ * 不验证任何业务逻辑（业务由三个模块各自实现后再加自己的测试）。
+ *
+ * <p>三个模块都实现完之后，这个测试应当继续通过；如果它红了，说明有人动了契约或装配。
+ */
+@RunWith(AndroidJUnit4.class)
+public class SkeletonSmokeTest {
+
+    private Context ctx;
+
+    @Before
+    public void setUp() {
+        ctx = InstrumentationRegistry.getInstrumentation().getTargetContext();
+    }
+
+    @Test
+    public void assemblyIsWired() {
+        assertTrue("Cet4App 应已装配 FeatureHost", FeatureHost.installed());
+
+        StudyFacade facade = FeatureHost.facade();
+        assertNotNull(facade);
+
+        // 未登录态：userId 应为 0，且不抛异常
+        assertEquals(0L, facade.currentUserId());
+    }
+
+    @Test
+    public void contractLayersAreReachable() {
+        assertNotNull("BankApi 应能从 BankProvider 拿到", BankProvider.get(ctx));
+        assertNotNull("StoreApi 应能从 StoreProvider 拿到", StoreProvider.get(ctx));
+    }
+
+    @Test
+    public void bankReadPathDoesNotCrash() {
+        BankReport report = BankProvider.get(ctx).validate();
+        assertNotNull(report);
+        // 空实现阶段题库一定没就绪；接入真实题库后这里会变 true
+        assertFalse("题库尚未接入时应为 false", report.ok);
+        assertNotNull(report.problems);
+        assertTrue("应给出未接入的原因", !report.problems.isEmpty());
+
+        // 读接口在空实现下返回空集合，不抛异常（前端据此显示空态）
+        assertNotNull(BankProvider.get(ctx).readQuestions());
+        assertNotNull(BankProvider.get(ctx).listenGroups(0));
+        assertNotNull(BankProvider.get(ctx).audioRelativePaths());
+    }
+
+    @Test
+    public void storeWritePathFailsSafely() {
+        // 未实现时写操作必须抛契约异常，而不是 NullPointerException
+        try {
+            StoreProvider.get(ctx).register("tester01", "123456");
+            fail("空实现不应注册成功");
+        } catch (ContractException e) {
+            assertEquals(ContractException.INTERNAL, e.code);
+            assertNotNull(e.getMessage());
+        }
+    }
+
+    @Test
+    public void unloggedSubmitIsRejected() {
+        StudyFacade facade = FeatureHost.facade();
+        try {
+            facade.stats();
+            fail("未登录时不应拿到统计");
+        } catch (ContractException e) {
+            assertEquals(ContractException.NOT_LOGGED_IN, e.code);
+        }
+    }
+}
