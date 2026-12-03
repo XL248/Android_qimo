@@ -19,6 +19,7 @@ import cn.edu.sicnu.cs.stu.baixinyuan.cet4.bank.BankProvider;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.ContractException;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.api.StudyFacade;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.BankReport;
+import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.UserProfile;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.feature.FeatureHost;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.store.StoreProvider;
 
@@ -72,14 +73,15 @@ public class SkeletonSmokeTest {
 
     @Test
     public void storeWritePathFailsSafely() {
-        // 未实现时写操作必须抛契约异常，而不是 NullPointerException
-        try {
-            StoreProvider.get(ctx).register("tester01", "123456");
-            fail("空实现不应注册成功");
-        } catch (ContractException e) {
-            assertEquals(ContractException.INTERNAL, e.code);
-            assertNotNull(e.getMessage());
-        }
+        // 骨架阶段这里是「空实现必须抛 INTERNAL」；:data:store 落地之后，
+        // 这里改成验真实注册链路能通 —— 冒烟测试的职责是「装配是通的」，
+        // 业务细节由 data/store 自己的 StoreApiTest 覆盖。
+        String name = "tester" + (System.currentTimeMillis() % 100000000L);
+        UserProfile profile = StoreProvider.get(ctx).register(name, "123456");
+        assertNotNull(profile);
+        assertTrue(profile.userId > 0);
+        assertEquals(name, profile.username);
+        assertEquals(0, profile.totalScore);
     }
 
     @Test

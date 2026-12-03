@@ -20,7 +20,7 @@ public final class StoreProvider {
         if (instance == null) {
             synchronized (StoreProvider.class) {
                 if (instance == null) {
-                    instance = new StubStoreRepository(context.getApplicationContext());
+                    instance = new SqliteStoreRepository(context.getApplicationContext());
                 }
             }
         }
