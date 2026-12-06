@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "1.0",
+  "groupId": "DEMO-P1-01",
+  "mode": "listen",
+  "type": "passage",
+  "source": {
+    "exam": "CET4",
+    "year": 2024,
+    "month": 12,
+    "paper": 1,
+    "part": "B",
+    "title": "Passage One",
+    "isDemo": true,
+    "copyrightNote": "示例语料，仅用于前后端联调与自测；正式提交须替换为真题音频与原文，并在 source 中保留真实出处。"
+  },
+  "audio": {
+    "file": "DEMO-P1-01/full.mp3",
+    "durationMs": 30070,
+    "sampleRate": 44100,
+    "channels": 1
+  },
+  "scoring": {
+    "full": 3,
+    "intensive": 4
+  },
+  "sentences": [
+    {
+      "no": 1,
+      "text": "The university library will extend its opening hours during the final exam weeks.",
+      "zh": "大学图书馆将在期末考试周延长开放时间。",
+      "audio": "s01.mp3",
+      "startMs": 0,
+      "endMs": 6080,
+      "questionId": null
+    },
+    {
+      "no": 2,
+      "text": "From next Monday, the reading rooms will stay open until midnight on weekdays.",
+      "zh": "从下周一起，阅览室在工作日将开放到午夜。",
+      "audio": "s02.mp3",
+      "startMs": 7220,
+      "endMs": 13020,
+      "questionId": null
+    },
+    {
+      "no": 3,
+      "text": "Students who need a quiet place for group discussion can book the small meeting rooms online.",
+      "zh": "需要安静场所进行小组讨论的学生可以在线预约小会议室。",
+      "audio": "s03.mp3",
+      "startMs": 14360,
+      "endMs": 20700,
+      "questionId": null
+    },
+    {
+      "no": 4,
+      "text": "The library also reminds students to bring their student cards, because the entrance will check them after ten.",
+      "zh": "图书馆还提醒学生携带学生证，因为十点之后入口会进行检查。",
+      "audio": "s04.mp3",
+      "startMs": 21900,
+      "endMs": 30070,
+      "questionId": "I1"
+    }
+  ],
+  "questions": [
+    {
+      "id": "F1",
+      "mode": "full",
+      "no": 1,
+      "points": 3,
+      "stem": "Why will the library extend its opening hours?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To host a book fair."
+        },
+        {
+          "key": "B",
+          "text": "To serve students during final exams."
+        },
+        {
+          "key": "C",
+          "text": "To repair the reading rooms."
+        },
+        {
+          "key": "D",
+          "text": "To welcome new students."
+        }
+      ],
+      "answer": "B",
+      "answerText": "during the final exam weeks",
+      "clip": {
+        "startMs": 0,
+        "endMs": 6080
+      },
+      "analysis": "首句直接给出原因“during the final exam weeks”，选 B。A、C、D 在整段中均未出现，属于无关项。"
+    },
+    {
+      "id": "F2",
+      "mode": "full",
+      "no": 2,
+      "points": 3,
+      "stem": "How can students get a small meeting room for group discussion?",
+      "options": [
+        {
+          "key": "A",
+          "text": "By asking the librarian in person."
+        },
+        {
+          "key": "B",
+          "text": "By calling the library office."
+        },
+        {
+          "key": "C",
+          "text": "By booking it online."
+        },
+        {
+          "key": "D",
+          "text": "By writing an email to the teacher."
+        }
+      ],
+      "answer": "C",
+      "answerText": "can book the small meeting rooms online",
+      "clip": {
+        "startMs": 14360,
+        "endMs": 20700
+      },
+      "analysis": "第 3 句说“can book the small meeting rooms online”，关键词 book 与 online 同时出现才选 C。A、B、D 都是常见的办事方式，但本段没有提到。"
+    },
+    {
+      "id": "I1",
+      "mode": "intensive",
+      "sentenceNo": 4,
+      "points": 4,
+      "stem": "What will be checked at the entrance after ten?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Student cards."
+        },
+        {
+          "key": "B",
+          "text": "Book bags."
+        },
+        {
+          "key": "C",
+          "text": "Meeting room keys."
+        },
+        {
+          "key": "D",
+          "text": "Exam papers."
+        }
+      ],
+      "answer": "A",
+      "answerText": "bring their student cards, because the entrance will check them after ten",
+      "analysis": "答案对应第 4 句音频\n本句的 because 后面是原因，them 指代前面的 student cards，构成“入口检查学生证”的完整意思。B 是本句没有的干扰；C 属于上一句的会议室；D 只借了 exam 的语境，属于联想干扰。"
+    }
+  ],
+  "transcript": {
+    "en": "The university library will extend its opening hours during the final exam weeks. From next Monday, the reading rooms will stay open until midnight on weekdays. Students who need a quiet place for group discussion can book the small meeting rooms online. The library also reminds students to bring their student cards, because the entrance will check them after ten.",
+    "zh": "大学图书馆将在期末考试周延长开放时间。从下周一起，阅览室在工作日将开放到午夜。需要安静场所进行小组讨论的学生可以在线预约小会议室。图书馆还提醒学生携带学生证，因为十点之后入口会进行检查。"
+  },
+  "meta": {
+    "createdAt": "2026-12-06",
+    "author": "王浩燃",
+    "reviewedBy": "",
+    "audioStatus": "ready",
+    "note": "示例音频由 TTS 合成，仅用于前后端联调；正式提交须替换为真题音频与原文。"
+  }
+}

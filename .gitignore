@@ -18,3 +18,8 @@ local.properties
 # 各模块构建产物
 **/build/
 **/.cxx/
+
+# 本地工具二进制（100MB ffmpeg，不入库）
+tools/bin/*.exe
+tools/_dl/
+*.wav
