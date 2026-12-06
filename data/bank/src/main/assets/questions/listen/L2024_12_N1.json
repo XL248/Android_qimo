@@ -1,0 +1,117 @@
+{
+  "group_id": "L2024_12_N1",
+  "type": 1,
+  "source": "2024年12月 第一套 News Report One（示例语料，TTS 合成）",
+  "audio_path": "audio/L2024_12_N1/full.mp3",
+  "duration_ms": 43830,
+  "script_en": "The city metro will run until half past twelve on Friday and Saturday nights starting next month. The transport authority says the change is aimed at people who work late in the city center. During the trial, trains will arrive every ten minutes instead of every six. Passengers with monthly cards will not pay extra for the later service. The authority will review the number of passengers in March and decide whether to keep the service. Local business groups have welcomed the plan, saying it will help restaurants and shops near the stations.",
+  "script_cn": "从下个月起，本市地铁在周五和周六夜间将运营至十二点半。交通部门表示，这一调整主要面向在市中心工作到很晚的人群。试运行期间，列车每十分钟一班，而不是此前的六分钟。持月卡的乘客不需要为延长时段的服务额外付费。交通部门将在三月评估客流量，再决定是否保留这项服务。当地商会对此表示欢迎，认为这将带动车站周边的餐馆和商铺。",
+  "questions": [
+    {
+      "q_id": "L2024_12_N1_Q1",
+      "order_no": 1,
+      "question_en": "How late will the metro run on Friday and Saturday nights?",
+      "option_a": "Until 11:30 p.m.",
+      "option_b": "Until 12:30 a.m.",
+      "option_c": "Until 1:00 a.m.",
+      "option_d": "All through the night.",
+      "correct_ans": "B",
+      "analysis": "首句说 until half past twelve，即十二点半，选 B。A 只说 11:30，C 说 1:00，D 说整夜，都是把时间往前或往后挪的干扰项。",
+      "audio_start_ms": 0,
+      "audio_end_ms": 7240,
+      "sentence_ref": 0
+    },
+    {
+      "q_id": "L2024_12_N1_Q2",
+      "order_no": 2,
+      "question_en": "What do passengers with monthly cards need to do for the later service?",
+      "option_a": "Pay an extra fee at the gate.",
+      "option_b": "Book a seat in advance.",
+      "option_c": "Nothing, they pay no more.",
+      "option_d": "Exchange their cards for new ones.",
+      "correct_ans": "C",
+      "analysis": "第 4 句明确说 will not pay extra，也就是不用额外付费、不需要做任何事，选 C。A 与原文相反；B、D 都是通勤场景里常见的做法，但本段没有提到。",
+      "audio_start_ms": 22500,
+      "audio_end_ms": 27280,
+      "sentence_ref": 0
+    },
+    {
+      "q_id": "L2024_12_N1_Q3",
+      "order_no": 3,
+      "question_en": "When will the authority review the number of passengers?",
+      "option_a": "In January.",
+      "option_b": "In February.",
+      "option_c": "In March.",
+      "option_d": "In June.",
+      "correct_ans": "C",
+      "analysis": "第 5 句的 in March 就是评估时间，选 C。其余三个月份原文都没有出现，属于纯时间干扰。",
+      "audio_start_ms": 28440,
+      "audio_end_ms": 35160,
+      "sentence_ref": 0
+    },
+    {
+      "q_id": "L2024_12_N1_f1",
+      "order_no": 4,
+      "question_en": "What do local business groups think of the plan?",
+      "option_a": "They think it costs too much.",
+      "option_b": "They worry about the noise at night.",
+      "option_c": "They welcome it.",
+      "option_d": "They want it put off.",
+      "correct_ans": "C",
+      "analysis": "答案对应第 6 句音频\n本句谓语是 have welcomed the plan，态度是明确支持的 welcome，选 C。saying 后面是理由（带动餐馆和商铺），而不是顾虑；A、B、D 分别借了花费、夜间、推迟的常见新闻设问，但本句没有。",
+      "audio_start_ms": 36440,
+      "audio_end_ms": 43830,
+      "sentence_ref": 6
+    }
+  ],
+  "sentences": [
+    {
+      "order_no": 1,
+      "audio_path": "audio/L2024_12_N1/s01.mp3",
+      "duration_ms": 7390,
+      "en_text": "The city metro will run until half past twelve on Friday and Saturday nights starting next month.",
+      "cn_text": "从下个月起，本市地铁在周五和周六夜间将运营至十二点半。",
+      "has_question": 0
+    },
+    {
+      "order_no": 2,
+      "audio_path": "audio/L2024_12_N1/s02.mp3",
+      "duration_ms": 6800,
+      "en_text": "The transport authority says the change is aimed at people who work late in the city center.",
+      "cn_text": "交通部门表示，这一调整主要面向在市中心工作到很晚的人群。",
+      "has_question": 0
+    },
+    {
+      "order_no": 3,
+      "audio_path": "audio/L2024_12_N1/s03.mp3",
+      "duration_ms": 5700,
+      "en_text": "During the trial, trains will arrive every ten minutes instead of every six.",
+      "cn_text": "试运行期间，列车每十分钟一班，而不是此前的六分钟。",
+      "has_question": 0
+    },
+    {
+      "order_no": 4,
+      "audio_path": "audio/L2024_12_N1/s04.mp3",
+      "duration_ms": 5080,
+      "en_text": "Passengers with monthly cards will not pay extra for the later service.",
+      "cn_text": "持月卡的乘客不需要为延长时段的服务额外付费。",
+      "has_question": 0
+    },
+    {
+      "order_no": 5,
+      "audio_path": "audio/L2024_12_N1/s05.mp3",
+      "duration_ms": 7020,
+      "en_text": "The authority will review the number of passengers in March and decide whether to keep the service.",
+      "cn_text": "交通部门将在三月评估客流量，再决定是否保留这项服务。",
+      "has_question": 0
+    },
+    {
+      "order_no": 6,
+      "audio_path": "audio/L2024_12_N1/s06.mp3",
+      "duration_ms": 7540,
+      "en_text": "Local business groups have welcomed the plan, saying it will help restaurants and shops near the stations.",
+      "cn_text": "当地商会对此表示欢迎，认为这将带动车站周边的餐馆和商铺。",
+      "has_question": 1
+    }
+  ]
+}

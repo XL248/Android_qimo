@@ -1,0 +1,32 @@
+{
+ "labor": {
+  "phonetic": "/ˈleɪbər/",
+  "pos": "n.",
+  "meaning": "劳动"
+ },
+ "launch": {
+  "phonetic": "/lɔːntʃ/",
+  "pos": "v.",
+  "meaning": "发起；推出"
+ },
+ "legal": {
+  "phonetic": "/ˈliːɡl/",
+  "pos": "adj.",
+  "meaning": "合法的"
+ },
+ "limit": {
+  "phonetic": "/ˈlɪmɪt/",
+  "pos": "n.",
+  "meaning": "限制"
+ },
+ "likely": {
+  "phonetic": "/ˈlaɪkli/",
+  "pos": "adj.",
+  "meaning": "可能的"
+ },
+ "located": {
+  "phonetic": "/ˈloʊkeɪtɪd/",
+  "pos": "adj.",
+  "meaning": "位于某处的"
+ }
+}

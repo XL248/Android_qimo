@@ -1,0 +1,177 @@
+{
+ "campus": {
+  "phonetic": "/ˈkæmpəs/",
+  "pos": "n.",
+  "meaning": "校园"
+ },
+ "capable": {
+  "phonetic": "/ˈkeɪpəbl/",
+  "pos": "adj.",
+  "meaning": "有能力的"
+ },
+ "capacity": {
+  "phonetic": "/kəˈpæsəti/",
+  "pos": "n.",
+  "meaning": "容量；能力"
+ },
+ "career": {
+  "phonetic": "/kəˈrɪr/",
+  "pos": "n.",
+  "meaning": "职业"
+ },
+ "category": {
+  "phonetic": "/ˈkætəɡɔːri/",
+  "pos": "n.",
+  "meaning": "类别"
+ },
+ "challenge": {
+  "phonetic": "/ˈtʃælɪndʒ/",
+  "pos": "n.",
+  "meaning": "挑战"
+ },
+ "character": {
+  "phonetic": "/ˈkærəktər/",
+  "pos": "n.",
+  "meaning": "性格；人物"
+ },
+ "circumstance": {
+  "phonetic": "/ˈsɜːrkəmstæns/",
+  "pos": "n.",
+  "meaning": "情况"
+ },
+ "civil": {
+  "phonetic": "/ˈsɪvl/",
+  "pos": "adj.",
+  "meaning": "公民的；民事的"
+ },
+ "claim": {
+  "phonetic": "/kleɪm/",
+  "pos": "v.",
+  "meaning": "声称；索赔"
+ },
+ "classify": {
+  "phonetic": "/ˈklæsɪfaɪ/",
+  "pos": "v.",
+  "meaning": "分类"
+ },
+ "client": {
+  "phonetic": "/ˈklaɪənt/",
+  "pos": "n.",
+  "meaning": "客户"
+ },
+ "colleague": {
+  "phonetic": "/ˈkɑːliːɡ/",
+  "pos": "n.",
+  "meaning": "同事"
+ },
+ "commit": {
+  "phonetic": "/kəˈmɪt/",
+  "pos": "v.",
+  "meaning": "承诺；犯错误"
+ },
+ "community": {
+  "phonetic": "/kəˈmjuːnəti/",
+  "pos": "n.",
+  "meaning": "社区"
+ },
+ "compete": {
+  "phonetic": "/kəmˈpiːt/",
+  "pos": "v.",
+  "meaning": "竞争"
+ },
+ "complex": {
+  "phonetic": "/kəmˈpleks/",
+  "pos": "adj.",
+  "meaning": "复杂的"
+ },
+ "concept": {
+  "phonetic": "/ˈkɑːnsept/",
+  "pos": "n.",
+  "meaning": "概念"
+ },
+ "conclude": {
+  "phonetic": "/kənˈkluːd/",
+  "pos": "v.",
+  "meaning": "得出结论"
+ },
+ "conduct": {
+  "phonetic": "/kənˈdʌkt/",
+  "pos": "v.",
+  "meaning": "进行；实施"
+ },
+ "confidence": {
+  "phonetic": "/ˈkɑːnfɪdəns/",
+  "pos": "n.",
+  "meaning": "信心"
+ },
+ "confirm": {
+  "phonetic": "/kənˈfɜːrm/",
+  "pos": "v.",
+  "meaning": "确认"
+ },
+ "conflict": {
+  "phonetic": "/ˈkɑːnflɪkt/",
+  "pos": "n.",
+  "meaning": "冲突"
+ },
+ "consider": {
+  "phonetic": "/kənˈsɪdər/",
+  "pos": "v.",
+  "meaning": "考虑"
+ },
+ "consist": {
+  "phonetic": "/kənˈsɪst/",
+  "pos": "v.",
+  "meaning": "由…组成"
+ },
+ "constant": {
+  "phonetic": "/ˈkɑːnstənt/",
+  "pos": "adj.",
+  "meaning": "持续的"
+ },
+ "consume": {
+  "phonetic": "/kənˈsuːm/",
+  "pos": "v.",
+  "meaning": "消耗"
+ },
+ "contain": {
+  "phonetic": "/kənˈteɪn/",
+  "pos": "v.",
+  "meaning": "包含"
+ },
+ "context": {
+  "phonetic": "/ˈkɑːntekst/",
+  "pos": "n.",
+  "meaning": "语境；背景"
+ },
+ "contribute": {
+  "phonetic": "/kənˈtrɪbjuːt/",
+  "pos": "v.",
+  "meaning": "贡献；促成"
+ },
+ "convince": {
+  "phonetic": "/kənˈvɪns/",
+  "pos": "v.",
+  "meaning": "使确信"
+ },
+ "cooperate": {
+  "phonetic": "/koʊˈɑːpəreɪt/",
+  "pos": "v.",
+  "meaning": "合作"
+ },
+ "crucial": {
+  "phonetic": "/ˈkruːʃl/",
+  "pos": "adj.",
+  "meaning": "关键的"
+ },
+ "currency": {
+  "phonetic": "/ˈkɜːrənsi/",
+  "pos": "n.",
+  "meaning": "货币"
+ },
+ "cycle": {
+  "phonetic": "/ˈsaɪkl/",
+  "pos": "n.",
+  "meaning": "循环"
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "objective": {
+  "phonetic": "/əbˈdʒektɪv/",
+  "pos": "n.",
+  "meaning": "目标"
+ },
+ "obtain": {
+  "phonetic": "/əbˈteɪn/",
+  "pos": "v.",
+  "meaning": "获得"
+ },
+ "obvious": {
+  "phonetic": "/ˈɑːbviəs/",
+  "pos": "adj.",
+  "meaning": "明显的"
+ },
+ "occupy": {
+  "phonetic": "/ˈɑːkjupaɪ/",
+  "pos": "v.",
+  "meaning": "占据"
+ },
+ "occur": {
+  "phonetic": "/əˈkɜːr/",
+  "pos": "v.",
+  "meaning": "发生"
+ },
+ "offer": {
+  "phonetic": "/ˈɔːfər/",
+  "pos": "v.",
+  "meaning": "提供"
+ },
+ "operate": {
+  "phonetic": "/ˈɑːpəreɪt/",
+  "pos": "v.",
+  "meaning": "操作；运营"
+ },
+ "opportunity": {
+  "phonetic": "/ˌɑːpərˈtuːnəti/",
+  "pos": "n.",
+  "meaning": "机会"
+ },
+ "oppose": {
+  "phonetic": "/əˈpoʊz/",
+  "pos": "v.",
+  "meaning": "反对"
+ },
+ "option": {
+  "phonetic": "/ˈɑːpʃn/",
+  "pos": "n.",
+  "meaning": "选项"
+ },
+ "organize": {
+  "phonetic": "/ˈɔːrɡənaɪz/",
+  "pos": "v.",
+  "meaning": "组织"
+ },
+ "origin": {
+  "phonetic": "/ˈɔːrɪdʒɪn/",
+  "pos": "n.",
+  "meaning": "起源"
+ }
+}

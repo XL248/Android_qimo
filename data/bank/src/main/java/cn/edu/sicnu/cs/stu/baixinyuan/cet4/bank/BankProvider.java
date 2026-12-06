@@ -19,7 +19,8 @@ public final class BankProvider {
         if (instance == null) {
             synchronized (BankProvider.class) {
                 if (instance == null) {
-                    instance = new StubBankRepository(context.getApplicationContext());
+                    // 题库已接入，走 assets 实现；StubBankRepository 保留作对照，不再使用。
+                    instance = new AssetBankRepository(context.getApplicationContext());
                 }
             }
         }

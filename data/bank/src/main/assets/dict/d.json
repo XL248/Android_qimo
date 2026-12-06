@@ -1,0 +1,112 @@
+{
+ "decline": {
+  "phonetic": "/dɪˈklaɪn/",
+  "pos": "v.",
+  "meaning": "下降；拒绝"
+ },
+ "damage": {
+  "phonetic": "/ˈdæmɪdʒ/",
+  "pos": "n.",
+  "meaning": "损害"
+ },
+ "debate": {
+  "phonetic": "/dɪˈbeɪt/",
+  "pos": "n.",
+  "meaning": "辩论"
+ },
+ "decade": {
+  "phonetic": "/ˈdekeɪd/",
+  "pos": "n.",
+  "meaning": "十年"
+ },
+ "decrease": {
+  "phonetic": "/dɪˈkriːs/",
+  "pos": "v.",
+  "meaning": "减少"
+ },
+ "dedicate": {
+  "phonetic": "/ˈdedɪkeɪt/",
+  "pos": "v.",
+  "meaning": "致力于"
+ },
+ "defend": {
+  "phonetic": "/dɪˈfend/",
+  "pos": "v.",
+  "meaning": "防御；辩护"
+ },
+ "deliver": {
+  "phonetic": "/dɪˈlɪvər/",
+  "pos": "v.",
+  "meaning": "递送；发表"
+ },
+ "demand": {
+  "phonetic": "/dɪˈmænd/",
+  "pos": "n.",
+  "meaning": "需求"
+ },
+ "demonstrate": {
+  "phonetic": "/ˈdemənstreɪt/",
+  "pos": "v.",
+  "meaning": "证明；演示"
+ },
+ "deny": {
+  "phonetic": "/dɪˈnaɪ/",
+  "pos": "v.",
+  "meaning": "否认"
+ },
+ "depend": {
+  "phonetic": "/dɪˈpend/",
+  "pos": "v.",
+  "meaning": "依赖"
+ },
+ "design": {
+  "phonetic": "/dɪˈzaɪn/",
+  "pos": "n.",
+  "meaning": "设计"
+ },
+ "despite": {
+  "phonetic": "/dɪˈspaɪt/",
+  "pos": "prep.",
+  "meaning": "尽管"
+ },
+ "determine": {
+  "phonetic": "/dɪˈtɜːrmɪn/",
+  "pos": "v.",
+  "meaning": "决定；查明"
+ },
+ "device": {
+  "phonetic": "/dɪˈvaɪs/",
+  "pos": "n.",
+  "meaning": "装置"
+ },
+ "digital": {
+  "phonetic": "/ˈdɪdʒɪtl/",
+  "pos": "adj.",
+  "meaning": "数字的"
+ },
+ "discipline": {
+  "phonetic": "/ˈdɪsəplɪn/",
+  "pos": "n.",
+  "meaning": "纪律；学科"
+ },
+ "distinguish": {
+  "phonetic": "/dɪˈstɪŋɡwɪʃ/",
+  "pos": "v.",
+  "meaning": "区分"
+ },
+ "distribute": {
+  "phonetic": "/dɪˈstrɪbjuːt/",
+  "pos": "v.",
+  "meaning": "分配；分发"
+ },
+ "diverse": {
+  "phonetic": "/daɪˈvɜːrs/",
+  "pos": "adj.",
+  "meaning": "多样的"
+ },
+ "domestic": {
+  "phonetic": "/dəˈmestɪk/",
+  "pos": "adj.",
+  "meaning": "国内的；家庭的"
+ }
+}

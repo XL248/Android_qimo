@@ -1,0 +1,127 @@
+{
+ "reliable": {
+  "phonetic": "/rɪˈlaɪəbl/",
+  "pos": "adj.",
+  "meaning": "可靠的"
+ },
+ "range": {
+  "phonetic": "/reɪndʒ/",
+  "pos": "n.",
+  "meaning": "范围"
+ },
+ "reduce": {
+  "phonetic": "/rɪˈduːs/",
+  "pos": "v.",
+  "meaning": "减少"
+ },
+ "reflect": {
+  "phonetic": "/rɪˈflekt/",
+  "pos": "v.",
+  "meaning": "反映；反思"
+ },
+ "reform": {
+  "phonetic": "/rɪˈfɔːrm/",
+  "pos": "n.",
+  "meaning": "改革"
+ },
+ "refuse": {
+  "phonetic": "/rɪˈfjuːz/",
+  "pos": "v.",
+  "meaning": "拒绝"
+ },
+ "regard": {
+  "phonetic": "/rɪˈɡɑːrd/",
+  "pos": "v.",
+  "meaning": "认为"
+ },
+ "region": {
+  "phonetic": "/ˈriːdʒən/",
+  "pos": "n.",
+  "meaning": "地区"
+ },
+ "regulate": {
+  "phonetic": "/ˈreɡjuleɪt/",
+  "pos": "v.",
+  "meaning": "规范；管理"
+ },
+ "reject": {
+  "phonetic": "/rɪˈdʒekt/",
+  "pos": "v.",
+  "meaning": "拒绝"
+ },
+ "relate": {
+  "phonetic": "/rɪˈleɪt/",
+  "pos": "v.",
+  "meaning": "关联"
+ },
+ "release": {
+  "phonetic": "/rɪˈliːs/",
+  "pos": "v.",
+  "meaning": "发布；释放"
+ },
+ "remain": {
+  "phonetic": "/rɪˈmeɪn/",
+  "pos": "v.",
+  "meaning": "保持；剩下"
+ },
+ "remove": {
+  "phonetic": "/rɪˈmuːv/",
+  "pos": "v.",
+  "meaning": "移除"
+ },
+ "require": {
+  "phonetic": "/rɪˈkwaɪər/",
+  "pos": "v.",
+  "meaning": "需要"
+ },
+ "research": {
+  "phonetic": "/rɪˈsɜːrtʃ/",
+  "pos": "n.",
+  "meaning": "研究"
+ },
+ "reserve": {
+  "phonetic": "/rɪˈzɜːrv/",
+  "pos": "v.",
+  "meaning": "预订；保留"
+ },
+ "resolve": {
+  "phonetic": "/rɪˈzɑːlv/",
+  "pos": "v.",
+  "meaning": "解决"
+ },
+ "resource": {
+  "phonetic": "/ˈriːsɔːrs/",
+  "pos": "n.",
+  "meaning": "资源"
+ },
+ "respond": {
+  "phonetic": "/rɪˈspɑːnd/",
+  "pos": "v.",
+  "meaning": "回应"
+ },
+ "restrict": {
+  "phonetic": "/rɪˈstrɪkt/",
+  "pos": "v.",
+  "meaning": "限制"
+ },
+ "reveal": {
+  "phonetic": "/rɪˈviːl/",
+  "pos": "v.",
+  "meaning": "揭示"
+ },
+ "revise": {
+  "phonetic": "/rɪˈvaɪz/",
+  "pos": "v.",
+  "meaning": "修订"
+ },
+ "risk": {
+  "phonetic": "/rɪsk/",
+  "pos": "n.",
+  "meaning": "风险"
+ },
+ "role": {
+  "phonetic": "/roʊl/",
+  "pos": "n.",
+  "meaning": "角色"
+ }
+}

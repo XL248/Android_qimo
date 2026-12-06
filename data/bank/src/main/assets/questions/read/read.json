@@ -1,0 +1,58 @@
+[
+  {
+    "q_id": "read_2024_12_001",
+    "source": "2024年12月 第一套 Passage One（示例语料）",
+    "article_en": "The university has placed two hundred shared bikes around the campus this term. Students unlock a bike with the campus card and pay only one yuan per hour. The service is meant to shorten the walk between the dormitory area and the teaching buildings, which takes about twenty minutes on foot.",
+    "article_cn": "学校本学期在校园内投放了两百辆共享单车。学生用校园卡解锁，每小时只需一元。这项服务是为了缩短宿舍区与教学楼之间的步行距离，那段路步行大约需要二十分钟。",
+    "question_en": "What is the main purpose of the shared bikes on campus?",
+    "option_a": "To replace the campus bus service.",
+    "option_b": "To cut the walking time between dorms and classrooms.",
+    "option_c": "To earn money for the university.",
+    "option_d": "To encourage students to do exercise.",
+    "correct_ans": "B",
+    "analysis": "第二句之后的 The service is meant to shorten the walk between the dormitory area and the teaching buildings 直接说明目的，选 B。A 未提公交；C 一元每小时只是维持成本；D 属于常见联想，原文没有。",
+    "key_sentence": "The service is meant to shorten the walk between the dormitory area and the teaching buildings"
+  },
+  {
+    "q_id": "read_2024_12_002",
+    "source": "2024年12月 第一套 Passage Two（示例语料）",
+    "article_en": "A survey of eight hundred freshmen found that those who slept less than six hours before an exam scored about ten percent lower than those who slept seven to eight hours. The researchers suggest that students stop reviewing new material after midnight and go over what they already know in the morning.",
+    "article_cn": "一项针对八百名大一学生的调查发现，考前睡眠不足六小时的学生，成绩比睡七到八小时的学生低约百分之十。研究者建议学生不要在午夜之后复习新内容，而是在早上回顾已经掌握的部分。",
+    "question_en": "What do the researchers advise students to do before an exam?",
+    "option_a": "Review new material late at night.",
+    "option_b": "Sleep less and study more.",
+    "option_c": "Go over known material in the morning.",
+    "option_d": "Take the exam without any review.",
+    "correct_ans": "C",
+    "analysis": "末句 suggest that students stop reviewing new material after midnight and go over what they already know in the morning，选 C。A 与建议正好相反；B 与调查结论相反；D 过度推断。",
+    "key_sentence": "go over what they already know in the morning"
+  },
+  {
+    "q_id": "read_2024_12_003",
+    "source": "2024年12月 第二套 Passage One（示例语料）",
+    "article_en": "More companies now let employees work from home two days a week. A study of thirty firms shows that output did not fall, but new staff reported feeling isolated because they missed informal conversations in the office. Some managers now hold a short online meeting every morning to keep the team connected.",
+    "article_cn": "越来越多公司允许员工每周有两天在家办公。一项针对三十家公司的研究显示，产出并未下降，但新员工反映感到孤立，因为他们错过了办公室里非正式的交流。一些管理者现在每天早上开一次简短的线上会议来保持团队联系。",
+    "question_en": "What problem did new staff report about working from home?",
+    "option_a": "Their output dropped sharply.",
+    "option_b": "They felt isolated from colleagues.",
+    "option_c": "They had too many online meetings.",
+    "option_d": "They could not finish their tasks.",
+    "correct_ans": "B",
+    "analysis": "new staff reported feeling isolated because they missed informal conversations，选 B。A 与 output did not fall 相反；C 的线上会议是管理者的应对措施，不是员工反映的问题；D 原文未提。",
+    "key_sentence": "new staff reported feeling isolated"
+  },
+  {
+    "q_id": "read_2024_12_004",
+    "source": "2024年12月 第二套 Passage Two（示例语料）",
+    "article_en": "About one third of the food in the school dining hall is thrown away each day. Since last month, students who finish their plate can scan a code and get a small discount on the next meal. The dining hall says the amount of waste has dropped by nearly half in four weeks.",
+    "article_cn": "学校食堂每天约有三分之一的食物被倒掉。从上个月起，吃完盘中食物的学生可以扫码，在下一次用餐时获得小额折扣。食堂表示，四周内浪费量下降了近一半。",
+    "question_en": "How does the dining hall reduce food waste?",
+    "option_a": "By serving smaller portions only.",
+    "option_b": "By raising the price of meals.",
+    "option_c": "By giving a discount to students who clean their plates.",
+    "option_d": "By closing earlier in the evening.",
+    "correct_ans": "C",
+    "analysis": "students who finish their plate can scan a code and get a small discount，选 C。A、B、D 都是常见的减少浪费手段，但本段没有出现。",
+    "key_sentence": "students who finish their plate can scan a code and get a small discount"
+  }
+]

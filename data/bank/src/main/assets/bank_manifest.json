@@ -1,7 +1,62 @@
 {
-  "version": "0.0-stub",
-  "read_files": [],
-  "group_files": [],
-  "dict_shards": [],
-  "audio_files": []
+  "version": "2026.12.06",
+  "read_files": [
+    "questions/read/read.json"
+  ],
+  "group_files": [
+    "questions/listen/L2024_12_N1.json",
+    "questions/listen/L2024_12_C1.json",
+    "questions/listen/L2024_12_P1.json"
+  ],
+  "dict_shards": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "w",
+    "x",
+    "y",
+    "z"
+  ],
+  "audio_files": [
+    "audio/L2024_12_C1/full.mp3",
+    "audio/L2024_12_C1/s01.mp3",
+    "audio/L2024_12_C1/s02.mp3",
+    "audio/L2024_12_C1/s03.mp3",
+    "audio/L2024_12_C1/s04.mp3",
+    "audio/L2024_12_C1/s05.mp3",
+    "audio/L2024_12_C1/s06.mp3",
+    "audio/L2024_12_C1/s07.mp3",
+    "audio/L2024_12_C1/s08.mp3",
+    "audio/L2024_12_N1/full.mp3",
+    "audio/L2024_12_N1/s01.mp3",
+    "audio/L2024_12_N1/s02.mp3",
+    "audio/L2024_12_N1/s03.mp3",
+    "audio/L2024_12_N1/s04.mp3",
+    "audio/L2024_12_N1/s05.mp3",
+    "audio/L2024_12_N1/s06.mp3",
+    "audio/L2024_12_P1/full.mp3",
+    "audio/L2024_12_P1/s01.mp3",
+    "audio/L2024_12_P1/s02.mp3",
+    "audio/L2024_12_P1/s03.mp3",
+    "audio/L2024_12_P1/s04.mp3"
+  ]
 }

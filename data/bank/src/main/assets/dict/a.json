@@ -1,0 +1,247 @@
+{
+ "abandon": {
+  "phonetic": "/əˈbændən/",
+  "pos": "v.",
+  "meaning": "放弃；抛弃"
+ },
+ "ability": {
+  "phonetic": "/əˈbɪləti/",
+  "pos": "n.",
+  "meaning": "能力；才能"
+ },
+ "absorb": {
+  "phonetic": "/əbˈzɔːrb/",
+  "pos": "v.",
+  "meaning": "吸收；吸引"
+ },
+ "academic": {
+  "phonetic": "/ˌækəˈdemɪk/",
+  "pos": "adj.",
+  "meaning": "学术的；学业的"
+ },
+ "access": {
+  "phonetic": "/ˈækses/",
+  "pos": "n.",
+  "meaning": "使用权；通道"
+ },
+ "accompany": {
+  "phonetic": "/əˈkʌmpəni/",
+  "pos": "v.",
+  "meaning": "陪伴；伴随"
+ },
+ "accurate": {
+  "phonetic": "/ˈækjərət/",
+  "pos": "adj.",
+  "meaning": "准确的"
+ },
+ "achieve": {
+  "phonetic": "/əˈtʃiːv/",
+  "pos": "v.",
+  "meaning": "实现；取得"
+ },
+ "acquire": {
+  "phonetic": "/əˈkwaɪər/",
+  "pos": "v.",
+  "meaning": "获得；学到"
+ },
+ "adapt": {
+  "phonetic": "/əˈdæpt/",
+  "pos": "v.",
+  "meaning": "适应；改编"
+ },
+ "adequate": {
+  "phonetic": "/ˈædɪkwət/",
+  "pos": "adj.",
+  "meaning": "足够的"
+ },
+ "adjust": {
+  "phonetic": "/əˈdʒʌst/",
+  "pos": "v.",
+  "meaning": "调整"
+ },
+ "adopt": {
+  "phonetic": "/əˈdɑːpt/",
+  "pos": "v.",
+  "meaning": "采纳；收养"
+ },
+ "advocate": {
+  "phonetic": "/ˈædvəkeɪt/",
+  "pos": "v.",
+  "meaning": "提倡；主张"
+ },
+ "affect": {
+  "phonetic": "/əˈfekt/",
+  "pos": "v.",
+  "meaning": "影响"
+ },
+ "alternative": {
+  "phonetic": "/ɔːlˈtɜːrnətɪv/",
+  "pos": "n.",
+  "meaning": "替代方案"
+ },
+ "analyze": {
+  "phonetic": "/ˈænəlaɪz/",
+  "pos": "v.",
+  "meaning": "分析"
+ },
+ "anxiety": {
+  "phonetic": "/æŋˈzaɪəti/",
+  "pos": "n.",
+  "meaning": "焦虑"
+ },
+ "appreciate": {
+  "phonetic": "/əˈpriːʃieɪt/",
+  "pos": "v.",
+  "meaning": "感激；欣赏"
+ },
+ "approach": {
+  "phonetic": "/əˈproʊtʃ/",
+  "pos": "n.",
+  "meaning": "方法；途径"
+ },
+ "appropriate": {
+  "phonetic": "/əˈproʊpriət/",
+  "pos": "adj.",
+  "meaning": "恰当的"
+ },
+ "assess": {
+  "phonetic": "/əˈses/",
+  "pos": "v.",
+  "meaning": "评估"
+ },
+ "assume": {
+  "phonetic": "/əˈsuːm/",
+  "pos": "v.",
+  "meaning": "假定；承担"
+ },
+ "attach": {
+  "phonetic": "/əˈtætʃ/",
+  "pos": "v.",
+  "meaning": "附上；系上"
+ },
+ "attitude": {
+  "phonetic": "/ˈætɪtuːd/",
+  "pos": "n.",
+  "meaning": "态度"
+ },
+ "available": {
+  "phonetic": "/əˈveɪləbl/",
+  "pos": "adj.",
+  "meaning": "可获得的；有空的"
+ },
+ "abroad": {
+  "phonetic": "/əˈbrɔːd/",
+  "pos": "adv.",
+  "meaning": "在国外"
+ },
+ "accommodate": {
+  "phonetic": "/əˈkɑːmədeɪt/",
+  "pos": "v.",
+  "meaning": "容纳；适应"
+ },
+ "account": {
+  "phonetic": "/əˈkaʊnt/",
+  "pos": "n.",
+  "meaning": "账户；解释"
+ },
+ "acknowledge": {
+  "phonetic": "/əkˈnɑːlɪdʒ/",
+  "pos": "v.",
+  "meaning": "承认"
+ },
+ "admit": {
+  "phonetic": "/ədˈmɪt/",
+  "pos": "v.",
+  "meaning": "承认；准许进入"
+ },
+ "advantage": {
+  "phonetic": "/ədˈvæntɪdʒ/",
+  "pos": "n.",
+  "meaning": "优势"
+ },
+ "advertise": {
+  "phonetic": "/ˈædvərtaɪz/",
+  "pos": "v.",
+  "meaning": "做广告"
+ },
+ "agenda": {
+  "phonetic": "/əˈdʒendə/",
+  "pos": "n.",
+  "meaning": "议程"
+ },
+ "aggressive": {
+  "phonetic": "/əˈɡresɪv/",
+  "pos": "adj.",
+  "meaning": "好斗的；积极进取的"
+ },
+ "alarm": {
+  "phonetic": "/əˈlɑːrm/",
+  "pos": "n.",
+  "meaning": "警报"
+ },
+ "allocate": {
+  "phonetic": "/ˈæləkeɪt/",
+  "pos": "v.",
+  "meaning": "分配"
+ },
+ "ambition": {
+  "phonetic": "/æmˈbɪʃn/",
+  "pos": "n.",
+  "meaning": "雄心"
+ },
+ "amount": {
+  "phonetic": "/əˈmaʊnt/",
+  "pos": "n.",
+  "meaning": "数量"
+ },
+ "annual": {
+  "phonetic": "/ˈænjuəl/",
+  "pos": "adj.",
+  "meaning": "每年的"
+ },
+ "appeal": {
+  "phonetic": "/əˈpiːl/",
+  "pos": "v.",
+  "meaning": "呼吁；吸引"
+ },
+ "appoint": {
+  "phonetic": "/əˈpɔɪnt/",
+  "pos": "v.",
+  "meaning": "任命"
+ },
+ "argue": {
+  "phonetic": "/ˈɑːrɡjuː/",
+  "pos": "v.",
+  "meaning": "争论；主张"
+ },
+ "arrange": {
+  "phonetic": "/əˈreɪndʒ/",
+  "pos": "v.",
+  "meaning": "安排"
+ },
+ "aspect": {
+  "phonetic": "/ˈæspekt/",
+  "pos": "n.",
+  "meaning": "方面"
+ },
+ "assist": {
+  "phonetic": "/əˈsɪst/",
+  "pos": "v.",
+  "meaning": "协助"
+ },
+ "attain": {
+  "phonetic": "/əˈteɪn/",
+  "pos": "v.",
+  "meaning": "达到"
+ },
+ "audience": {
+  "phonetic": "/ˈɔːdiəns/",
+  "pos": "n.",
+  "meaning": "观众；读者"
+ },
+ "authority": {
+  "phonetic": "/əˈθɔːrəti/",
+  "pos": "n.",
+  "meaning": "当局；权威"
+ }
+}

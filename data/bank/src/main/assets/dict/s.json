@@ -1,0 +1,107 @@
+{
+ "schedule": {
+  "phonetic": "/ˈskedʒuːl/",
+  "pos": "n.",
+  "meaning": "时间表；安排"
+ },
+ "strategy": {
+  "phonetic": "/ˈstrætədʒi/",
+  "pos": "n.",
+  "meaning": "策略"
+ },
+ "satisfy": {
+  "phonetic": "/ˈsætɪsfaɪ/",
+  "pos": "v.",
+  "meaning": "使满意"
+ },
+ "scale": {
+  "phonetic": "/skeɪl/",
+  "pos": "n.",
+  "meaning": "规模"
+ },
+ "secure": {
+  "phonetic": "/sɪˈkjʊr/",
+  "pos": "adj.",
+  "meaning": "安全的"
+ },
+ "seek": {
+  "phonetic": "/siːk/",
+  "pos": "v.",
+  "meaning": "寻求"
+ },
+ "select": {
+  "phonetic": "/sɪˈlekt/",
+  "pos": "v.",
+  "meaning": "选择"
+ },
+ "significant": {
+  "phonetic": "/sɪɡˈnɪfɪkənt/",
+  "pos": "adj.",
+  "meaning": "重要的"
+ },
+ "similar": {
+  "phonetic": "/ˈsɪmələr/",
+  "pos": "adj.",
+  "meaning": "相似的"
+ },
+ "solve": {
+  "phonetic": "/sɑːlv/",
+  "pos": "v.",
+  "meaning": "解决"
+ },
+ "source": {
+  "phonetic": "/sɔːrs/",
+  "pos": "n.",
+  "meaning": "来源"
+ },
+ "specific": {
+  "phonetic": "/spəˈsɪfɪk/",
+  "pos": "adj.",
+  "meaning": "具体的"
+ },
+ "standard": {
+  "phonetic": "/ˈstændərd/",
+  "pos": "n.",
+  "meaning": "标准"
+ },
+ "stress": {
+  "phonetic": "/stres/",
+  "pos": "n.",
+  "meaning": "压力；强调"
+ },
+ "structure": {
+  "phonetic": "/ˈstrʌktʃər/",
+  "pos": "n.",
+  "meaning": "结构"
+ },
+ "succeed": {
+  "phonetic": "/səkˈsiːd/",
+  "pos": "v.",
+  "meaning": "成功"
+ },
+ "sufficient": {
+  "phonetic": "/səˈfɪʃnt/",
+  "pos": "adj.",
+  "meaning": "充足的"
+ },
+ "suggest": {
+  "phonetic": "/səɡˈdʒest/",
+  "pos": "v.",
+  "meaning": "建议"
+ },
+ "supply": {
+  "phonetic": "/səˈplaɪ/",
+  "pos": "v.",
+  "meaning": "供应"
+ },
+ "survey": {
+  "phonetic": "/ˈsɜːrveɪ/",
+  "pos": "n.",
+  "meaning": "调查"
+ },
+ "sustain": {
+  "phonetic": "/səˈsteɪn/",
+  "pos": "v.",
+  "meaning": "维持"
+ }
+}

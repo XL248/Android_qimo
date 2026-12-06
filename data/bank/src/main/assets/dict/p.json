@@ -1,0 +1,97 @@
+{
+ "participate": {
+  "phonetic": "/pɑːrˈtɪsɪpeɪt/",
+  "pos": "v.",
+  "meaning": "参与"
+ },
+ "priority": {
+  "phonetic": "/praɪˈɔːrəti/",
+  "pos": "n.",
+  "meaning": "优先事项"
+ },
+ "perceive": {
+  "phonetic": "/pərˈsiːv/",
+  "pos": "v.",
+  "meaning": "察觉"
+ },
+ "perform": {
+  "phonetic": "/pərˈfɔːrm/",
+  "pos": "v.",
+  "meaning": "表现；执行"
+ },
+ "permit": {
+  "phonetic": "/pərˈmɪt/",
+  "pos": "v.",
+  "meaning": "允许"
+ },
+ "perspective": {
+  "phonetic": "/pərˈspektɪv/",
+  "pos": "n.",
+  "meaning": "视角"
+ },
+ "policy": {
+  "phonetic": "/ˈpɑːləsi/",
+  "pos": "n.",
+  "meaning": "政策"
+ },
+ "potential": {
+  "phonetic": "/pəˈtenʃl/",
+  "pos": "adj.",
+  "meaning": "潜在的"
+ },
+ "practical": {
+  "phonetic": "/ˈpræktɪkl/",
+  "pos": "adj.",
+  "meaning": "实际的"
+ },
+ "predict": {
+  "phonetic": "/prɪˈdɪkt/",
+  "pos": "v.",
+  "meaning": "预测"
+ },
+ "prevent": {
+  "phonetic": "/prɪˈvent/",
+  "pos": "v.",
+  "meaning": "阻止"
+ },
+ "principle": {
+  "phonetic": "/ˈprɪnsəpl/",
+  "pos": "n.",
+  "meaning": "原则"
+ },
+ "process": {
+  "phonetic": "/ˈprɑːses/",
+  "pos": "n.",
+  "meaning": "过程"
+ },
+ "profit": {
+  "phonetic": "/ˈprɑːfɪt/",
+  "pos": "n.",
+  "meaning": "利润"
+ },
+ "promote": {
+  "phonetic": "/prəˈmoʊt/",
+  "pos": "v.",
+  "meaning": "促进；晋升"
+ },
+ "propose": {
+  "phonetic": "/prəˈpoʊz/",
+  "pos": "v.",
+  "meaning": "提议"
+ },
+ "provide": {
+  "phonetic": "/prəˈvaɪd/",
+  "pos": "v.",
+  "meaning": "提供"
+ },
+ "purchase": {
+  "phonetic": "/ˈpɜːrtʃəs/",
+  "pos": "v.",
+  "meaning": "购买"
+ },
+ "purpose": {
+  "phonetic": "/ˈpɜːrpəs/",
+  "pos": "n.",
+  "meaning": "目的"
+ }
+}
