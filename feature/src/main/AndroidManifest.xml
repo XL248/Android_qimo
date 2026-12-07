@@ -1,10 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-
-    <!-- 老白新增页面在这里登记，exported 一律 false（页面只由应用内部启动） -->
+    <!-- 页面只给应用内使用，exported 一律 false -->
     <application>
         <activity
-            android:name=".PlaceholderActivity"
+            android:name="cn.edu.sicnu.cs.stu.baixinyuan.cet4.feature.LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="cn.edu.sicnu.cs.stu.baixinyuan.cet4.feature.HomeActivity"
+            android:exported="false" />
+        <activity
+            android:name="cn.edu.sicnu.cs.stu.baixinyuan.cet4.feature.ReadPracticeActivity"
+            android:exported="false" />
+        <activity
+            android:name="cn.edu.sicnu.cs.stu.baixinyuan.cet4.feature.ListenGroupListActivity"
+            android:exported="false" />
+        <activity
+            android:name="cn.edu.sicnu.cs.stu.baixinyuan.cet4.feature.ListenPracticeActivity"
+            android:exported="false" />
+        <activity
+            android:name="cn.edu.sicnu.cs.stu.baixinyuan.cet4.feature.FineListenActivity"
+            android:exported="false" />
+        <activity
+            android:name="cn.edu.sicnu.cs.stu.baixinyuan.cet4.feature.ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name="cn.edu.sicnu.cs.stu.baixinyuan.cet4.feature.ErrorBookActivity"
             android:exported="false" />
     </application>
 </manifest>

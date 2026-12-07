@@ -1,0 +1,42 @@
+{
+ "benefit": {
+  "phonetic": "/ˈbenɪfɪt/",
+  "pos": "n.",
+  "meaning": "益处；受益"
+ },
+ "budget": {
+  "phonetic": "/ˈbʌdʒɪt/",
+  "pos": "n.",
+  "meaning": "预算"
+ },
+ "balance": {
+  "phonetic": "/ˈbæləns/",
+  "pos": "n.",
+  "meaning": "平衡"
+ },
+ "barrier": {
+  "phonetic": "/ˈbæriər/",
+  "pos": "n.",
+  "meaning": "障碍"
+ },
+ "behavior": {
+  "phonetic": "/bɪˈheɪvjər/",
+  "pos": "n.",
+  "meaning": "行为"
+ },
+ "belong": {
+  "phonetic": "/bɪˈlɔːŋ/",
+  "pos": "v.",
+  "meaning": "属于"
+ },
+ "brief": {
+  "phonetic": "/briːf/",
+  "pos": "adj.",
+  "meaning": "简短的"
+ },
+ "broad": {
+  "phonetic": "/brɔːd/",
+  "pos": "adj.",
+  "meaning": "宽阔的"
+ }
+}

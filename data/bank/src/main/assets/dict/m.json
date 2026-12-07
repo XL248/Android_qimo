@@ -1,0 +1,52 @@
+{
+ "maintain": {
+  "phonetic": "/meɪnˈteɪn/",
+  "pos": "v.",
+  "meaning": "保持；维护"
+ },
+ "majority": {
+  "phonetic": "/məˈdʒɔːrəti/",
+  "pos": "n.",
+  "meaning": "多数"
+ },
+ "manage": {
+  "phonetic": "/ˈmænɪdʒ/",
+  "pos": "v.",
+  "meaning": "管理；设法完成"
+ },
+ "manufacture": {
+  "phonetic": "/ˌmænjuˈfæktʃər/",
+  "pos": "v.",
+  "meaning": "制造"
+ },
+ "margin": {
+  "phonetic": "/ˈmɑːrdʒɪn/",
+  "pos": "n.",
+  "meaning": "边缘；利润"
+ },
+ "measure": {
+  "phonetic": "/ˈmeʒər/",
+  "pos": "v.",
+  "meaning": "测量"
+ },
+ "method": {
+  "phonetic": "/ˈmeθəd/",
+  "pos": "n.",
+  "meaning": "方法"
+ },
+ "minor": {
+  "phonetic": "/ˈmaɪnər/",
+  "pos": "adj.",
+  "meaning": "次要的"
+ },
+ "modest": {
+  "phonetic": "/ˈmɑːdɪst/",
+  "pos": "adj.",
+  "meaning": "适度的；谦虚的"
+ },
+ "motive": {
+  "phonetic": "/ˈmoʊtɪv/",
+  "pos": "n.",
+  "meaning": "动机"
+ }
+}

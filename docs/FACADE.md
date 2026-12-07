@@ -33,8 +33,8 @@ MainActivity / 各页面
 ./gradlew :app:assembleDebug          # 合起来
 ```
 
-> 现在三个模块挂的都是**空实现**（`StubBankRepository` / `StubStoreRepository` / `PlaceholderActivity`），
-> 他们的作用是让工程随时可编译、可装机、可启动。老白写页面时不用等老王和老何。
+> 三个模块现在挂的都是**真实实现**（`AssetBankRepository` / `SqliteStoreRepository` / 各页面 Activity），
+> 各自仍然只依赖 `core:contract`。换实现时只改 `Cet4App` 里构造 `DefaultStudyFacade` 的那一行。
 
 ## 2. StudyFacade 全量签名
 

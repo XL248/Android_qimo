@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="f_primary">#1F3A93</color>
+    <color name="f_primary_dark">#16295F</color>
+    <color name="f_green">#2E7D32</color>
+    <color name="f_red">#C62828</color>
+    <color name="f_amber">#B26A00</color>
+    <color name="f_text">#1F2933</color>
+    <color name="f_text_sub">#5B6773</color>
+    <color name="f_bg">#F5F6F8</color>
+    <color name="f_card">#FFFFFF</color>
+    <color name="f_line">#E1E5EA</color>
+    <color name="f_chip">#E8EDF9</color>
+</resources>

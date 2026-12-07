@@ -106,7 +106,7 @@ assets/
 - **格式**：MP3（MPEG1 Layer3，44.1kHz 或 48kHz 均可）
 - **命名**：`audio/<group_id>/full.mp3` + `audio/<group_id>/s01.mp3 …`
 - **时长**：`duration_ms` 必须和真实时长一致，否则进度条会跳
-- **占位**：骨架阶段 `assets/` 是空的；老王的占位音频只要能被 `MediaPlayer` 播放、时长与 `duration_ms` 一致即可
+- **占位**：现在 `assets/` 里是自造的示例语料（TTS 合成），能被 `MediaPlayer` 播放、时长与 `duration_ms` 一致；换真题时同名替换即可
 - `data/bank/build.gradle.kts` 已开 `noCompress += ["mp3","json"]`，否则 assets 会被压缩导致播放失败
 
 ## 7. 自检

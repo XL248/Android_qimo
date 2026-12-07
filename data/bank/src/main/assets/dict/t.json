@@ -1,0 +1,47 @@
+{
+ "target": {
+  "phonetic": "/ˈtɑːrɡɪt/",
+  "pos": "n.",
+  "meaning": "目标"
+ },
+ "tend": {
+  "phonetic": "/tend/",
+  "pos": "v.",
+  "meaning": "倾向于"
+ },
+ "theory": {
+  "phonetic": "/ˈθɪri/",
+  "pos": "n.",
+  "meaning": "理论"
+ },
+ "threat": {
+  "phonetic": "/θret/",
+  "pos": "n.",
+  "meaning": "威胁"
+ },
+ "tradition": {
+  "phonetic": "/trəˈdɪʃn/",
+  "pos": "n.",
+  "meaning": "传统"
+ },
+ "transfer": {
+  "phonetic": "/trænsˈfɜːr/",
+  "pos": "v.",
+  "meaning": "转移"
+ },
+ "transport": {
+  "phonetic": "/ˈtrænspɔːrt/",
+  "pos": "n.",
+  "meaning": "运输"
+ },
+ "trend": {
+  "phonetic": "/trend/",
+  "pos": "n.",
+  "meaning": "趋势"
+ },
+ "typical": {
+  "phonetic": "/ˈtɪpɪkl/",
+  "pos": "adj.",
+  "meaning": "典型的"
+ }
+}

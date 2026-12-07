@@ -19,8 +19,40 @@ android {
     buildFeatures {
         buildConfig = false
     }
+    testOptions {
+        // Robolectric 需要能读 android 资源与 manifest
+        unitTests {
+            isIncludeAndroidResources = true
+            isReturnDefaultValues = true
+            all {
+                it.jvmArgs(
+                    "--add-opens=java.base/java.lang=ALL-UNNAMED",
+                    "--add-opens=java.base/java.util=ALL-UNNAMED",
+                    "--add-opens=java.base/java.io=ALL-UNNAMED"
+                )
+            }
+        }
+    }
+}
+
+afterEvaluate {
+    // Robolectric 的 ASM 只认到 class 文件 v67（Java 23），所以单测进程不要跑在 21+ 上。
+    // AGP 会把 Test 任务的 javaLauncher 设成不可改，脚本里改不动；
+    // 正确姿势是用 JDK 17 启动 Gradle：-Dorg.gradle.java.home 指向 jdk-17。
+    tasks.withType<Test>().configureEach {
+        jvmArgs(
+            "--add-opens=java.base/java.lang=ALL-UNNAMED",
+            "--add-opens=java.base/java.util=ALL-UNNAMED",
+            "--add-opens=java.base/java.io=ALL-UNNAMED"
+        )
+    }
 }
 
 dependencies {
     api(project(":core:contract"))
+
+    // 本地单测：Robolectric 提供真 SQLite，不用真机/模拟器
+    testImplementation(libs.junit)
+    testImplementation(libs.robolectric)
+    testImplementation(libs.androidx.test.core)
 }

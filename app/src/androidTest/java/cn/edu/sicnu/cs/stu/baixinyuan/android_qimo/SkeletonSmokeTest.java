@@ -1,7 +1,6 @@
 package cn.edu.sicnu.cs.stu.baixinyuan.android_qimo;
 
 import static org.junit.Assert.assertEquals;
-import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertNotNull;
 import static org.junit.Assert.assertTrue;
 import static org.junit.Assert.fail;
@@ -19,6 +18,7 @@ import cn.edu.sicnu.cs.stu.baixinyuan.cet4.bank.BankProvider;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.ContractException;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.api.StudyFacade;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.BankReport;
+import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.UserProfile;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.feature.FeatureHost;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.store.StoreProvider;
 
@@ -36,6 +36,11 @@ public class SkeletonSmokeTest {
     @Before
     public void setUp() {
         ctx = InstrumentationRegistry.getInstrumentation().getTargetContext();
+        // 设备上可能残留"记住我"的登录态；冒烟测试统一从登出态开始，
+        // 否则 currentUserId()/stats() 的断言会随上一次手动操作漂移。
+        if (FeatureHost.installed()) {
+            FeatureHost.facade().logout();
+        }
     }
 
     @Test
@@ -59,10 +64,12 @@ public class SkeletonSmokeTest {
     public void bankReadPathDoesNotCrash() {
         BankReport report = BankProvider.get(ctx).validate();
         assertNotNull(report);
-        // 空实现阶段题库一定没就绪；接入真实题库后这里会变 true
-        assertFalse("题库尚未接入时应为 false", report.ok);
-        assertNotNull(report.problems);
-        assertTrue("应给出未接入的原因", !report.problems.isEmpty());
+        // 题库已接入：校验应通过，且各项数量为正
+        assertTrue("题库校验应通过，问题：" + report.problems, report.ok);
+        assertTrue(report.readCount > 0);
+        assertTrue(report.groupCount > 0);
+        assertTrue(report.sentenceCount > 0);
+        assertTrue(report.dictWordCount > 0);
 
         // 读接口在空实现下返回空集合，不抛异常（前端据此显示空态）
         assertNotNull(BankProvider.get(ctx).readQuestions());
@@ -72,14 +79,15 @@ public class SkeletonSmokeTest {
 
     @Test
     public void storeWritePathFailsSafely() {
-        // 未实现时写操作必须抛契约异常，而不是 NullPointerException
-        try {
-            StoreProvider.get(ctx).register("tester01", "123456");
-            fail("空实现不应注册成功");
-        } catch (ContractException e) {
-            assertEquals(ContractException.INTERNAL, e.code);
-            assertNotNull(e.getMessage());
-        }
+        // 骨架阶段这里是「空实现必须抛 INTERNAL」；:data:store 落地之后，
+        // 这里改成验真实注册链路能通 —— 冒烟测试的职责是「装配是通的」，
+        // 业务细节由 data/store 自己的 StoreApiTest 覆盖。
+        String name = "tester" + (System.currentTimeMillis() % 100000000L);
+        UserProfile profile = StoreProvider.get(ctx).register(name, "123456");
+        assertNotNull(profile);
+        assertTrue(profile.userId > 0);
+        assertEquals(name, profile.username);
+        assertEquals(0, profile.totalScore);
     }
 
     @Test

@@ -1,0 +1,87 @@
+{
+ "improve": {
+  "phonetic": "/ɪmˈpruːv/",
+  "pos": "v.",
+  "meaning": "改善；提高"
+ },
+ "identify": {
+  "phonetic": "/aɪˈdentɪfaɪ/",
+  "pos": "v.",
+  "meaning": "识别；确定"
+ },
+ "ignore": {
+  "phonetic": "/ɪɡˈnɔːr/",
+  "pos": "v.",
+  "meaning": "忽视"
+ },
+ "impact": {
+  "phonetic": "/ˈɪmpækt/",
+  "pos": "n.",
+  "meaning": "影响"
+ },
+ "implement": {
+  "phonetic": "/ˈɪmplɪment/",
+  "pos": "v.",
+  "meaning": "实施"
+ },
+ "indicate": {
+  "phonetic": "/ˈɪndɪkeɪt/",
+  "pos": "v.",
+  "meaning": "表明"
+ },
+ "individual": {
+  "phonetic": "/ˌɪndɪˈvɪdʒuəl/",
+  "pos": "n.",
+  "meaning": "个人"
+ },
+ "industry": {
+  "phonetic": "/ˈɪndəstri/",
+  "pos": "n.",
+  "meaning": "行业；工业"
+ },
+ "influence": {
+  "phonetic": "/ˈɪnfluəns/",
+  "pos": "n.",
+  "meaning": "影响"
+ },
+ "inform": {
+  "phonetic": "/ɪnˈfɔːrm/",
+  "pos": "v.",
+  "meaning": "告知"
+ },
+ "initial": {
+  "phonetic": "/ɪˈnɪʃl/",
+  "pos": "adj.",
+  "meaning": "最初的"
+ },
+ "innovate": {
+  "phonetic": "/ˈɪnəveɪt/",
+  "pos": "v.",
+  "meaning": "创新"
+ },
+ "inquiry": {
+  "phonetic": "/ɪnˈkwaɪəri/",
+  "pos": "n.",
+  "meaning": "询问；调查"
+ },
+ "institute": {
+  "phonetic": "/ˈɪnstɪtuːt/",
+  "pos": "n.",
+  "meaning": "机构"
+ },
+ "invest": {
+  "phonetic": "/ɪnˈvest/",
+  "pos": "v.",
+  "meaning": "投资"
+ },
+ "involve": {
+  "phonetic": "/ɪnˈvɑːlv/",
+  "pos": "v.",
+  "meaning": "涉及"
+ },
+ "issue": {
+  "phonetic": "/ˈɪʃuː/",
+  "pos": "n.",
+  "meaning": "问题；议题"
+ }
+}

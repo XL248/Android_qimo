@@ -1,0 +1,147 @@
+{
+ "efficient": {
+  "phonetic": "/ɪˈfɪʃnt/",
+  "pos": "adj.",
+  "meaning": "高效的"
+ },
+ "essential": {
+  "phonetic": "/ɪˈsenʃl/",
+  "pos": "adj.",
+  "meaning": "必要的；本质的"
+ },
+ "economy": {
+  "phonetic": "/ɪˈkɑːnəmi/",
+  "pos": "n.",
+  "meaning": "经济"
+ },
+ "effort": {
+  "phonetic": "/ˈefərt/",
+  "pos": "n.",
+  "meaning": "努力"
+ },
+ "eliminate": {
+  "phonetic": "/ɪˈlɪmɪneɪt/",
+  "pos": "v.",
+  "meaning": "消除"
+ },
+ "emerge": {
+  "phonetic": "/ɪˈmɜːrdʒ/",
+  "pos": "v.",
+  "meaning": "出现"
+ },
+ "emphasize": {
+  "phonetic": "/ˈemfəsaɪz/",
+  "pos": "v.",
+  "meaning": "强调"
+ },
+ "enable": {
+  "phonetic": "/ɪˈneɪbl/",
+  "pos": "v.",
+  "meaning": "使能够"
+ },
+ "encounter": {
+  "phonetic": "/ɪnˈkaʊntər/",
+  "pos": "v.",
+  "meaning": "遇到"
+ },
+ "encourage": {
+  "phonetic": "/ɪnˈkɜːrɪdʒ/",
+  "pos": "v.",
+  "meaning": "鼓励"
+ },
+ "enormous": {
+  "phonetic": "/ɪˈnɔːrməs/",
+  "pos": "adj.",
+  "meaning": "巨大的"
+ },
+ "ensure": {
+  "phonetic": "/ɪnˈʃʊr/",
+  "pos": "v.",
+  "meaning": "确保"
+ },
+ "environment": {
+  "phonetic": "/ɪnˈvaɪrənmənt/",
+  "pos": "n.",
+  "meaning": "环境"
+ },
+ "equip": {
+  "phonetic": "/ɪˈkwɪp/",
+  "pos": "v.",
+  "meaning": "装备"
+ },
+ "establish": {
+  "phonetic": "/ɪˈstæblɪʃ/",
+  "pos": "v.",
+  "meaning": "建立"
+ },
+ "estimate": {
+  "phonetic": "/ˈestɪmeɪt/",
+  "pos": "v.",
+  "meaning": "估计"
+ },
+ "eventually": {
+  "phonetic": "/ɪˈventʃuəli/",
+  "pos": "adv.",
+  "meaning": "最终"
+ },
+ "evidence": {
+  "phonetic": "/ˈevɪdəns/",
+  "pos": "n.",
+  "meaning": "证据"
+ },
+ "examine": {
+  "phonetic": "/ɪɡˈzæmɪn/",
+  "pos": "v.",
+  "meaning": "检查"
+ },
+ "exceed": {
+  "phonetic": "/ɪkˈsiːd/",
+  "pos": "v.",
+  "meaning": "超过"
+ },
+ "exchange": {
+  "phonetic": "/ɪksˈtʃeɪndʒ/",
+  "pos": "v.",
+  "meaning": "交换"
+ },
+ "expand": {
+  "phonetic": "/ɪkˈspænd/",
+  "pos": "v.",
+  "meaning": "扩大"
+ },
+ "expect": {
+  "phonetic": "/ɪkˈspekt/",
+  "pos": "v.",
+  "meaning": "期望"
+ },
+ "expense": {
+  "phonetic": "/ɪkˈspens/",
+  "pos": "n.",
+  "meaning": "费用"
+ },
+ "experiment": {
+  "phonetic": "/ɪkˈsperɪmənt/",
+  "pos": "n.",
+  "meaning": "实验"
+ },
+ "expert": {
+  "phonetic": "/ˈekspɜːrt/",
+  "pos": "n.",
+  "meaning": "专家"
+ },
+ "explore": {
+  "phonetic": "/ɪkˈsplɔːr/",
+  "pos": "v.",
+  "meaning": "探索"
+ },
+ "expose": {
+  "phonetic": "/ɪkˈspoʊz/",
+  "pos": "v.",
+  "meaning": "暴露"
+ },
+ "extend": {
+  "phonetic": "/ɪkˈstend/",
+  "pos": "v.",
+  "meaning": "延长；扩展"
+ }
+}

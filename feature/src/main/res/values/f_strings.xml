@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_app_name">四级英语碎片化学习</string>
+    <string name="f_login_title">登录</string>
+    <string name="f_register_title">注册新账号</string>
+    <string name="f_account_hint">账号（4~20 位字母或数字）</string>
+    <string name="f_password_hint">密码（6~20 位）</string>
+    <string name="f_remember">记住我，下次直接进入</string>
+    <string name="f_home_read">阅读练习</string>
+    <string name="f_home_listen">整体听力</string>
+    <string name="f_home_fine">精听训练</string>
+    <string name="f_home_errors">错题本</string>
+    <string name="f_home_profile">我的学习数据</string>
+    <string name="f_submit">提交答案</string>
+    <string name="f_next">下一题</string>
+    <string name="f_prev">上一题</string>
+    <string name="f_show_cn">显示中文</string>
+    <string name="f_hide_cn">隐藏中文</string>
+    <string name="f_back">返回</string>
+    <string name="f_empty">这里还没有内容</string>
+</resources>

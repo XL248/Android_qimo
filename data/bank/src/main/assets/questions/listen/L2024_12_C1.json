@@ -1,0 +1,147 @@
+{
+  "group_id": "L2024_12_C1",
+  "type": 2,
+  "source": "2024年12月 第一套 Conversation One（示例语料，TTS 合成）",
+  "audio_path": "audio/L2024_12_C1/full.mp3",
+  "duration_ms": 60530,
+  "script_en": "W: Hi, I saw the notice about the campus volunteer program on the board. Are you joining it? M: I wanted to, but the training sessions are on Tuesday afternoons, and I have a lab then. W: Actually, they moved the training to Thursday evening this semester, so the time may work for you. M: That's good news. How long does the training last, and do I need any experience? W: It's about six hours in total, and no experience is needed because they will teach you everything. M: Sounds fair. What kind of work would I be doing after the training? W: Mostly helping international students with registration and showing them around the library. M: Perfect. I'll sign up today before the deadline closes.",
+  "script_cn": "女：你好，我在公告栏上看到了校园志愿者项目的通知。你要参加吗？男：我本来想参加，但培训安排在周二下午，而我那时候有实验课。女：其实这学期他们把培训改到周四晚上了，所以时间对你可能合适。男：这是个好消息。培训要持续多久？我需要相关经验吗？女：总共大约六个小时，不需要经验，因为他们会把所有东西都教给你。男：听起来挺合理。培训之后我会做哪类工作？女：主要是帮留学生办理登记，然后带他们熟悉图书馆。男：太好了。我今天就在截止之前报名。",
+  "questions": [
+    {
+      "q_id": "L2024_12_C1_Q1",
+      "order_no": 1,
+      "question_en": "Why does the man hesitate to join the volunteer program at first?",
+      "option_a": "He has no interest in volunteer work.",
+      "option_b": "The training time conflicts with his lab.",
+      "option_c": "He has already joined another program.",
+      "option_d": "He thinks the training is too long.",
+      "correct_ans": "B",
+      "analysis": "男士说“the training sessions are on Tuesday afternoons, and I have a lab then”，说明犹豫的原因是培训时间和实验课冲突，选 B。A 与他要参加的态度相反；C 对话未提；D 的“太长”是后面问培训时长时才出现，不是犹豫原因。",
+      "audio_start_ms": 8460,
+      "audio_end_ms": 15500,
+      "sentence_ref": 0
+    },
+    {
+      "q_id": "L2024_12_C1_Q2",
+      "order_no": 2,
+      "question_en": "What change has been made to the training this semester?",
+      "option_a": "It is shortened to six hours.",
+      "option_b": "It is moved to the weekend.",
+      "option_c": "It is held on Thursday evening.",
+      "option_d": "It is given online only.",
+      "correct_ans": "C",
+      "analysis": "女士明确说“they moved the training to Thursday evening this semester”，选 C。A 的六小时是总时长，不是本学期变化；B、D 均未提及。",
+      "audio_start_ms": 18480,
+      "audio_end_ms": 24460,
+      "sentence_ref": 0
+    },
+    {
+      "q_id": "L2024_12_C1_Q3",
+      "order_no": 3,
+      "question_en": "What will the man do today?",
+      "option_a": "Visit the library with the woman.",
+      "option_b": "Attend the training session.",
+      "option_c": "Ask his teacher for advice.",
+      "option_d": "Sign up before the deadline.",
+      "correct_ans": "D",
+      "analysis": "结尾男士说“I'll sign up today before the deadline closes”，选 D。A 是培训后的工作内容；B 需先报名再培训；C 全程未出现。",
+      "audio_start_ms": 56660,
+      "audio_end_ms": 60520,
+      "sentence_ref": 0
+    },
+    {
+      "q_id": "L2024_12_C1_f1",
+      "order_no": 4,
+      "question_en": "According to the woman, when is the training held this semester?",
+      "option_a": "On Tuesday afternoons.",
+      "option_b": "On Thursday mornings.",
+      "option_c": "On Saturday afternoons.",
+      "option_d": "On Thursday evenings.",
+      "correct_ans": "D",
+      "analysis": "答案对应第 3 句音频\n本句关键词是 moved 和 Thursday evening，两个信息合起来才完整。A 是原来的时间，属于干扰项；B 把 evening 换成了 mornings，方向性错误；C 的 Saturday 在本句没有出现，属于凭空添加。听到 moved 时要立刻留意后面的新时间。",
+      "audio_start_ms": 18480,
+      "audio_end_ms": 24460,
+      "sentence_ref": 3
+    },
+    {
+      "q_id": "L2024_12_C1_f2",
+      "order_no": 5,
+      "question_en": "What will the man mainly do after the training?",
+      "option_a": "Teach new volunteers.",
+      "option_b": "Help international students with registration.",
+      "option_c": "Organize the training sessions.",
+      "option_d": "Work at the front desk of the library.",
+      "correct_ans": "B",
+      "analysis": "答案对应第 7 句音频\n本句由 Mostly 引出具体工作内容，核心动名词是 helping，对象是 international students，具体事项是 registration。A 是本末倒置，教新人的是项目方；C 属于组织方职责；D 只提到 library，但本句是 showing them around the library，不是在前台值班。",
+      "audio_start_ms": 49940,
+      "audio_end_ms": 55380,
+      "sentence_ref": 7
+    }
+  ],
+  "sentences": [
+    {
+      "order_no": 1,
+      "audio_path": "audio/L2024_12_C1/s01.mp3",
+      "duration_ms": 5750,
+      "en_text": "Hi, I saw the notice about the campus volunteer program on the board. Are you joining it?",
+      "cn_text": "你好，我在公告栏上看到了校园志愿者项目的通知。你要参加吗？",
+      "has_question": 0
+    },
+    {
+      "order_no": 2,
+      "audio_path": "audio/L2024_12_C1/s02.mp3",
+      "duration_ms": 7340,
+      "en_text": "I wanted to, but the training sessions are on Tuesday afternoons, and I have a lab then.",
+      "cn_text": "我本来想参加，但培训安排在周二下午，而我那时候有实验课。",
+      "has_question": 0
+    },
+    {
+      "order_no": 3,
+      "audio_path": "audio/L2024_12_C1/s03.mp3",
+      "duration_ms": 6280,
+      "en_text": "Actually, they moved the training to Thursday evening this semester, so the time may work for you.",
+      "cn_text": "其实这学期他们把培训改到周四晚上了，所以时间对你可能合适。",
+      "has_question": 1
+    },
+    {
+      "order_no": 4,
+      "audio_path": "audio/L2024_12_C1/s04.mp3",
+      "duration_ms": 5700,
+      "en_text": "That's good news. How long does the training last, and do I need any experience?",
+      "cn_text": "这是个好消息。培训要持续多久？我需要相关经验吗？",
+      "has_question": 0
+    },
+    {
+      "order_no": 5,
+      "audio_path": "audio/L2024_12_C1/s05.mp3",
+      "duration_ms": 6540,
+      "en_text": "It's about six hours in total, and no experience is needed because they will teach you everything.",
+      "cn_text": "总共大约六个小时，不需要经验，因为他们会把所有东西都教给你。",
+      "has_question": 0
+    },
+    {
+      "order_no": 6,
+      "audio_path": "audio/L2024_12_C1/s06.mp3",
+      "duration_ms": 4220,
+      "en_text": "Sounds fair. What kind of work would I be doing after the training?",
+      "cn_text": "听起来挺合理。培训之后我会做哪类工作？",
+      "has_question": 0
+    },
+    {
+      "order_no": 7,
+      "audio_path": "audio/L2024_12_C1/s07.mp3",
+      "duration_ms": 5740,
+      "en_text": "Mostly helping international students with registration and showing them around the library.",
+      "cn_text": "主要是帮留学生办理登记，然后带他们熟悉图书馆。",
+      "has_question": 1
+    },
+    {
+      "order_no": 8,
+      "audio_path": "audio/L2024_12_C1/s08.mp3",
+      "duration_ms": 4020,
+      "en_text": "Perfect. I'll sign up today before the deadline closes.",
+      "cn_text": "太好了。我今天就在截止之前报名。",
+      "has_question": 0
+    }
+  ]
+}

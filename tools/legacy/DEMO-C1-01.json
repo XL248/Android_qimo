@@ -1,0 +1,265 @@
+{
+  "schemaVersion": "1.0",
+  "groupId": "DEMO-C1-01",
+  "mode": "listen",
+  "type": "longConversation",
+  "source": {
+    "exam": "CET4",
+    "year": 2024,
+    "month": 12,
+    "paper": 1,
+    "part": "A",
+    "title": "Conversation One",
+    "isDemo": true,
+    "copyrightNote": "示例语料，仅用于前后端联调与自测；正式提交须替换为真题音频与原文，并在 source 中保留真实出处。"
+  },
+  "audio": {
+    "file": "DEMO-C1-01/full.mp3",
+    "durationMs": 60530,
+    "sampleRate": 44100,
+    "channels": 1
+  },
+  "scoring": {
+    "full": 3,
+    "intensive": 4
+  },
+  "sentences": [
+    {
+      "no": 1,
+      "text": "Hi, I saw the notice about the campus volunteer program on the board. Are you joining it?",
+      "zh": "你好，我在公告栏上看到了校园志愿者项目的通知。你要参加吗？",
+      "audio": "s01.mp3",
+      "startMs": 0,
+      "endMs": 5600,
+      "questionId": null
+    },
+    {
+      "no": 2,
+      "text": "I wanted to, but the training sessions are on Tuesday afternoons, and I have a lab then.",
+      "zh": "我本来想参加，但培训安排在周二下午，而我那时候有实验课。",
+      "audio": "s02.mp3",
+      "startMs": 8460,
+      "endMs": 15500,
+      "questionId": null
+    },
+    {
+      "no": 3,
+      "text": "Actually, they moved the training to Thursday evening this semester, so the time may work for you.",
+      "zh": "其实这学期他们把培训改到周四晚上了，所以时间对你可能合适。",
+      "audio": "s03.mp3",
+      "startMs": 18480,
+      "endMs": 24460,
+      "questionId": "I1"
+    },
+    {
+      "no": 4,
+      "text": "That's good news. How long does the training last, and do I need any experience?",
+      "zh": "这是个好消息。培训要持续多久？我需要相关经验吗？",
+      "audio": "s04.mp3",
+      "startMs": 26960,
+      "endMs": 32360,
+      "questionId": null
+    },
+    {
+      "no": 5,
+      "text": "It's about six hours in total, and no experience is needed because they will teach you everything.",
+      "zh": "总共大约六个小时，不需要经验，因为他们会把所有东西都教给你。",
+      "audio": "s05.mp3",
+      "startMs": 35480,
+      "endMs": 41720,
+      "questionId": null
+    },
+    {
+      "no": 6,
+      "text": "Sounds fair. What kind of work would I be doing after the training?",
+      "zh": "听起来挺合理。培训之后我会做哪类工作？",
+      "audio": "s06.mp3",
+      "startMs": 43980,
+      "endMs": 47900,
+      "questionId": null
+    },
+    {
+      "no": 7,
+      "text": "Mostly helping international students with registration and showing them around the library.",
+      "zh": "主要是帮留学生办理登记，然后带他们熟悉图书馆。",
+      "audio": "s07.mp3",
+      "startMs": 49940,
+      "endMs": 55380,
+      "questionId": "I2"
+    },
+    {
+      "no": 8,
+      "text": "Perfect. I'll sign up today before the deadline closes.",
+      "zh": "太好了。我今天就在截止之前报名。",
+      "audio": "s08.mp3",
+      "startMs": 56660,
+      "endMs": 60520,
+      "questionId": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "F1",
+      "mode": "full",
+      "no": 1,
+      "points": 3,
+      "stem": "Why does the man hesitate to join the volunteer program at first?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He has no interest in volunteer work."
+        },
+        {
+          "key": "B",
+          "text": "The training time conflicts with his lab."
+        },
+        {
+          "key": "C",
+          "text": "He has already joined another program."
+        },
+        {
+          "key": "D",
+          "text": "He thinks the training is too long."
+        }
+      ],
+      "answer": "B",
+      "answerText": "the training sessions are on Tuesday afternoons, and I have a lab then",
+      "clip": {
+        "startMs": 8460,
+        "endMs": 15500
+      },
+      "analysis": "男士说“the training sessions are on Tuesday afternoons, and I have a lab then”，说明犹豫的原因是培训时间和实验课冲突，选 B。A 与他要参加的态度相反；C 对话未提；D 的“太长”是后面问培训时长时才出现，不是犹豫原因。"
+    },
+    {
+      "id": "F2",
+      "mode": "full",
+      "no": 2,
+      "points": 3,
+      "stem": "What change has been made to the training this semester?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is shortened to six hours."
+        },
+        {
+          "key": "B",
+          "text": "It is moved to the weekend."
+        },
+        {
+          "key": "C",
+          "text": "It is held on Thursday evening."
+        },
+        {
+          "key": "D",
+          "text": "It is given online only."
+        }
+      ],
+      "answer": "C",
+      "answerText": "they moved the training to Thursday evening this semester",
+      "clip": {
+        "startMs": 18480,
+        "endMs": 24460
+      },
+      "analysis": "女士明确说“they moved the training to Thursday evening this semester”，选 C。A 的六小时是总时长，不是本学期变化；B、D 均未提及。"
+    },
+    {
+      "id": "F3",
+      "mode": "full",
+      "no": 3,
+      "points": 3,
+      "stem": "What will the man do today?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Visit the library with the woman."
+        },
+        {
+          "key": "B",
+          "text": "Attend the training session."
+        },
+        {
+          "key": "C",
+          "text": "Ask his teacher for advice."
+        },
+        {
+          "key": "D",
+          "text": "Sign up before the deadline."
+        }
+      ],
+      "answer": "D",
+      "answerText": "I'll sign up today before the deadline closes",
+      "clip": {
+        "startMs": 56660,
+        "endMs": 60520
+      },
+      "analysis": "结尾男士说“I'll sign up today before the deadline closes”，选 D。A 是培训后的工作内容；B 需先报名再培训；C 全程未出现。"
+    },
+    {
+      "id": "I1",
+      "mode": "intensive",
+      "sentenceNo": 3,
+      "points": 4,
+      "stem": "According to the woman, when is the training held this semester?",
+      "options": [
+        {
+          "key": "A",
+          "text": "On Tuesday afternoons."
+        },
+        {
+          "key": "B",
+          "text": "On Thursday mornings."
+        },
+        {
+          "key": "C",
+          "text": "On Saturday afternoons."
+        },
+        {
+          "key": "D",
+          "text": "On Thursday evenings."
+        }
+      ],
+      "answer": "D",
+      "answerText": "they moved the training to Thursday evening",
+      "analysis": "答案对应第 3 句音频\n本句关键词是 moved 和 Thursday evening，两个信息合起来才完整。A 是原来的时间，属于干扰项；B 把 evening 换成了 mornings，方向性错误；C 的 Saturday 在本句没有出现，属于凭空添加。听到 moved 时要立刻留意后面的新时间。"
+    },
+    {
+      "id": "I2",
+      "mode": "intensive",
+      "sentenceNo": 7,
+      "points": 4,
+      "stem": "What will the man mainly do after the training?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Teach new volunteers."
+        },
+        {
+          "key": "B",
+          "text": "Help international students with registration."
+        },
+        {
+          "key": "C",
+          "text": "Organize the training sessions."
+        },
+        {
+          "key": "D",
+          "text": "Work at the front desk of the library."
+        }
+      ],
+      "answer": "B",
+      "answerText": "helping international students with registration",
+      "analysis": "答案对应第 7 句音频\n本句由 Mostly 引出具体工作内容，核心动名词是 helping，对象是 international students，具体事项是 registration。A 是本末倒置，教新人的是项目方；C 属于组织方职责；D 只提到 library，但本句是 showing them around the library，不是在前台值班。"
+    }
+  ],
+  "transcript": {
+    "en": "W: Hi, I saw the notice about the campus volunteer program on the board. Are you joining it? M: I wanted to, but the training sessions are on Tuesday afternoons, and I have a lab then. W: Actually, they moved the training to Thursday evening this semester, so the time may work for you. M: That's good news. How long does the training last, and do I need any experience? W: It's about six hours in total, and no experience is needed because they will teach you everything. M: Sounds fair. What kind of work would I be doing after the training? W: Mostly helping international students with registration and showing them around the library. M: Perfect. I'll sign up today before the deadline closes.",
+    "zh": "女：你好，我在公告栏上看到了校园志愿者项目的通知。你要参加吗？男：我本来想参加，但培训安排在周二下午，而我那时候有实验课。女：其实这学期他们把培训改到周四晚上了，所以时间对你可能合适。男：这是个好消息。培训要持续多久？我需要相关经验吗？女：总共大约六个小时，不需要经验，因为他们会把所有东西都教给你。男：听起来挺合理。培训之后我会做哪类工作？女：主要是帮留学生办理登记，然后带他们熟悉图书馆。男：太好了。我今天就在截止之前报名。"
+  },
+  "meta": {
+    "createdAt": "2026-12-06",
+    "author": "王浩燃",
+    "reviewedBy": "",
+    "audioStatus": "ready",
+    "note": "示例音频由 TTS 合成，仅用于前后端联调；正式提交须替换为真题音频与原文。"
+  }
+}

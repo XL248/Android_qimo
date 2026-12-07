@@ -1,0 +1,27 @@
+{
+ "negative": {
+  "phonetic": "/ˈneɡətɪv/",
+  "pos": "adj.",
+  "meaning": "消极的；否定的"
+ },
+ "negotiate": {
+  "phonetic": "/nɪˈɡoʊʃieɪt/",
+  "pos": "v.",
+  "meaning": "谈判"
+ },
+ "normal": {
+  "phonetic": "/ˈnɔːrml/",
+  "pos": "adj.",
+  "meaning": "正常的"
+ },
+ "notice": {
+  "phonetic": "/ˈnoʊtɪs/",
+  "pos": "v.",
+  "meaning": "注意到"
+ },
+ "nutrition": {
+  "phonetic": "/nuˈtrɪʃn/",
+  "pos": "n.",
+  "meaning": "营养"
+ }
+}

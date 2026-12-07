@@ -1,0 +1,22 @@
+{
+ "generate": {
+  "phonetic": "/ˈdʒenəreɪt/",
+  "pos": "v.",
+  "meaning": "产生"
+ },
+ "global": {
+  "phonetic": "/ˈɡloʊbl/",
+  "pos": "adj.",
+  "meaning": "全球的"
+ },
+ "gradual": {
+  "phonetic": "/ˈɡrædʒuəl/",
+  "pos": "adj.",
+  "meaning": "逐渐的"
+ },
+ "guarantee": {
+  "phonetic": "/ˌɡærənˈtiː/",
+  "pos": "v.",
+  "meaning": "保证"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "facility": {
+  "phonetic": "/fəˈsɪləti/",
+  "pos": "n.",
+  "meaning": "设施"
+ },
+ "factor": {
+  "phonetic": "/ˈfæktər/",
+  "pos": "n.",
+  "meaning": "因素"
+ },
+ "feature": {
+  "phonetic": "/ˈfiːtʃər/",
+  "pos": "n.",
+  "meaning": "特征"
+ },
+ "financial": {
+  "phonetic": "/faɪˈnænʃl/",
+  "pos": "adj.",
+  "meaning": "财政的"
+ },
+ "flexible": {
+  "phonetic": "/ˈfleksəbl/",
+  "pos": "adj.",
+  "meaning": "灵活的"
+ },
+ "focus": {
+  "phonetic": "/ˈfoʊkəs/",
+  "pos": "v.",
+  "meaning": "集中"
+ },
+ "frequent": {
+  "phonetic": "/ˈfriːkwənt/",
+  "pos": "adj.",
+  "meaning": "频繁的"
+ },
+ "function": {
+  "phonetic": "/ˈfʌŋkʃn/",
+  "pos": "n.",
+  "meaning": "功能"
+ },
+ "fundamental": {
+  "phonetic": "/ˌfʌndəˈmentl/",
+  "pos": "adj.",
+  "meaning": "根本的"
+ }
+}
