@@ -7,17 +7,14 @@ import android.widget.LinearLayout;
 import android.widget.SeekBar;
 import android.widget.TextView;
 
-import androidx.appcompat.app.AppCompatActivity;
-
 import java.io.File;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.ContractException;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.ModuleType;
-import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.api.StudyFacade;
+import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.DictEntry;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.FineSentence;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.JudgeResult;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.ListenGroup;
@@ -25,7 +22,7 @@ import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.ListenQuestion;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.ProgressRecord;
 
 /** 精听：逐句播放，带题目的句子要作答，答对 +4。 */
-public final class FineListenActivity extends AppCompatActivity {
+public final class FineListenActivity extends BaseActivity {
 
     private final Map<Integer, JudgeResult> done = new HashMap<>();
     private final AudioPlayer player = new AudioPlayer();
@@ -37,6 +34,7 @@ public final class FineListenActivity extends AppCompatActivity {
     private File currentAudio;
     private QuestionBlock block;
     private boolean dragging;
+    private boolean showingFull;
 
     private TextView progressView;
     private TextView enView;
@@ -44,6 +42,8 @@ public final class FineListenActivity extends AppCompatActivity {
     private TextView timeView;
     private TextView resultView;
     private TextView analysisView;
+    private TextView fullBtn;
+    private TextView submitBtn;
     private View resultBox;
     private LinearLayout questionHost;
     private SeekBar seekBar;
@@ -58,7 +58,7 @@ public final class FineListenActivity extends AppCompatActivity {
 
         groupId = getIntent().getStringExtra(ListenPracticeActivity.EXTRA_GROUP_ID);
         ((TextView) findViewById(R.id.tv_bar_title)).setText("精听");
-        findViewById(R.id.btn_back).setOnClickListener(v -> finish());
+        bindBack();
 
         progressView = findViewById(R.id.tv_sentence_progress);
         enView = findViewById(R.id.tv_sentence_en);
@@ -72,6 +72,11 @@ public final class FineListenActivity extends AppCompatActivity {
         playBtn = findViewById(R.id.btn_play_sentence);
         loopBtn = findViewById(R.id.btn_loop);
         cnBtn = findViewById(R.id.btn_toggle_cn);
+        fullBtn = findViewById(R.id.btn_play_full);
+        submitBtn = findViewById(R.id.btn_submit_fine);
+
+        // 正文可以点词查释义，和阅读页一致
+        cnView.setVisibility(View.GONE);
 
         playBtn.setOnClickListener(v -> {
             player.toggle();
@@ -81,7 +86,7 @@ public final class FineListenActivity extends AppCompatActivity {
             boolean on = !player.isLooping();
             player.setLooping(on);
             loopBtn.setText(on ? "循环 开" : "循环 关");
-            loopBtn.setBackgroundResource(on ? R.drawable.f_bg_chip_on : R.drawable.f_bg_chip);
+            loopBtn.setBackgroundResource(on ? R.drawable.f_chip_on : R.drawable.f_chip_off);
             loopBtn.setTextColor(on ? 0xFFFFFFFF : 0xFF1F3A93);
         });
         cnBtn.setOnClickListener(v -> {
@@ -89,11 +94,20 @@ public final class FineListenActivity extends AppCompatActivity {
             cnView.setVisibility(show ? View.VISIBLE : View.GONE);
             cnBtn.setText(show ? R.string.f_hide_cn : R.string.f_show_cn);
         });
-        findViewById(R.id.btn_play_full).setOnClickListener(v -> playFull());
+        fullBtn.setOnClickListener(v -> {
+            if (showingFull) {
+                // 再点一次回到本句
+                showingFull = false;
+                fullBtn.setText("整段");
+                render(false);
+            } else {
+                playFull();
+            }
+        });
 
         findViewById(R.id.btn_prev_sentence).setOnClickListener(v -> move(-1));
         findViewById(R.id.btn_next_sentence).setOnClickListener(v -> move(1));
-        findViewById(R.id.btn_submit_fine).setOnClickListener(v -> submitFine());
+        submitBtn.setOnClickListener(v -> submitFine());
 
         seekBar.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
             @Override
@@ -145,10 +159,6 @@ public final class FineListenActivity extends AppCompatActivity {
         load();
     }
 
-    private StudyFacade facade() {
-        return FeatureHost.facade();
-    }
-
     private void load() {
         Tasks.run(this, () -> {
             ListenGroup g = facade().listenGroup(groupId);
@@ -157,8 +167,9 @@ public final class FineListenActivity extends AppCompatActivity {
             return new Object[]{g, list, record};
         }, (Object[] pack, Throwable error) -> {
             if (error != null) {
-                Ui.toast(this, error.getMessage());
-                finish();
+                if (!handleError(error)) {
+                    finish();
+                }
                 return;
             }
             group = (ListenGroup) pack[0];
@@ -173,7 +184,7 @@ public final class FineListenActivity extends AppCompatActivity {
                     && record.currentIndex >= 0 && record.currentIndex < sentences.size()) {
                 index = record.currentIndex;
             }
-            render();
+            render(true);
         });
     }
 
@@ -188,13 +199,20 @@ public final class FineListenActivity extends AppCompatActivity {
             return;
         }
         index = next;
-        render();
+        showingFull = false;
+        fullBtn.setText("整段");
+        render(true);
     }
 
-    private void render() {
+    /**
+     * @param reloadAudio 换句时要把音频重新装进来；同句重绘（例如从整段切回）时不用，
+     *                    否则会把正在播的进度打断
+     */
+    private void render(boolean reloadAudio) {
         FineSentence s = sentences.get(index);
         progressView.setText("第 " + (index + 1) + " / " + sentences.size() + " 句");
-        enView.setText(s.enText);
+        // 点词查义：和阅读页同一套 WordSpans，句子里的词一样能点
+        WordSpans.bind(enView, s.enText, this::lookupWord);
         cnView.setText(s.cnText);
         cnView.setVisibility(View.GONE);
         cnBtn.setText(R.string.f_show_cn);
@@ -215,19 +233,44 @@ public final class FineListenActivity extends AppCompatActivity {
                     block.reveal(r.correctAnswer);
                     showResult(r);
                 }
+            } else {
+                addTip("这一句没有配套题目。");
             }
         } else {
-            TextView tip = new TextView(this);
-            tip.setText("这一句没有题目，跟着听、跟读就好。");
-            tip.setTextColor(0xFF5B6773);
-            tip.setTextSize(13f);
-            questionHost.addView(tip);
+            addTip("这一句没有题目，跟着听、跟读就好。");
         }
+        submitBtn.setEnabled(s.hasQuestion() && !done.containsKey(s.orderNo));
+        submitBtn.setAlpha(submitBtn.isEnabled() ? 1f : 0.5f);
+        submitBtn.setText(done.containsKey(s.orderNo) ? "已作答" : getString(R.string.f_submit));
 
-        player.stop();
-        playBtn.setText("▶");
-        loadSentenceAudio(s);
-        saveProgress();
+        if (reloadAudio) {
+            player.stop();
+            playBtn.setText("▶");
+            loadSentenceAudio(s);
+            saveProgress();
+        }
+    }
+
+    private void addTip(String text) {
+        TextView tip = new TextView(this);
+        tip.setText(text);
+        tip.setTextColor(0xFF5B6773);
+        tip.setTextSize(13f);
+        int p = Ui.dp(this, 12);
+        tip.setPadding(p, p, p, p);
+        tip.setBackgroundResource(R.drawable.f_bg_card);
+        questionHost.addView(tip, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+    }
+
+    private void lookupWord(String raw) {
+        Tasks.run(this, () -> facade().lookupWord(raw), (DictEntry entry, Throwable error) -> {
+            if (error != null || entry == null) {
+                Ui.toast(this, raw + "：词库里还没有这个词");
+                return;
+            }
+            Ui.alert(this, entry.word, Ui.dictText(entry));
+        });
     }
 
     private void syncPlayButton() {
@@ -259,13 +302,15 @@ public final class FineListenActivity extends AppCompatActivity {
                 Ui.toast(this, "音频没能准备好：" + error.getMessage());
                 return;
             }
+            showingFull = true;
+            fullBtn.setText("回到本句");
             player.play(file);
             syncPlayButton();
         });
     }
 
     private void submitFine() {
-        FineSentence s = sentences.get(index);
+        final FineSentence s = sentences.get(index);
         if (block == null) {
             Ui.toast(this, "这一句没有题目");
             return;
@@ -279,14 +324,19 @@ public final class FineListenActivity extends AppCompatActivity {
             Ui.toast(this, "先选一个答案");
             return;
         }
+        submitBtn.setEnabled(false);
+        submitBtn.setAlpha(0.5f);
         Tasks.run(this, () -> facade().submitFine(groupId, s.orderNo, answer), (JudgeResult r, Throwable error) -> {
             if (error != null) {
-                Ui.toast(this, readable(error));
+                submitBtn.setEnabled(true);
+                submitBtn.setAlpha(1f);
+                handleError(error);
                 return;
             }
             done.put(s.orderNo, r);
             block.reveal(r.correctAnswer);
             showResult(r);
+            submitBtn.setText("已作答");
             if (r.scoreDelta > 0) {
                 Ui.toast(this, "答对了，+" + r.scoreDelta + " 分");
             } else if (!r.correct) {
@@ -326,6 +376,7 @@ public final class FineListenActivity extends AppCompatActivity {
     protected void onPause() {
         super.onPause();
         player.pause();
+        syncPlayButton();
         if (player.isPrepared()) {
             final int position = player.positionMs();
             Tasks.run(() -> {
@@ -340,13 +391,5 @@ public final class FineListenActivity extends AppCompatActivity {
     protected void onDestroy() {
         player.release();
         super.onDestroy();
-    }
-
-    private static String readable(Throwable error) {
-        if (error instanceof ContractException) {
-            String m = error.getMessage();
-            return TextUtils.isEmpty(m) ? "提交失败" : m;
-        }
-        return "提交失败，稍后再试";
     }
 }

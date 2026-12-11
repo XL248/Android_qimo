@@ -7,7 +7,6 @@ import android.view.Gravity;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
-import androidx.appcompat.app.AppCompatActivity;
 
 import java.util.Calendar;
 import java.util.List;
@@ -18,7 +17,7 @@ import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.StudyStats;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.UserProfile;
 
 /** 统计页：总分等级、分模块正确率、近 7 天柱状，末尾是退出登录与清空数据。 */
-public final class ProfileActivity extends AppCompatActivity {
+public final class ProfileActivity extends BaseActivity {
 
     private TextView user;
     private TextView level;
@@ -33,7 +32,7 @@ public final class ProfileActivity extends AppCompatActivity {
         setContentView(R.layout.f_activity_profile);
 
         ((TextView) findViewById(R.id.tv_bar_title)).setText("我的");
-        findViewById(R.id.btn_back).setOnClickListener(v -> finish());
+        bindBack();
 
         user = findViewById(R.id.tv_user);
         level = findViewById(R.id.tv_level);
@@ -60,6 +59,9 @@ public final class ProfileActivity extends AppCompatActivity {
             return s;
         }, (Snapshot s, Throwable error) -> {
             if (error != null) {
+                if (handleError(error)) {
+                    return;
+                }
                 startActivity(new Intent(this, LoginActivity.class));
                 finish();
                 return;
@@ -207,7 +209,7 @@ public final class ProfileActivity extends AppCompatActivity {
             return null;
         }, (Object ignored, Throwable error) -> {
             if (error != null) {
-                Ui.toast(this, error.getMessage());
+                handleError(error);
                 return;
             }
             Ui.toast(this, "已清空");

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+        页面主题：只管状态栏 / 导航栏配色与输入法弹出方式。
+        真正的按钮、卡片样式都在各个 drawable 里，这里不重复定义。
+
+        状态栏跟顶栏同为主题蓝，视觉上连成一片；导航栏跟页面底色一致，
+        避免底部的系统栏把深蓝按钮压得看不出来。
+    -->
+    <style name="Theme.Cet4.Page" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/f_primary</item>
+        <item name="android:navigationBarColor">@color/f_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <!-- API 27+ 才认这个属性，低版本会被忽略，不影响低配机 -->
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+        <item name="android:windowBackground">@color/f_bg</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+    </style>
+
+</resources>

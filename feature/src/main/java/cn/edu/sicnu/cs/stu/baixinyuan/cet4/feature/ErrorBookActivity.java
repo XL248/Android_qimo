@@ -10,7 +10,6 @@ import android.widget.ListView;
 import android.widget.TextView;
 
 import androidx.appcompat.app.AlertDialog;
-import androidx.appcompat.app.AppCompatActivity;
 
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
@@ -23,7 +22,7 @@ import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.api.StudyFacade;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.ErrorItem;
 
 /** 错题本：按模块筛选，点开可看解析，未订正的能标记订正（+1 分）。 */
-public final class ErrorBookActivity extends AppCompatActivity {
+public final class ErrorBookActivity extends BaseActivity {
 
     private final List<ErrorItem> items = new ArrayList<>();
     private final TextView[] tabs = new TextView[4];
@@ -36,7 +35,7 @@ public final class ErrorBookActivity extends AppCompatActivity {
         setContentView(R.layout.f_activity_errors);
 
         ((TextView) findViewById(R.id.tv_bar_title)).setText("错题本");
-        findViewById(R.id.btn_back).setOnClickListener(v -> finish());
+        bindBack();
 
         tabs[0] = findViewById(R.id.tab_all);
         tabs[1] = findViewById(R.id.tab_read);
@@ -73,7 +72,7 @@ public final class ErrorBookActivity extends AppCompatActivity {
         int module = filter;
         Tasks.run(this, () -> facade.errors(module), (List<ErrorItem> list, Throwable error) -> {
             if (error != null) {
-                Ui.toast(this, error.getMessage());
+                handleError(error);
                 return;
             }
             items.clear();
@@ -111,7 +110,7 @@ public final class ErrorBookActivity extends AppCompatActivity {
         StudyFacade facade = FeatureHost.facade();
         Tasks.run(this, () -> facade.fixError(item.qId), (Boolean ok, Throwable error) -> {
             if (error != null) {
-                Ui.toast(this, error.getMessage());
+                handleError(error);
                 return;
             }
             if (ok != null && ok) {
@@ -124,7 +123,7 @@ public final class ErrorBookActivity extends AppCompatActivity {
     }
 
     private String subtitleOf(ErrorItem item) {
-        return "你选 " + (TextUtils.isEmpty(item.wrongAnswer) ? "—" : item.wrongAnswer)
+        return "你选 " + (TextUtils.isEmpty(item.wrongAnswer) ? "未作答" : item.wrongAnswer)
                 + " · 正确 " + item.correctAnswer;
     }
 

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 选项常态：白底细描边，按下给一点反馈 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <solid android:color="#FAFBFC" />
+            <corners android:radius="12dp" />
+            <stroke android:width="1dp" android:color="#E6E9EE" />
+        </shape>
+    </item>
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#EDF1FA" />
+            <corners android:radius="12dp" />
+            <stroke android:width="1dp" android:color="@color/f_primary" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/f_card" />
+            <corners android:radius="12dp" />
+            <stroke android:width="1dp" android:color="#DCE1E8" />
+        </shape>
+    </item>
+</selector>

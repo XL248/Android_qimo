@@ -1,127 +1,1442 @@
 {
- "reliable": {
-  "phonetic": "/rɪˈlaɪəbl/",
-  "pos": "adj.",
-  "meaning": "可靠的"
+ "rabbit": {
+  "meaning": "n. 兔子；vi. 猎兔；vt. 让...见鬼去；【标签】四级大纲",
+  "phonetic": "/'ræbit/",
+  "pos": ""
+ },
+ "race": {
+  "meaning": "n. 种族, 人种, 赛跑, 比赛, 急流, 人类, 同道, 姜根；vi. 赛跑, 竞赛, 疾走；vt. 与...赛跑, 使疾走, 使猛转；[计] 竞争; 追赶; 欧州高级通信研究开发计划；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/reis/",
+  "pos": ""
+ },
+ "racial": {
+  "meaning": "a. 人种的, 种族的；【标签】高频词、四级大纲",
+  "phonetic": "/'reiʃәl/",
+  "pos": ""
+ },
+ "rack": {
+  "meaning": "n. 架, 行李架, 饲草架, 搁物架, 痛苦, 折磨, 齿条, 行云团；vt. 把...放在架上, 在架上制作, 折磨, 使痛苦, 压榨, 榨取, 猛烈撕拉, 拷问；vi. 变形, 倾斜, (云)随风飘, (马)小步跑；[计] 机架；【标签】四级大纲",
+  "phonetic": "/ræk/",
+  "pos": ""
+ },
+ "racket": {
+  "meaning": "n. 球拍, 喧闹, 杂乱无章；vi. 喧闹；vt. 用球拍打；【标签】四级大纲",
+  "phonetic": "/'rækit/",
+  "pos": ""
+ },
+ "radar": {
+  "meaning": "n. 雷达, 无线电探测器；[计] 雷达图；【标签】四级大纲",
+  "phonetic": "/'reidә/",
+  "pos": ""
+ },
+ "radiate": {
+  "meaning": "vt. 放射, 散发, 辐射, 传播, 广播；vi. 发光, 辐射, 流露；a. 有射线的, 辐射状的；【标签】四级大纲",
+  "phonetic": "/'reidieit/",
+  "pos": ""
+ },
+ "radiation": {
+  "meaning": "n. 辐射；【标签】四级大纲",
+  "phonetic": "/.reidi'eiʃәn/",
+  "pos": ""
+ },
+ "radio": {
+  "meaning": "n. 无线电, 收音机, 无线电报, 无线电广播, 无线电台；v. 用无线电发送；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'reidiәu/",
+  "pos": ""
+ },
+ "radioactive": {
+  "meaning": "a. 放射性的, 有放射能的；【标签】四级大纲",
+  "phonetic": "/.reidiәu'æktiv/",
+  "pos": ""
+ },
+ "radioactivity": {
+  "meaning": "n. 放射性；【标签】四级大纲",
+  "phonetic": "/.reidiәuæk'tiviti/",
+  "pos": ""
+ },
+ "radish": {
+  "meaning": "n. 小萝卜；【标签】四级大纲",
+  "phonetic": "/'rædiʃ/",
+  "pos": ""
+ },
+ "radium": {
+  "meaning": "n. 镭；【标签】四级大纲",
+  "phonetic": "/'reidiәm/",
+  "pos": ""
+ },
+ "radius": {
+  "meaning": "n. 半径, 范围, 辐射光线；[电] 半径；【标签】四级大纲",
+  "phonetic": "/'reidiәs/",
+  "pos": ""
+ },
+ "rag": {
+  "meaning": "n. 碎布, 抹布, 碎片, 碎屑, 少量, 破旧衣服；vt. 责骂, 揶揄, 戏弄；vi. 喧闹；【标签】四级大纲",
+  "phonetic": "/ræg/",
+  "pos": ""
+ },
+ "rage": {
+  "meaning": "n. 愤怒, 情绪激动, 狂暴；vi. 大怒, 狂吹, 流行；【标签】四级大纲",
+  "phonetic": "/reidʒ/",
+  "pos": ""
+ },
+ "raid": {
+  "meaning": "n. 袭击, 突袭, 搜捕；v. 奇袭, 搜捕；[计] 廉价磁盘冗余阵列；【标签】四级大纲",
+  "phonetic": "/reid/",
+  "pos": ""
+ },
+ "rail": {
+  "meaning": "n. 横杆, 围栏, 栏杆, 铁轨, 扶手, 秧鸡；vt. 以横木围栏, 给...铺铁轨；vi. 责骂, 抱怨；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/reil/",
+  "pos": ""
+ },
+ "railroad": {
+  "meaning": "n. 铁路, 铁路公司；vt. 铺设铁路, 用铁路运输；vi. 在铁路工作；【标签】四级大纲",
+  "phonetic": "/'reilrәud/",
+  "pos": ""
+ },
+ "railway": {
+  "meaning": "n. 铁路, 轨道；[经] 铁路；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'reilwei/",
+  "pos": ""
+ },
+ "rain": {
+  "meaning": "n. 雨, 下雨, 雨天；vi. 下雨；vt. 使大量落下；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/rein/",
+  "pos": ""
+ },
+ "rainbow": {
+  "meaning": "n. 彩虹；a. 五彩缤纷的；【标签】四级大纲",
+  "phonetic": "/'reinbәu/",
+  "pos": ""
+ },
+ "rainy": {
+  "meaning": "a. 下雨的, 多雨的；【标签】四级大纲",
+  "phonetic": "/'reini/",
+  "pos": ""
+ },
+ "raise": {
+  "meaning": "n. 上升, 高地, 增高；vt. 升起, 举起, 唤起, 提高, 使出现, 使复活, 提出, 筹集, 饲养；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/reiz/",
+  "pos": ""
+ },
+ "raising": {
+  "meaning": "[机] 起油",
+  "phonetic": "/'reiziŋ/",
+  "pos": ""
+ },
+ "rake": {
+  "meaning": "n. 耙子, 钱耙, 斜度, 浪子；v. 搜索, 掠过, (用耙子)耙, (使)倾斜；【标签】四级大纲",
+  "phonetic": "/reik/",
+  "pos": ""
  },
  "range": {
-  "phonetic": "/reɪndʒ/",
-  "pos": "n.",
-  "meaning": "范围"
+  "meaning": "n. 排, 行, 山脉, 范围, 行列, 射程；vt. 排列, 归类于, 使并列, 放牧；vi. 平行, 延伸, 漫游；[计] 量程; 范围; 域; 距离；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'reindʒ/",
+  "pos": ""
+ },
+ "rank": {
+  "meaning": "n. 等级, 排, 横列, 队伍, 阶级；a. 茂密丛生的, 恶臭的, 十足的, 粗俗的；vt. 排列, 归类于, 把...分等；vi. 列为, 列队；n. 秩；[计] 秩；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ræŋk/",
+  "pos": ""
+ },
+ "rapid": {
+  "meaning": "a. 迅速的, 飞快的, 急促的, 陡的；n. 急流；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ræpid/",
+  "pos": ""
+ },
+ "rapidly": {
+  "meaning": "adv. 飞快地, 迅速地, 赶紧地；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ræpidli/",
+  "pos": ""
+ },
+ "rare": {
+  "meaning": "a. 稀罕的, 罕有的, 珍奇的, 稀薄的, 半熟的, 非常好的；adv. 非常；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/rєә/",
+  "pos": ""
+ },
+ "rarely": {
+  "meaning": "adv. 很少地, 罕有地；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'rєәli/",
+  "pos": ""
+ },
+ "rat": {
+  "meaning": "n. 鼠, 卑鄙的人, 破坏者, 变节者；vi. 捕鼠, 变节；vt. 弄蓬松；【标签】四级大纲",
+  "phonetic": "/ræt/",
+  "pos": ""
+ },
+ "rate": {
+  "meaning": "n. 比率, 率, 速度, 价格, 费用, 等级；vt. 估价, 认为, 鉴定等级, 责骂；vi. 被评价, 责骂；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/reit/",
+  "pos": ""
+ },
+ "rather": {
+  "meaning": "adv. 宁可, 稍微, 相当；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ræðә/",
+  "pos": ""
+ },
+ "ratio": {
+  "meaning": "n. 比, 比率；【标签】高频词、四级大纲",
+  "phonetic": "/'reiʃәu/",
+  "pos": ""
+ },
+ "rational": {
+  "meaning": "a. 理性的, 合理的；n. 有理数；【标签】四级大纲",
+  "phonetic": "/'ræʃәnl/",
+  "pos": ""
+ },
+ "raw": {
+  "meaning": "n. 擦伤处, 半成品；a. 生的, 未加工的, 生疏的, 不成熟的, 阴冷的, 刺痛的, 擦掉皮的；vt. 擦伤；[计] 写后读；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/rɒ:/",
+  "pos": ""
+ },
+ "ray": {
+  "meaning": "n. 光线, 射线, 闪烁, 光辉；vi. 射出光线, 浮现, 放射光线；vt. 放射, 显出；【标签】四级大纲",
+  "phonetic": "/rei/",
+  "pos": ""
+ },
+ "razor": {
+  "meaning": "n. 剃刀；vt. 剃；【标签】四级大纲",
+  "phonetic": "/'reizә/",
+  "pos": ""
+ },
+ "reach": {
+  "meaning": "n. 伸出, 延伸, 区域, 范围, 流域, 岬；vt. 到达, 达到, 伸出, 延伸, 影响；vi. 达到, 延伸, 伸出手, 传到；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ri:tʃ/",
+  "pos": ""
+ },
+ "react": {
+  "meaning": "vi. 起反应, 起作用, 反攻；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'ækt/",
+  "pos": ""
+ },
+ "reaction": {
+  "meaning": "n. 反应, 反作用, 反动；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'ækʃәn/",
+  "pos": ""
+ },
+ "read": {
+  "meaning": "v. 读, 阅读, 理解；a. 有学问的；n. 读取, 阅读；[计] 读取；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ri:d/",
+  "pos": ""
+ },
+ "reader": {
+  "meaning": "n. 读者, 读物, 文选, 校对人, 讲师；[计] 阅读程序; 阅读器；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ri:dә/",
+  "pos": ""
+ },
+ "readily": {
+  "meaning": "adv. 迅速地, 轻易地, 乐意地；【标签】高频词、四级大纲",
+  "phonetic": "/'redili/",
+  "pos": ""
+ },
+ "reading": {
+  "meaning": "n. 阅读, 知识, 读物；a. 阅读的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ri:diŋ/",
+  "pos": ""
+ },
+ "ready": {
+  "meaning": "n. 预备好的状态, 现款；a. 准备好的, 备用的, 可以使用的；adv. 预先, 迅速；vt. 使准备好；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'redi/",
+  "pos": ""
+ },
+ "real": {
+  "meaning": "a. 真的, 真实的, 实际的, 实在的, 不动(产)的, 实数的；n. 实数, 现实；adv. 真正地；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'riәl/",
+  "pos": ""
+ },
+ "reality": {
+  "meaning": "n. 实在, 事实, 实体, 逼真；[法] 现实, 实在存在的事物, 实在性；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'æliti/",
+  "pos": ""
+ },
+ "realize": {
+  "meaning": "vt. 了解, 实现, 使显得逼真, 变卖；vi. 变卖；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'riәlaiz/",
+  "pos": ""
+ },
+ "really": {
+  "meaning": "adv. 实际上, 真实地, 实在；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'riәli/",
+  "pos": ""
+ },
+ "realm": {
+  "meaning": "n. 王国, 领土, 领域；[计] 领域；【标签】四级大纲",
+  "phonetic": "/relm/",
+  "pos": ""
+ },
+ "reap": {
+  "meaning": "vt. 收割, 收获, 获得；vi. 收割, 得到报应；【标签】四级大纲",
+  "phonetic": "/ri:p/",
+  "pos": ""
+ },
+ "rear": {
+  "meaning": "n. 后面, 背后, 后方；a. 后面的, 背面的, 后方的；vt. 养育, 培养, 饲养, 举起, 树立, 栽种；vi. 高耸, 暴跳；【标签】牛津核心词、四级大纲",
+  "phonetic": "/riә/",
+  "pos": ""
+ },
+ "reason": {
+  "meaning": "n. 理由, 原因, 理智, 道理, 前提, 理性；vt. 说服, 推论, 辩论；vi. 推论, 劝说, 思考；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ri:zn/",
+  "pos": ""
+ },
+ "reasonable": {
+  "meaning": "a. 合理的, 明理的, 适当的；[法] 合理的, 公道的, 正当的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ri:znәbl/",
+  "pos": ""
+ },
+ "rebel": {
+  "meaning": "n. 叛徒, 反叛者；vi. 造反, 反抗, 抵抗, 反感；a. 造反的, 反抗的；【标签】柯林斯4星、四级大纲",
+  "phonetic": "/'rebl/",
+  "pos": ""
+ },
+ "rebellion": {
+  "meaning": "n. 谋反, 叛乱, 反抗；[法] 造反, 反叛, 叛乱；【标签】四级大纲",
+  "phonetic": "/ri'beljәn/",
+  "pos": ""
+ },
+ "recall": {
+  "meaning": "n. 回忆, 召回, 撤消；vt. 回想, 回忆, 召回, 撤消, 使恢复；[计] 检索；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'kɒ:l/",
+  "pos": ""
+ },
+ "receipt": {
+  "meaning": "n. 收据, 收入, 收到；vt. 开...的收据；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ri'si:t/",
+  "pos": ""
+ },
+ "receive": {
+  "meaning": "vt. 收到, 接到, 得到, 接待, 迎接, 承受；vi. 收到, 会客；[计] 接收；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ri'si:v/",
+  "pos": ""
+ },
+ "receiver": {
+  "meaning": "n. 接收器；接受者；收信机；收款员, 接待者；【标签】四级大纲",
+  "phonetic": "/ri'si:vә/",
+  "pos": ""
+ },
+ "recent": {
+  "meaning": "a. 最近的, 近代的, 最新的；[经] 最近的, 新进的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ri:snt/",
+  "pos": ""
+ },
+ "recently": {
+  "meaning": "adv. 最近；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ri:sntli/",
+  "pos": ""
+ },
+ "reception": {
+  "meaning": "n. 接待, 接受, 招待会；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'sepʃәn/",
+  "pos": ""
+ },
+ "recite": {
+  "meaning": "v. 背诵, 朗读, 叙述；【标签】四级大纲",
+  "phonetic": "/ri'sait/",
+  "pos": ""
+ },
+ "recognition": {
+  "meaning": "n. 赞誉, 认得, 识别, 承认, 认可, 认识；[电] 认识；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.rekәg'niʃәn/",
+  "pos": ""
+ },
+ "recognize": {
+  "meaning": "vt. 认出, 认可, 承认, 公认, 识别, 赏识；vi. 承认, 具结；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'rekәgnaiz/",
+  "pos": ""
+ },
+ "recollect": {
+  "meaning": "vt. 回忆, 回想, 忆起；vi. 回忆；【标签】四级大纲",
+  "phonetic": "/.rekә'lekt/",
+  "pos": ""
+ },
+ "recommend": {
+  "meaning": "vt. 推荐, 介绍, 劝告, 使受欢迎, 托付；[经] 建议, 推荐；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/.rekә'mend/",
+  "pos": ""
+ },
+ "recommendation": {
+  "meaning": "n. 推荐, 介绍, 推荐信, 劝告；[经] 建议书；【标签】高频词、四级大纲",
+  "phonetic": "/.rekәmen'deiʃәn/",
+  "pos": ""
+ },
+ "record": {
+  "meaning": "n. 记录, 履历, 档案, 审判记录, 最高纪录, 唱片；vt. 记录, 记载, 标明, 将...录音；vi. 记录, 录音, 可被录音；a. 创纪录的；[计] 录制, 记录；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ri'kɒ:d/",
+  "pos": ""
+ },
+ "recorder": {
+  "meaning": "n. 记录员, 录音机；n. 记录器；[计] 宏录制器, 记录器；【标签】四级大纲",
+  "phonetic": "/ri'kɒ:dә/",
+  "pos": ""
+ },
+ "recover": {
+  "meaning": "vt. 重新获得, 恢复, 复原, 拯救；vi. 痊愈, 复原, 胜诉；[计] 恢复；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'kʌvә/",
+  "pos": ""
+ },
+ "recovery": {
+  "meaning": "n. 恢复, 复原, 痊愈, 重获；[计] 恢复；【标签】高频词、四级大纲",
+  "phonetic": "/ri'kʌvәri/",
+  "pos": ""
+ },
+ "red": {
+  "meaning": "a. 红的, 红色的, 红肿的, 流血的；n. 红色, 红颜料, 赤字；[计] 简化, 减少；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/red/",
+  "pos": ""
  },
  "reduce": {
-  "phonetic": "/rɪˈduːs/",
-  "pos": "v.",
-  "meaning": "减少"
+  "meaning": "vt. 减少, 分解, 降低, 使衰退, 把...分解, 把...归纳；vi. 减少, 减肥, 缩小；[计] 缩小；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'dju:s/",
+  "pos": ""
+ },
+ "reduction": {
+  "meaning": "n. 减少, 缩影, 变化；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'dʌkʃәn/",
+  "pos": ""
+ },
+ "reed": {
+  "meaning": "n. 芦苇, 芦笛, 簧舌, 纤弱的人；vt. 用芦苇盖, 用小凸嵌线装饰；【标签】四级大纲",
+  "phonetic": "/ri:d/",
+  "pos": ""
+ },
+ "reel": {
+  "meaning": "n. 卷轴, 一卷, 纺车, 旋转, 蹒跚；vt. 卷...于轴上, 绕, 使旋转；vi. 蹒跚地走, 旋转, 眩晕, 摇晃, 退缩；[计] 卷; 盘；【标签】四级大纲",
+  "phonetic": "/ri:l/",
+  "pos": ""
+ },
+ "refer": {
+  "meaning": "vt. 提交, 归诸于, 把...提交, 使求助于；vi. 提到, 涉及, 查阅, 查询, 咨询；【标签】柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'fә:/",
+  "pos": ""
+ },
+ "reference": {
+  "meaning": "n. 参考, 索引, 参照；vt. 给...加上参考资料；vt. 引用；[计] 引用；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'refәrәns/",
+  "pos": ""
+ },
+ "refine": {
+  "meaning": "vt. 精炼, 净化, 使优雅, 使精炼；vi. 被精炼, 被净化；【标签】四级大纲",
+  "phonetic": "/ri'fain/",
+  "pos": ""
  },
  "reflect": {
-  "phonetic": "/rɪˈflekt/",
-  "pos": "v.",
-  "meaning": "反映；反思"
+  "meaning": "vt. 反射, 反映, 招致, 深思；vi. 被反射, 映出, 深思, 考虑, 指责；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'flekt/",
+  "pos": ""
+ },
+ "reflection": {
+  "meaning": "n. 反映, 沉思, 映像, 想法, 责难；[计] 反射；【标签】高频词、四级大纲",
+  "phonetic": "/ri'flekʃәn/",
+  "pos": ""
+ },
+ "reflexion": {
+  "meaning": "n.反射；映象；反映；【标签】四级大纲",
+  "phonetic": "/ri'flekʃәn/",
+  "pos": ""
  },
  "reform": {
-  "phonetic": "/rɪˈfɔːrm/",
-  "pos": "n.",
-  "meaning": "改革"
+  "meaning": "n. 改革, 改正, 改造；vt. 改革, 改过, 革新, 重整；vi. 革新, 改过；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'fɒ:m/",
+  "pos": ""
+ },
+ "refresh": {
+  "meaning": "vt. 使清新, 使恢复, 使生气蓬勃；vi. 提起精神, 恢复精神, 吃点心, 喝饮料；vt. 刷新, 重新整理；[计] 刷新, 重新整理；【标签】四级大纲",
+  "phonetic": "/ri'freʃ/",
+  "pos": ""
+ },
+ "refreshment": {
+  "meaning": "n. 点心, 起提神作用的事物, 精神爽快；【标签】四级大纲",
+  "phonetic": "/ri'freʃmәnt/",
+  "pos": ""
+ },
+ "refrigerator": {
+  "meaning": "n. 电冰箱, 冷藏库；[计] 冷冻机; 致冷器；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ri'fridʒәreitә/",
+  "pos": ""
+ },
+ "refuge": {
+  "meaning": "n. 避难所, 安全地带, 避难, 庇护；vi. 躲避；vt. 给予...庇护；【标签】四级大纲",
+  "phonetic": "/'refju:dʒ/",
+  "pos": ""
+ },
+ "refusal": {
+  "meaning": "n. 拒绝, 推却, 优先决定权；[法] 拒绝, 谢绝, 取舍权；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ri'fju:zl/",
+  "pos": ""
  },
  "refuse": {
-  "phonetic": "/rɪˈfjuːz/",
-  "pos": "v.",
-  "meaning": "拒绝"
+  "meaning": "vt. 拒绝, 谢绝；vi. 拒绝；n. 废物；a. 扔掉的, 无用的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'fju:z/",
+  "pos": ""
+ },
+ "refute": {
+  "meaning": "vt. 反驳, 驳斥；驳倒；【标签】四级大纲",
+  "phonetic": "/ri'fju:t. ri:-/",
+  "pos": ""
  },
  "regard": {
-  "phonetic": "/rɪˈɡɑːrd/",
-  "pos": "v.",
-  "meaning": "认为"
+  "meaning": "n. 关心, 注意, 尊敬, 关系, 问候；vt. 视为, 注意, 考虑, 和...有关, 看待；vi. 注视, 注意；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'gɑ:d/",
+  "pos": ""
+ },
+ "regarding": {
+  "meaning": "prep. 关于；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'gɑ:diŋ/",
+  "pos": ""
+ },
+ "regardless": {
+  "meaning": "a. 不管, 不注意, 不顾；【标签】高频词、四级大纲",
+  "phonetic": "/ri'gɑ:dlis/",
+  "pos": ""
  },
  "region": {
-  "phonetic": "/ˈriːdʒən/",
-  "pos": "n.",
-  "meaning": "地区"
+  "meaning": "n. 区域, 地带, 地区, 领域, 范围, 区；[计] 区, 区域；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ri:dʒәn/",
+  "pos": ""
+ },
+ "register": {
+  "meaning": "n. 寄存器, 记录, 登记簿, 注册；vt. 记录, 注册, 提示, 表达, 把...挂号；vi. 登记, 注册, 挂号；[计] 寄存器；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'redʒistә/",
+  "pos": ""
+ },
+ "registration": {
+  "meaning": "n. 登记, 挂号, 注册；[计] 登记; 定位; 对齐; 记录",
+  "phonetic": "/.redʒi'streiʃәn/",
+  "pos": ""
+ },
+ "regret": {
+  "meaning": "n. 遗憾, 后悔, 悔恨, 抱歉, 歉意；vt. 为...感到遗憾, 后悔, 惋惜, 懊悔, 抱歉；vi. 感到抱歉；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ri'gret/",
+  "pos": ""
+ },
+ "regular": {
+  "meaning": "a. 规则的, 常例的, 有秩序的, 整齐的, 等边的, 定期的, 经常的, 合格的, 常备军的；n. 正规军, 正式队员；adv. 经常地；n. 正常体；[计] 正常体；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'regjulә/",
+  "pos": ""
+ },
+ "regularly": {
+  "meaning": "adv. 有规则地, 一丝不苟地, 正式地；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'regjulәli/",
+  "pos": ""
  },
  "regulate": {
-  "phonetic": "/ˈreɡjuleɪt/",
-  "pos": "v.",
-  "meaning": "规范；管理"
+  "meaning": "vt. 管理, 控制, 调节, 调整, 校准；[经] 控制, 管理；【标签】四级大纲",
+  "phonetic": "/'regjuleit/",
+  "pos": ""
+ },
+ "regulation": {
+  "meaning": "n. 规则, 管理, 调整；[计] 调整; 规章; 规则; 调节；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.regju'leiʃәn/",
+  "pos": ""
+ },
+ "rehearsal": {
+  "meaning": "n. 预演, 排演, 练习, 叙述, 复述；[法] 详述, 列举事实, 复述；【标签】四级大纲",
+  "phonetic": "/ri'hә:sl/",
+  "pos": ""
+ },
+ "reign": {
+  "meaning": "v. 为王，为君；当政；统治；【标签】四级大纲",
+  "phonetic": "/rein/",
+  "pos": ""
+ },
+ "rein": {
+  "meaning": "n. 缰绳, 统治, 支配；vt. 驾驭, 以缰绳控制, 控制；vi. 勒住马；【标签】四级大纲",
+  "phonetic": "/rein/",
+  "pos": ""
+ },
+ "reinforce": {
+  "meaning": "vt. 加强, 增援, 补充；vi. 求援, 得到增援；n. 加固材料；【标签】高频词、四级大纲",
+  "phonetic": "/.ri:in'fɒ:s/",
+  "pos": ""
  },
  "reject": {
-  "phonetic": "/rɪˈdʒekt/",
-  "pos": "v.",
-  "meaning": "拒绝"
+  "meaning": "n. 被拒之人, 被弃之物, 不合格品, 次品；vt. 拒绝, 抵制, 否决, 驳回, 丢弃, 呕出；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'dʒekt/",
+  "pos": ""
+ },
+ "rejoice": {
+  "meaning": "vt. 使欢喜；vi. 欣喜, 高兴, 庆祝；【标签】四级大纲",
+  "phonetic": "/ri'dʒɒis/",
+  "pos": ""
  },
  "relate": {
-  "phonetic": "/rɪˈleɪt/",
-  "pos": "v.",
-  "meaning": "关联"
+  "meaning": "vt. 讲, 叙述, 使互相关联；vi. 有关, 符合, 相处得好；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'leit/",
+  "pos": ""
+ },
+ "relation": {
+  "meaning": "n. 关系, 联系, 叙述, 故事, 家属, 亲戚；[计] 关系；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'leiʃәn/",
+  "pos": ""
+ },
+ "relationship": {
+  "meaning": "n. 关系, 关联；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'leiʃәnʃip/",
+  "pos": ""
+ },
+ "relative": {
+  "meaning": "n. 亲戚, 关系词；a. 有关系的, 相对的, 比较的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'relәtiv/",
+  "pos": ""
+ },
+ "relatively": {
+  "meaning": "adv. 相对地, 比较地, 相当地, 相关地；[计] 相对地；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'relәtivli/",
+  "pos": ""
+ },
+ "relativity": {
+  "meaning": "n. 有关系, 相关性, 相对性；【标签】四级大纲",
+  "phonetic": "/.relә'tiviti/",
+  "pos": ""
+ },
+ "relax": {
+  "meaning": "vi. 放松, 松懈, 松弛, 变从容, 休息, 休养；vt. 使松弛, 缓和, 使松懈, 使休息；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'læks/",
+  "pos": ""
  },
  "release": {
-  "phonetic": "/rɪˈliːs/",
-  "pos": "v.",
-  "meaning": "发布；释放"
+  "meaning": "n. 释放, 发泄, 豁免, 发行, 释放证书；vt. 释放, 解除, 放松, 豁免, 免除, 发布, 放弃, 让与；n. 发布；[计] 版本, 发布；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ri'li:s/",
+  "pos": ""
+ },
+ "relevant": {
+  "meaning": "a. 有关联的, 有关系的, 适当的, 相应的；[法] 有关的, 相关的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'relivәnt/",
+  "pos": ""
+ },
+ "reliability": {
+  "meaning": "n. 信度, 可靠性；[计] 可靠性；【标签】四级大纲",
+  "phonetic": "/ri.laiә'biliti/",
+  "pos": ""
+ },
+ "reliable": {
+  "meaning": "a. 可靠的, 可信赖的；[法] 可靠的, 可信赖的, 确实的；【标签】四级大纲",
+  "phonetic": "/ri'laiәbl/",
+  "pos": ""
+ },
+ "reliance": {
+  "meaning": "n. 信任, 信赖, 受信赖的人(或事)；[法] 信任, 信赖, 信心；【标签】四级大纲",
+  "phonetic": "/ri'laiәns/",
+  "pos": ""
+ },
+ "relief": {
+  "meaning": "n. 减轻, 解除, 救济, 安慰, 调剂, 浮雕, 换班, (地势的)起伏；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'li:f/",
+  "pos": ""
+ },
+ "relieve": {
+  "meaning": "vt. 减轻, 救济, 解除, 使免除, 换...的班, 使得到调剂, 使不单调, 衬托, 使显著；vi. 救济, 当替补投手, 呈鲜明突出；【标签】四级大纲",
+  "phonetic": "/ri'li:v/",
+  "pos": ""
+ },
+ "religion": {
+  "meaning": "n. 宗教, 信仰；[法] 宗教, 宗教信仰, 信仰；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'lidʒәn/",
+  "pos": ""
+ },
+ "religious": {
+  "meaning": "a. 宗教性的, 虔诚的, 宗教上的, 严谨的；n. 修道士, 出家人；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'lidʒәs/",
+  "pos": ""
+ },
+ "reluctant": {
+  "meaning": "a. 不情愿的, 勉强的；[法] 不愿的, 勉强的, 难以处理的；【标签】四级大纲",
+  "phonetic": "/ri'lʌktәnt/",
+  "pos": ""
+ },
+ "rely": {
+  "meaning": "vi. 信赖, 依赖, 信任；【标签】高频词、四级大纲",
+  "phonetic": "/ri'lai/",
+  "pos": ""
  },
  "remain": {
-  "phonetic": "/rɪˈmeɪn/",
-  "pos": "v.",
-  "meaning": "保持；剩下"
+  "meaning": "vi. 保持, 逗留, 剩余；[法] 停留, 居住, 继续；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ri'mein/",
+  "pos": ""
+ },
+ "remains": {
+  "meaning": "n. 剩余物, 废墟, 残余；[法] 遗体, 尸体, 遗骸；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ri'meins/",
+  "pos": ""
+ },
+ "remark": {
+  "meaning": "n. 评论, 注意；vi. 评论, 谈论；[计] 注释；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'mɑ:k/",
+  "pos": ""
+ },
+ "remarkable": {
+  "meaning": "a. 不平常的, 值得注意的, 显著的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'mɑ:kәbl/",
+  "pos": ""
+ },
+ "remedy": {
+  "meaning": "n. 药物, 治疗法, 治疗, 补救, 赔偿；vt. 治疗, 补救, 矫正, 改善, 修补, 修缮；【标签】四级大纲",
+  "phonetic": "/'remidi/",
+  "pos": ""
+ },
+ "remember": {
+  "meaning": "vt. 记得, 回忆起, 记住, 铭记, 纪念；vi. 记得；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ri'membә/",
+  "pos": ""
+ },
+ "remind": {
+  "meaning": "vt. 提醒, 使想起；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'maind/",
+  "pos": ""
+ },
+ "reminds": {
+  "meaning": "v. 使想起( remind的第三人称单数 ); 提醒",
+  "phonetic": "/riˈmaindz/",
+  "pos": ""
+ },
+ "remote": {
+  "meaning": "a. 遥远的, 偏僻的, 疏远的, 微少的；[计] 远程, 远程访问实用程序；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'mәut/",
+  "pos": ""
+ },
+ "removal": {
+  "meaning": "n. 移动, 移居, 迁移, 排除, 切除；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ri'mu:vl/",
+  "pos": ""
  },
  "remove": {
-  "phonetic": "/rɪˈmuːv/",
-  "pos": "v.",
-  "meaning": "移除"
+  "meaning": "vt. 移动, 调动, 除去, 迁移, 开除, 移交；vi. 迁移, 移动, 搬家；n. 班级, 升级, 移动, 搬家, 间距；[计] 删除；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'mu:v/",
+  "pos": ""
+ },
+ "render": {
+  "meaning": "vt. 回报, 给于, 付给, 汇报, 提出, 舍弃, 反映, 表示, 表演, 致使, 执行, 实施；vi. 给予补偿；n. 交纳, 打底；【标签】四级大纲",
+  "phonetic": "/'rendә/",
+  "pos": ""
+ },
+ "renew": {
+  "meaning": "vt. 使更新, 使恢复, 复兴, 修补, 补充, 继续, 重订, 重申, 续借；vi. 更新, 重新开始；【标签】四级大纲",
+  "phonetic": "/ri'nju:/",
+  "pos": ""
+ },
+ "rent": {
+  "meaning": "n. 租金, 房租, 出租物, 裂缝, 破裂处, 分裂；vt. 租用, 租出；vi. 出租；a. 分裂的, 破裂的；rend的过去式和过去分词；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/rent/",
+  "pos": ""
+ },
+ "repair": {
+  "meaning": "n. 修理, 补救, 修复；vt. 修理, 修补, 补救, 恢复, 补偿；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'pєә/",
+  "pos": ""
+ },
+ "repeat": {
+  "meaning": "n. 重复, 反复；vt. 重做, 重复, 复述, 使再现, 复制；vi. 重复；[计] 重复；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'pi:t/",
+  "pos": ""
+ },
+ "repeatedly": {
+  "meaning": "adv. 重复地, 再三地；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ri'pi:tidli/",
+  "pos": ""
+ },
+ "repent": {
+  "meaning": "vi. 后悔, 懊悔, 忏悔；vt. 后悔；a. 匍匐生根的；【标签】四级大纲",
+  "phonetic": "/ri'pent/",
+  "pos": ""
+ },
+ "repetition": {
+  "meaning": "n. 重复, 背诵, 循环, 复制品, 副本；[机] 重复, 反复；【标签】四级大纲",
+  "phonetic": "/.repi'tiʃәn/",
+  "pos": ""
+ },
+ "replace": {
+  "meaning": "vt. 代替, 替换, 放回, 归还；[计] 替换; DOS外部命令:取代或更新文件；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'pleis/",
+  "pos": ""
+ },
+ "reply": {
+  "meaning": "n. 答复, 回答, 答辩；vi. 答复, 回答, 回击, 反响, 答辩；vt. 回答；[计] 答复；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'plai/",
+  "pos": ""
+ },
+ "report": {
+  "meaning": "n. 报告, 报道, 传说, 案情报告, 爆炸声, 成绩单；vt. 报告, 汇报, 转述, 报道, 揭发, 使报到；vi. 报告, 写报道, 报到；[计] 报告；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ri'pɒ:t/",
+  "pos": ""
+ },
+ "reported": {
+  "meaning": "a. 报告的；据报道的",
+  "phonetic": "/ri'pɔ:tid/",
+  "pos": ""
+ },
+ "reporter": {
+  "meaning": "n. 记者, 报告者；【标签】柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'pɒ:tә/",
+  "pos": ""
+ },
+ "represent": {
+  "meaning": "vt. 表现, 表示, 描绘, 讲述, 代表, 象征, 回忆, 再赠送, 再上演；vi. 提出异议；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/.repri'zent/",
+  "pos": ""
+ },
+ "representative": {
+  "meaning": "n. 代表, 众议员, 典型；a. 描写的, 表现的, 代理的, 代表的, 代议制的, 典型的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/.repri'zentәtiv/",
+  "pos": ""
+ },
+ "reproach": {
+  "meaning": "n. 责备, 耻辱；vt. 责备, 申斥, 使丢脸；【标签】四级大纲",
+  "phonetic": "/ri'prәutʃ/",
+  "pos": ""
+ },
+ "reproduce": {
+  "meaning": "v. 繁殖, 再生, 复制, 生殖；[计] 复制；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.ri:prә'dju:s/",
+  "pos": ""
+ },
+ "republic": {
+  "meaning": "n. 共和国, 共和政体, 团体, 界；【标签】柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'pʌblik/",
+  "pos": ""
+ },
+ "republican": {
+  "meaning": "n. 共和主义者, 共和党员；a. 共和政体的, 共和国的, 共和主义的；【标签】柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'pʌblikәn/",
+  "pos": ""
+ },
+ "reputation": {
+  "meaning": "n. 名誉, 名声, 声望；[法] 名声, 名誉, 公认证据；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.repju'teiʃәn/",
+  "pos": ""
+ },
+ "request": {
+  "meaning": "n. 请求, 需要, 申请书；vt. 请求, 要求, 邀请；[计] 请求；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'kwest/",
+  "pos": ""
  },
  "require": {
-  "phonetic": "/rɪˈkwaɪər/",
-  "pos": "v.",
-  "meaning": "需要"
+  "meaning": "vt. 需要, 命令, 要求；[法] 需要, 要求, 命令；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'kwaiә/",
+  "pos": ""
+ },
+ "requirement": {
+  "meaning": "n. 需求, 必要条件, 要求；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'kwaiәmәnt/",
+  "pos": ""
+ },
+ "rescue": {
+  "meaning": "n. 援救, 解救, 营救；vt. 援救, 救出, 营救；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'reskju:/",
+  "pos": ""
  },
  "research": {
-  "phonetic": "/rɪˈsɜːrtʃ/",
-  "pos": "n.",
-  "meaning": "研究"
+  "meaning": "n. 研究, 调查, 考察；vi. 研究, 调查；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ri'sә:tʃ/",
+  "pos": ""
+ },
+ "researcher": {
+  "meaning": "n. 研究人员；【标签】高频词、四级大纲",
+  "phonetic": "/ri:'sә:tʃә/",
+  "pos": ""
+ },
+ "researchers": {
+  "meaning": "n. 研究员, 调查者( researcher的复数形式 )",
+  "phonetic": "/'rɪsɜ:tʃəz/",
+  "pos": ""
+ },
+ "resemble": {
+  "meaning": "vt. 相似, 类似；【标签】四级大纲",
+  "phonetic": "/ri'zembl/",
+  "pos": ""
  },
  "reserve": {
-  "phonetic": "/rɪˈzɜːrv/",
-  "pos": "v.",
-  "meaning": "预订；保留"
+  "meaning": "n. 储备品, 贮量, 后备军, 自然保护区, 保留, 拘谨, 节制, 储备金；vt. 保留, 保存, 预订, 延期, 推迟；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'zә:v/",
+  "pos": ""
+ },
+ "reservoir": {
+  "meaning": "n. 贮水池, 贮藏处, 贮备, 水库；vt. 储藏；【标签】四级大纲",
+  "phonetic": "/'rezәvwɑ:/",
+  "pos": ""
+ },
+ "residence": {
+  "meaning": "n. 住宅, 居留, 驻扎, 居住期间；【标签】四级大纲",
+  "phonetic": "/'rezidәns/",
+  "pos": ""
+ },
+ "resident": {
+  "meaning": "n. 居民, 常驻程序, 居住者, 留鸟；a. 居留的, 定居的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'rezidәnt/",
+  "pos": ""
+ },
+ "resign": {
+  "meaning": "vt. 辞职, 放弃, 使顺从；vi. 辞职, 屈从；【标签】高频词、四级大纲",
+  "phonetic": "/ri'zain/",
+  "pos": ""
+ },
+ "resignation": {
+  "meaning": "n. 辞职, 辞呈, 听从；[经] 辞职；【标签】四级大纲",
+  "phonetic": "/.rezig'neiʃәn/",
+  "pos": ""
+ },
+ "resist": {
+  "meaning": "v. 抵抗, 耐得住, 抵制, 反抗；n. 防染材料；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'zist/",
+  "pos": ""
+ },
+ "resistance": {
+  "meaning": "n. 抵抗力, 反抗, 耐力, 阻力, 电阻；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'zistәns/",
+  "pos": ""
+ },
+ "resistant": {
+  "meaning": "n. 抵抗者, 反抗者；a. 抵抗的, 反抗的, 耐...的；【标签】四级大纲",
+  "phonetic": "/ri'zistәnt/",
+  "pos": ""
+ },
+ "resolution": {
+  "meaning": "n. 解析, 决心, 坚定, 决定, 决议, 消除, 解答, 分解；n. 图形分辨率；[计] 图形分辨率；【标签】柯林斯4星、高频词、四级大纲",
+  "phonetic": "/.rezә'lu:ʃәn/",
+  "pos": ""
  },
  "resolve": {
-  "phonetic": "/rɪˈzɑːlv/",
-  "pos": "v.",
-  "meaning": "解决"
+  "meaning": "vi. 决定, 分解, 决心；vt. 使分解, 解析, 解决, 消除, 决心；n. 决定之事, 决心, 坚决；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'zɒlv/",
+  "pos": ""
+ },
+ "resort": {
+  "meaning": "n. 度假胜地, 手段, 凭借, 常去之地；vi. 诉诸, 常去；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'zɒ:t/",
+  "pos": ""
  },
  "resource": {
-  "phonetic": "/ˈriːsɔːrs/",
-  "pos": "n.",
-  "meaning": "资源"
+  "meaning": "n. 资源, 财力, 办法, 策略, 急智, 消遣；[计] 资源；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'sɒ:s/",
+  "pos": ""
+ },
+ "respect": {
+  "meaning": "n. 尊敬, 尊重, 问候；vt. 尊敬, 注意, 遵守；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'spekt/",
+  "pos": ""
+ },
+ "respectful": {
+  "meaning": "a. 表示尊敬的, 有礼貌的, 谦恭的；【标签】四级大纲",
+  "phonetic": "/ri'spektful/",
+  "pos": ""
+ },
+ "respective": {
+  "meaning": "a. 分别的, 各自的；【标签】四级大纲",
+  "phonetic": "/ri'spektiv/",
+  "pos": ""
+ },
+ "respectively": {
+  "meaning": "adv. 各自地, 独自地, 个别地, 分别地；【标签】高频词、四级大纲",
+  "phonetic": "/ri'spektivli/",
+  "pos": ""
  },
  "respond": {
-  "phonetic": "/rɪˈspɑːnd/",
-  "pos": "v.",
-  "meaning": "回应"
+  "meaning": "vt. 以...回答；vi. 回答, 响应, 回报, 有反应, 承担责任；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'spɒnd/",
+  "pos": ""
+ },
+ "response": {
+  "meaning": "n. 反应, 回答, 响应；[计] 应答；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'spɒns/",
+  "pos": ""
+ },
+ "responsibility": {
+  "meaning": "n. 责任, 职责, 负担, 可靠性；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri.spɒnsә'biliti/",
+  "pos": ""
+ },
+ "responsible": {
+  "meaning": "a. 有责任的, 负责的, 责任重大的；[法] 应负责任的, 有责任的, 能履行责任的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'spɒnsәbl/",
+  "pos": ""
+ },
+ "rest": {
+  "meaning": "n. 休息, 睡眠, 安息, 稍息, 静止, 支架, 休息处, 其余者, 剩余部分；vi. 休息, 睡, 长眠, 安心, 静止, 停止, 安置, 依赖；vt. 使休息, 使支撑, 把...寄托于；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/rest/",
+  "pos": ""
+ },
+ "restaurant": {
+  "meaning": "n. 餐馆, 饭店；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'restәrɒŋ/",
+  "pos": ""
+ },
+ "restaurants": {
+  "meaning": "n. 饭店( restaurant的名词复数 ); 餐馆; 饭馆; 菜馆",
+  "phonetic": "/ˈrestərənts/",
+  "pos": ""
+ },
+ "restless": {
+  "meaning": "a. 不安静的, 慌张的, 休息不充分的；【标签】四级大纲",
+  "phonetic": "/'restlis/",
+  "pos": ""
+ },
+ "restore": {
+  "meaning": "vt. 回复, 恢复, 归还, 修补, 修复；vt. 还原；[计] 还原; DOS外部命令:从备份盘中取回文件；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'stɒ:/",
+  "pos": ""
+ },
+ "restrain": {
+  "meaning": "vt. 抑制, 阻止, 束缚；[法] 抑制, 遏制, 制止；【标签】四级大纲",
+  "phonetic": "/ri'strein/",
+  "pos": ""
+ },
+ "restraint": {
+  "meaning": "n. 抑制, 克制, 束缚；【标签】四级大纲",
+  "phonetic": "/ri'streint/",
+  "pos": ""
  },
  "restrict": {
-  "phonetic": "/rɪˈstrɪkt/",
-  "pos": "v.",
-  "meaning": "限制"
+  "meaning": "vt. 限制, 限定, 约束；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'strikt/",
+  "pos": ""
+ },
+ "restriction": {
+  "meaning": "n. 限制, 限定, 约束；[计] 限定；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'strikʃәn/",
+  "pos": ""
+ },
+ "result": {
+  "meaning": "n. 结果, 成绩, 答案；vi. 产生, 结果, 致使；[计] 结果；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ri'zʌlt/",
+  "pos": ""
+ },
+ "resume": {
+  "meaning": "vt. 重新开始, 取回, 恢复；vi. 再开始；n. 摘要, 个人简历；[计] 继续执行；【标签】四级大纲",
+  "phonetic": "/ri'zju:m/",
+  "pos": ""
+ },
+ "retain": {
+  "meaning": "vt. 保持, 保有, 留住, 记得, 付定金聘请；[经] 保留, 留存；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'tein/",
+  "pos": ""
+ },
+ "retell": {
+  "meaning": "vt. 再讲, 重复, 重说；【标签】四级大纲",
+  "phonetic": "/ri:'tel/",
+  "pos": ""
+ },
+ "retire": {
+  "meaning": "n. 隐居；vi. 引退, 退役, 退休, 退去, 撤退, 退却；vt. 使...撤退, 辞退；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'taiә/",
+  "pos": ""
+ },
+ "retreat": {
+  "meaning": "n. 休息寓所, 撤退, 隐居, 退避；vi. 撤退, 隐退, 向后倾；vt. 退(棋)；【标签】四级大纲",
+  "phonetic": "/ri'tri:t/",
+  "pos": ""
+ },
+ "return": {
+  "meaning": "n. 回来, 返回, 来回票, 归还, 报答, 利润率, 报告书；a. 返回的, 回程的, 报答的, 反向的, 重现的, 复原的；vi. 返回, 归还, 回来；vt. 归还, 还, 回报, 产生, 反射, 报告, 申报, 退回；[计] 返回；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ri'tә:n/",
+  "pos": ""
  },
  "reveal": {
-  "phonetic": "/rɪˈviːl/",
-  "pos": "v.",
-  "meaning": "揭示"
+  "meaning": "vt. 露出, 显示, 透露, 揭露, 泄露, (神)启示；n. 窗侧, 门侧；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'vi:l/",
+  "pos": ""
+ },
+ "revenge": {
+  "meaning": "n. 报仇, 复仇, 报复；vt. 报仇, 报复；【标签】四级大纲",
+  "phonetic": "/ri'vendʒ/",
+  "pos": ""
+ },
+ "reverse": {
+  "meaning": "n. 相反, 背面, 倒退, 挫折, 失败；a. 反面的, 相反的, 反向的, 颠倒的；vt. 使颠倒, 使逆转, 使倒退, 使反向；vi. 倒退, 反向, 倒转, 反转；[计] 反转；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ri'vә:s/",
+  "pos": ""
+ },
+ "review": {
+  "meaning": "n. 检讨, 复习, 回顾, 检阅, 评论；vt. 温习, 检讨, 评论, 再检察, 复审；vi. 复习功课, 写评论；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri'vju:/",
+  "pos": ""
+ },
+ "reviewing": {
+  "meaning": "v. 检验( review的现在分词 ); 复查; 写…的评论文章; 复习功课, 温习功课",
+  "phonetic": "/riˈvju:ɪŋ/",
+  "pos": ""
  },
  "revise": {
-  "phonetic": "/rɪˈvaɪz/",
-  "pos": "v.",
-  "meaning": "修订"
+  "meaning": "n. 校订, 修正, 改样；vt. 校订, 修正, 校正；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ri'vaiz/",
+  "pos": ""
+ },
+ "revolt": {
+  "meaning": "n. 叛乱, 反抗, 反感；vi. 叛乱, 反抗, 起义, 厌恶, 反感；vt. 使反感, 使恶心；【标签】四级大纲",
+  "phonetic": "/ri'vәult/",
+  "pos": ""
+ },
+ "revolution": {
+  "meaning": "n. 革命, 大变革, 旋转, 转数, 循环；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.revә'lu:ʃәn/",
+  "pos": ""
+ },
+ "revolutionary": {
+  "meaning": "n. 革命者, 革命党人；a. 革命的, 革命性的；【标签】四级大纲",
+  "phonetic": "/.revә'lu:ʃәnәri/",
+  "pos": ""
+ },
+ "reward": {
+  "meaning": "n. 报酬, 酬谢, 赏金；vt. 奖赏, 酬谢, 给...应有报应；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ri'wɒ:d/",
+  "pos": ""
+ },
+ "rhythm": {
+  "meaning": "n. 旋律, 节奏, 韵律, 匀称, 张弛节律；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'riðәm/",
+  "pos": ""
+ },
+ "rib": {
+  "meaning": "n. 肋骨, 肋状物, 笑话；vt. 装肋状物于, 戏弄；【标签】四级大纲",
+  "phonetic": "/rib/",
+  "pos": ""
+ },
+ "ribbon": {
+  "meaning": "n. 缎带, 色带, 带状物；vt. 用丝带装饰, 把...撕成条状；vi. 形成带状；[计] 带状条, 格式栏；【标签】四级大纲",
+  "phonetic": "/'ribәn/",
+  "pos": ""
+ },
+ "rice": {
+  "meaning": "n. 米, 米饭, 稻；vt. 将...压成米粒状；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/rais/",
+  "pos": ""
+ },
+ "rich": {
+  "meaning": "a. 富裕的, 富饶的, 浓厚的, 贵重的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ri:tʃ/",
+  "pos": ""
+ },
+ "rid": {
+  "meaning": "vt. 免除, 以...清除, 使获自由, 使摆脱；[法] 免除, 清除, 摆脱；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/rid/",
+  "pos": ""
+ },
+ "riddle": {
+  "meaning": "n. 谜, 谜语, 粗筛；vt. 解谜, 给...出谜, 筛, 寻根究底地检验, 充满于；vi. 出谜；【标签】四级大纲",
+  "phonetic": "/'ridl/",
+  "pos": ""
+ },
+ "ride": {
+  "meaning": "n. 骑马, 乘坐, 乘车, 搭便车；vt. 骑, 乘坐, 压迫, 控制；vi. 骑马, 乘车, 漂游；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/raid/",
+  "pos": ""
+ },
+ "rider": {
+  "meaning": "n. 骑手, (文件后的)附件, 扶手；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'raidә/",
+  "pos": ""
+ },
+ "ridge": {
+  "meaning": "n. 脊, 山脊, 山脉；【标签】四级大纲",
+  "phonetic": "/ridʒ/",
+  "pos": ""
+ },
+ "ridiculous": {
+  "meaning": "a. 荒谬的, 可笑的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ri'dikjulәs/",
+  "pos": ""
+ },
+ "rifle": {
+  "meaning": "n. 来复枪, 步枪；vt. 用步枪射击, 抢夺；vi. (抱有不良意图)迅速翻查；【标签】四级大纲",
+  "phonetic": "/'raifl/",
+  "pos": ""
+ },
+ "right": {
+  "meaning": "n. 权利, 右边, 正义, 右派, 公正；a. 正确的, 对的, 恰当的, 正常的, 正直的, 正面的, 右方的；adv. 正确地, 以有利结果, 一直, 直接, 向右；vt. 扶直, 整理, 纠正, 伸冤, 使昭雪；vi. 恢复平衡；[计] 右, 权利；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/rait/",
+  "pos": ""
+ },
+ "rigid": {
+  "meaning": "a. 坚硬的, 刚性的, 严格的, 精密的, 刻板的；【标签】四级大纲",
+  "phonetic": "/'ridʒid/",
+  "pos": ""
+ },
+ "ring": {
+  "meaning": "n. 环, 环形物, 拳击场, 戒指, 角逐, 小集团, 铃声, 钟声, 声调；vt. 包围, 套住, 按铃, 敲钟；vi. 成环形, 响, 鸣, 按铃, 敲钟, 回响；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/riŋ/",
+  "pos": ""
+ },
+ "ripe": {
+  "meaning": "a. 成熟的, 熟练的, 成年的；【标签】四级大纲",
+  "phonetic": "/raip/",
+  "pos": ""
+ },
+ "ripen": {
+  "meaning": "vt. 使成熟；vi. 成熟；【标签】四级大纲",
+  "phonetic": "/'raipәn/",
+  "pos": ""
+ },
+ "rise": {
+  "meaning": "n. 上升, 增加, 上涨, 高地, 升高, 出现；vi. 升起, 起身, 起立, 上升, 上涨, 增长, 高耸, 起义, 浮现；vt. 使飞起；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/raiz/",
+  "pos": ""
  },
  "risk": {
-  "phonetic": "/rɪsk/",
-  "pos": "n.",
-  "meaning": "风险"
+  "meaning": "n. 冒险, 危险, 保险额；vt. 冒...的危险, 冒险干；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/risk/",
+  "pos": ""
+ },
+ "rival": {
+  "meaning": "n. 对手, 竞争者；a. 竞争的；【标签】牛津核心词、柯林斯4星、四级大纲",
+  "phonetic": "/'raivl/",
+  "pos": ""
+ },
+ "river": {
+  "meaning": "n. 河, 江；[法] 河流, 江河, 内河；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'rivә/",
+  "pos": ""
+ },
+ "road": {
+  "meaning": "n. 路, 道路, 公路, 途径, 方法；[法] 公路, 道路, 行车道；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/rәud/",
+  "pos": ""
+ },
+ "roar": {
+  "meaning": "n. 吼, 咆哮, 轰鸣；vi. 吼, 大声说出, 叫喊, 喧闹；vt. 呼喊, 使轰鸣；【标签】四级大纲",
+  "phonetic": "/rɒ:/",
+  "pos": ""
+ },
+ "roast": {
+  "meaning": "n. 烤肉, 烘烤, 嘲笑；a. 烘烤的, 烤过的；vt. 烤, 炙, 烘焙, 嘲笑；vi. 烤, 炙, 烘焙；【标签】四级大纲",
+  "phonetic": "/rәust/",
+  "pos": ""
+ },
+ "rob": {
+  "meaning": "v. 抢夺, 抢掠, 剥夺；【标签】牛津核心词、四级大纲",
+  "phonetic": "/rɒb/",
+  "pos": ""
+ },
+ "robber": {
+  "meaning": "n. 强盗, 盗贼；【标签】四级大纲",
+  "phonetic": "/'rɒbә/",
+  "pos": ""
+ },
+ "robbery": {
+  "meaning": "n. 抢掠, 抢夺；[法] 强盗, 抢劫, 劫掠；【标签】四级大纲",
+  "phonetic": "/'rɒbәri/",
+  "pos": ""
+ },
+ "robe": {
+  "meaning": "n. 宽松长袍, 礼服, 披肩, 覆盖物；v. (给)穿长袍；【标签】四级大纲",
+  "phonetic": "/rәub/",
+  "pos": ""
+ },
+ "robot": {
+  "meaning": "n. 机械人, 自动机械, 机械般工作的人；[计] 机器人; 自动机；【标签】四级大纲",
+  "phonetic": "/'rәubәt/",
+  "pos": ""
+ },
+ "rock": {
+  "meaning": "n. 岩石, 岩礁, 石头, 基石, 暗礁, 摇动, 摇滚乐；vt. 摇摆, 摇动, 使摇晃, 使动摇；vi. 摇, 摇动；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/rɒk/",
+  "pos": ""
+ },
+ "rocket": {
+  "meaning": "n. 火箭, 烟火；vi. 急升, 猛涨, 飞驰；vt. 用火箭运载；【标签】四级大纲",
+  "phonetic": "/'rɒkit/",
+  "pos": ""
+ },
+ "rod": {
+  "meaning": "n. 竿, 笞鞭, 小枝；【标签】四级大纲",
+  "phonetic": "/rɒd/",
+  "pos": ""
  },
  "role": {
-  "phonetic": "/roʊl/",
-  "pos": "n.",
-  "meaning": "角色"
+  "meaning": "n. 角色, 职责, 任务；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/rәul/",
+  "pos": ""
+ },
+ "roll": {
+  "meaning": "n. 卷, 滚动, 名单, 案卷, 压路机；vi. 滚, 滚动, 飘流, 起伏, 卷, 绕；vt. 使滚动, 卷, 绕；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/rәul/",
+  "pos": ""
+ },
+ "roller": {
+  "meaning": "n. 滚筒, 滚轴, 压路机；【标签】四级大纲",
+  "phonetic": "/'rәulә/",
+  "pos": ""
+ },
+ "roman": {
+  "meaning": "n. 罗马人；a. 罗马人的, 罗马的；【标签】四级大纲",
+  "phonetic": "/'rәumәn/",
+  "pos": ""
+ },
+ "romantic": {
+  "meaning": "a. 浪漫的, 风流的, 传奇性的, 夸大的, 空想的, 浪漫派的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/rәu'mæntik/",
+  "pos": ""
+ },
+ "roof": {
+  "meaning": "n. 屋顶, 室顶；vt. 给...盖屋顶, 遮蔽；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ru:f/",
+  "pos": ""
+ },
+ "room": {
+  "meaning": "n. 房间, 空位, 场所；vi. 住宿, 居住；vt. 留宿；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ru:m/",
+  "pos": ""
+ },
+ "rooms": {
+  "meaning": "n. 空间；房间（room的复数）",
+  "phonetic": "/ru:m/",
+  "pos": ""
+ },
+ "root": {
+  "meaning": "n. 根, 根本, 根源, 基础, 底部；vt. 使扎根, 使固定, 根除, 肃清, 搜出, 用鼻拱；vi. 生根, 固定, 源于, 用鼻拱土, 寻找, 捧场, 支持；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ru:t/",
+  "pos": ""
+ },
+ "rope": {
+  "meaning": "n. 绳, 索, 粗绳, 绞索, 决窍；vt. 捆, 缚, 绑, 圈起, 以绳将...系住；vi. 拧成绳状；【标签】牛津核心词、四级大纲",
+  "phonetic": "/rәup/",
+  "pos": ""
+ },
+ "rose": {
+  "meaning": "n. 玫瑰, 蔷薇, 玫瑰色；a. 玫瑰色的, 玫瑰花的；vt. 使成玫瑰色；rise的过去式；【标签】高频词、四级大纲",
+  "phonetic": "/rәuz/",
+  "pos": ""
+ },
+ "rot": {
+  "meaning": "n. 腐烂, 腐蚀, 败坏；vi. 腐烂, 烂, 堕落, 憔悴；vt. 使腐烂, 使腐朽, 使堕落；【标签】四级大纲",
+  "phonetic": "/rɒt/",
+  "pos": ""
+ },
+ "rotary": {
+  "meaning": "a. 旋转的, 轮流的；n. 旋转式机器；【标签】四级大纲",
+  "phonetic": "/'rәutәri/",
+  "pos": ""
+ },
+ "rotate": {
+  "meaning": "a. 辐状的；vt. 使旋转, 使转动, 使轮流；vi. 旋转, 循环；[计] 旋转；【标签】四级大纲",
+  "phonetic": "/'rәuteit/",
+  "pos": ""
+ },
+ "rotation": {
+  "meaning": "n. 旋转, 循环, 轮流；[计] 旋转；【标签】四级大纲",
+  "phonetic": "/rәu'teiʃәn/",
+  "pos": ""
+ },
+ "rotten": {
+  "meaning": "a. 腐烂的, 恶臭的, 堕落的, 风化的, 虚弱的；[经] 腐烂的, 堕落的；【标签】四级大纲",
+  "phonetic": "/'rɒtn/",
+  "pos": ""
+ },
+ "rough": {
+  "meaning": "n. 粗糙的东西, 毛坯, 未加工品, 梗概, 草图, 暴徒, 艰难；a. 粗糙的, 粗暴的, 蓬乱的, 草率的, 大致的, 简陋的, 暴风雨的, 艰难的；vt. 使粗糙, 使不平, 使蓬乱, 粗制, 草拟, 粗暴对待, 对...动粗；vi. 变粗糙；adv. 粗糙地, 粗暴地；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/rʌf/",
+  "pos": ""
+ },
+ "roughly": {
+  "meaning": "adv. 概略地, 粗糙地, 粗暴地；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'rʌfli/",
+  "pos": ""
+ },
+ "round": {
+  "meaning": "n. 圆, 圆形物, 巡回, 循环, 一轮, 一回合, 一局, 范围, 轮唱；a. 圆的, 球形的, 丰满的, 肥胖的, 完全的, 大概的, 完美的, 圆润的；prep. 围着, 附近, 绕过, 在...周围；adv. 围绕着, 在周围, 迂回地, 挨个, 朝反方向；vt. 弄圆, 使成圆形, 绕行, 完成, 围捕, 把...四舍五入；vi. 变圆, 发胖, 环行, 拐弯, 进展；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/raund/",
+  "pos": ""
+ },
+ "rouse": {
+  "meaning": "n. 觉醒, 奋起, 干杯；vt. 唤醒, 鼓舞, 激动, 使振奋, 惊起；vi. 醒来, 奋起；【标签】四级大纲",
+  "phonetic": "/rauz/",
+  "pos": ""
+ },
+ "route": {
+  "meaning": "n. 路径, 途径, 路线；vt. 确定路线, 按规定路线发送；[计] 传递, 路由设定程序；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ru:t/",
+  "pos": ""
+ },
+ "routine": {
+  "meaning": "n. 常规, 日常工作, 惯例, 例行公事；a. 日常的, 常规的；[计] 例程；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ru:'ti:n/",
+  "pos": ""
+ },
+ "row": {
+  "meaning": "n. 排, 行, 街道, 划船, 吵闹；vt. 使成排, 划, 划船, 参加(赛船), 痛骂；vi. 划船, 划动, 争吵；[计] 行；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/rәu. rau/",
+  "pos": ""
+ },
+ "royal": {
+  "meaning": "n. 王室, 皇族；a. 王室的, 皇家的, 盛大的, 庄严的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'rɒiәl/",
+  "pos": ""
+ },
+ "rub": {
+  "meaning": "n. 摩擦, 困难, 障碍, 磨损处；vt. 擦, 搓, 摩擦, 惹怒；vi. 摩擦, 擦破；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/rʌb/",
+  "pos": ""
+ },
+ "rubber": {
+  "meaning": "n. 橡皮, 橡胶, 做摩擦动作的人, 按摩师, 决胜盘；vt. 用橡胶制造, 涂橡胶于；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'rʌbә/",
+  "pos": ""
+ },
+ "rubbish": {
+  "meaning": "n. 废物, 垃圾, 胡说；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'rʌbiʃ/",
+  "pos": ""
+ },
+ "rude": {
+  "meaning": "a. 粗鲁无礼的, 粗陋的, 粗暴的, 原始的, 未开化的, 大略的, 崎岖不平的, 狂暴的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ru:d/",
+  "pos": ""
+ },
+ "rug": {
+  "meaning": "n. 小块地毯, 揭露某人；【标签】四级大纲",
+  "phonetic": "/rʌg/",
+  "pos": ""
+ },
+ "ruin": {
+  "meaning": "n. 毁灭, 推翻, 废墟；vi. 毁灭, 衰败, 破坏, 破产, 堕落；vt. 使毁灭, 毁坏, 使破产；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ruin/",
+  "pos": ""
+ },
+ "rule": {
+  "meaning": "n. 规则, 统治, 控制, 支配, 规律, 标准, 章程, 破折号, 铅线；vt. 规定, 统治, 管理, 控制, 支配, 裁决；vi. 统治, 管辖, 裁定；[计] 规则, 水线；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ru:l/",
+  "pos": ""
+ },
+ "ruler": {
+  "meaning": "n. 统治者, 管理者, 尺, 直尺；n. 划线板；[计] 标尺；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'ru:lә/",
+  "pos": ""
+ },
+ "rumour": {
+  "meaning": "n. 谣言, 传闻；vt. 谣传；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'ru:mә/",
+  "pos": ""
+ },
+ "run": {
+  "meaning": "n. 跑, 赛跑, 奔跑, 奔跑的路程, 趋向, 流出, 运转时间, 连续；vi. 跑, 奔跑, 跑步, 赛跑, 竞赛, 行驶, 运转, 进行, 蔓延；vt. 使跑, 参赛, 追究, 驾驶, 开动, 管理, 经营, 使流出, 运行；a. 熔化的, 融化的, 浇铸的；run的过去式和过去分词；[计] 运行；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/rʌn/",
+  "pos": ""
+ },
+ "runner": {
+  "meaning": "n. 跑步者, 赛跑者, 送信人, 走私船, 操作者, 滑槽；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'rʌnә/",
+  "pos": ""
+ },
+ "rural": {
+  "meaning": "a. 乡下的, 田园的, 乡村风味的；[法] 农村的, 乡村的, 有关农业的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ruәrәl/",
+  "pos": ""
+ },
+ "rush": {
+  "meaning": "n. 匆促, 冲进, 急流, 灯心草；vi. 冲, 奔, 闯, 赶紧, 匆促行事, 涌现；vt. 使冲, 匆忙地做, 突袭, 飞跃, 用灯心草做；a. 紧急的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/rʌʃ/",
+  "pos": ""
+ },
+ "russian": {
+  "meaning": "n. 俄国人, 俄语；a. 俄国的, 俄语的；【标签】高频词、四级大纲",
+  "phonetic": "/'rʌʃәn/",
+  "pos": ""
+ },
+ "rust": {
+  "meaning": "n. 锈, 生锈, 衰退；vi. 生锈, 衰退；vt. 使生锈, 腐蚀；【标签】四级大纲",
+  "phonetic": "/rʌst/",
+  "pos": ""
+ },
+ "rusty": {
+  "meaning": "a. 生锈的, 腐蚀的, 生疏的, 顽固的, 腐烂的；【标签】四级大纲",
+  "phonetic": "/'rʌsti/",
+  "pos": ""
  }
 }

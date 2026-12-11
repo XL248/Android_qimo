@@ -1,27 +1,492 @@
 {
- "negative": {
-  "phonetic": "/ˈneɡətɪv/",
-  "pos": "adj.",
-  "meaning": "消极的；否定的"
+ "nail": {
+  "meaning": "n. 钉子, 指甲；vt. 用钉钉牢, 使固定, 截住, 揭露；【标签】牛津核心词、四级大纲",
+  "phonetic": "/neil/",
+  "pos": ""
  },
- "negotiate": {
-  "phonetic": "/nɪˈɡoʊʃieɪt/",
-  "pos": "v.",
-  "meaning": "谈判"
+ "naked": {
+  "meaning": "a. 裸体的, 无装饰的, 无保护的, 赤贫的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'neikid/",
+  "pos": ""
+ },
+ "name": {
+  "meaning": "n. 名字, 名称, 姓名, 名义, 名誉, 文件名；vt. 命名, 称呼, 任命, 提名, 列举；a. 姓名的, 据以取名的；[计] 名称, 文件名, 姓名；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/neim/",
+  "pos": ""
+ },
+ "namely": {
+  "meaning": "adv. 即, 就是, 换句话说；【标签】四级大纲",
+  "phonetic": "/'neimli/",
+  "pos": ""
+ },
+ "nap": {
+  "meaning": "n. 小睡, 稍睡, 细毛, 孤注一掷；vi. 小睡, 疏忽；vt. 使拉毛, 打盹度过, 预测...为获胜马；【标签】四级大纲",
+  "phonetic": "/næp/",
+  "pos": ""
+ },
+ "narrow": {
+  "meaning": "n. 狭窄部分, 隘路；a. 狭窄的, 仔细的, 有限的, 勉强的, 狭隘的, 手紧的；vi. 变窄；vt. 使变狭窄；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'nærәu/",
+  "pos": ""
+ },
+ "nasty": {
+  "meaning": "a. 污秽的, 下流的, 险恶的；【标签】四级大纲",
+  "phonetic": "/'nɑ:sti/",
+  "pos": ""
+ },
+ "nation": {
+  "meaning": "n. 国家, 民族；[法] 民族, 国家；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'neiʃәn/",
+  "pos": ""
+ },
+ "national": {
+  "meaning": "a. 国家的, 国立的, 全国性的, 民族的；[经] 全国性的, 国家的, 国民的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'næʃәnәl/",
+  "pos": ""
+ },
+ "nationality": {
+  "meaning": "n. 国籍, 国家, 民族性；[法] 国家, 民族, 国民；【标签】四级大纲",
+  "phonetic": "/.næʃә'nælәti/",
+  "pos": ""
+ },
+ "native": {
+  "meaning": "n. 本地人, 土产, 当地人；a. 本国的, 与生俱来的, 自然的；【标签】高频词、四级大纲",
+  "phonetic": "/'neitiv/",
+  "pos": ""
+ },
+ "natural": {
+  "meaning": "n. 白痴；a. 自然的, 自然界的, 本能的, 天然的, 物质的, 正常的, 原始的, 自然数的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'nætʃәrәl/",
+  "pos": ""
+ },
+ "naturally": {
+  "meaning": "adv. 自然地, 以自然力, 天生地；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'nætʃәrәli/",
+  "pos": ""
+ },
+ "nature": {
+  "meaning": "n. 自然, 大自然, 本性, 性格, 性质；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'neitʃә/",
+  "pos": ""
+ },
+ "naughty": {
+  "meaning": "a. 顽皮的, 没规矩的, 不适当的, 下流的；【标签】四级大纲",
+  "phonetic": "/'nɒ:ti/",
+  "pos": ""
+ },
+ "naval": {
+  "meaning": "a. 海军的, 军舰的, 有舰队的；[法] 海军的, 军舰的, 船的；【标签】四级大纲",
+  "phonetic": "/'neivl/",
+  "pos": ""
+ },
+ "navigation": {
+  "meaning": "n. 航行, 航海, 导航；[经] 航空, 航海, 航船；【标签】四级大纲",
+  "phonetic": "/.nævi'geiʃәn/",
+  "pos": ""
+ },
+ "navy": {
+  "meaning": "n. 海军, 海军人员, 海军军力, 烟蒂；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'neivi/",
+  "pos": ""
+ },
+ "near": {
+  "meaning": "a. 近的, 近亲的, 近似的；adv. 接近, 亲近；prep. 靠近, 近似于；v. 接近, 走近；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/niә/",
+  "pos": ""
+ },
+ "nearby": {
+  "meaning": "a. 附近的, 近旁的；adv. 在附近, 近旁地；prep. 在...附近；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'niәbai/",
+  "pos": ""
+ },
+ "nearly": {
+  "meaning": "adv. 几乎, 密切地；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'niәli/",
+  "pos": ""
+ },
+ "neat": {
+  "meaning": "a. 整洁的, 巧妙的, 匀称的, 简洁的；n. 牛；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ni:t/",
+  "pos": ""
+ },
+ "necessarily": {
+  "meaning": "adv. 必然地, 必须地, 必要地；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'nesisәrili/",
+  "pos": ""
+ },
+ "necessary": {
+  "meaning": "a. 必要的；必然的；必需的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'nesisәri/",
+  "pos": ""
+ },
+ "necessity": {
+  "meaning": "n. 需要, 必需品, 必然；[法] 必要性, 必然性, 必要；【标签】四级大纲",
+  "phonetic": "/ni'sesәti/",
+  "pos": ""
+ },
+ "neck": {
+  "meaning": "n. 脖子, 衣领, 颈；vi. 拥抱, 拥吻, 收缩；vt. 割颈；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/nek/",
+  "pos": ""
+ },
+ "necklace": {
+  "meaning": "n. 项链；【标签】四级大纲",
+  "phonetic": "/'neklis/",
+  "pos": ""
+ },
+ "need": {
+  "meaning": "n. 需要, 必须, 缺乏；vt. 需要, 必需；vi. 贫困, 有必要；aux. 需要；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ni:d/",
+  "pos": ""
+ },
+ "needed": {
+  "meaning": "a. 需要的",
+  "phonetic": "/ni:d/",
+  "pos": ""
+ },
+ "needle": {
+  "meaning": "n. 针, 尖；vt. 用针缝；vi. 缝纫；[计] 探针；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'ni:dl/",
+  "pos": ""
+ },
+ "needless": {
+  "meaning": "a. 不需要的, 不必要的；【标签】四级大纲",
+  "phonetic": "/'ni:dlis/",
+  "pos": ""
+ },
+ "negative": {
+  "meaning": "n. 否定, 否定语, 负数, 底片；a. 否定的, 消极的, 负的, 阴性的；n. 负数, 负值；[计] 负数, 负值；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'negәtiv/",
+  "pos": ""
+ },
+ "neglect": {
+  "meaning": "n. 疏忽, 忽略, 漏做；vt. 疏忽, 忽视, 不顾；【标签】四级大纲",
+  "phonetic": "/ni'glekt/",
+  "pos": ""
+ },
+ "negro": {
+  "meaning": "n. 黑人；a. 黑人的；【标签】四级大纲",
+  "phonetic": "/'ni:grәu/",
+  "pos": ""
+ },
+ "neighbour": {
+  "meaning": "n. 邻居, 邻接的东西, 邻国, 邻座, 邻人, 世人；a. 邻接的, 邻近的；vi.vt. 邻近, 与...结邻, 邻接；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'neibә/",
+  "pos": ""
+ },
+ "neighbourhood": {
+  "meaning": "n. 邻接, 周围, 附近一带, 邻近, 邻居关系, 地区, 街道, 街坊, 四邻；[计] 邻域；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'neibәhud/",
+  "pos": ""
+ },
+ "neither": {
+  "meaning": "adv. 皆不, 两个都不；a. (两者)都不的；pron. 两者都不；conj. 既非, 既不；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'naiðә/",
+  "pos": ""
+ },
+ "nephew": {
+  "meaning": "n. 侄子, 外甥；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'nefju:/",
+  "pos": ""
+ },
+ "nerve": {
+  "meaning": "n. 精神, 勇气, 叶脉, 神经；vt. 鼓起勇气；【标签】牛津核心词、四级大纲",
+  "phonetic": "/nә:v/",
+  "pos": ""
+ },
+ "nervous": {
+  "meaning": "a. 神经紧张的, 不安的, 神经的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'nә:vәs/",
+  "pos": ""
+ },
+ "nest": {
+  "meaning": "n. 巢, 窝, 休息所, 隐匿处；vi. 筑巢, 找鸟巢；vt. 为...设窝, 使套叠；[计] 嵌套；【标签】牛津核心词、四级大纲",
+  "phonetic": "/nest/",
+  "pos": ""
+ },
+ "net": {
+  "meaning": "n. 网, 网状物, 罗网, 净利, 净价；a. 净的, 最终的；vt. 用网捕, 撒网, 净赚, 得到；vi. 编网；[计] 网络, 网络分析程序；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/net/",
+  "pos": ""
+ },
+ "network": {
+  "meaning": "n. 网络, 广播网, 网状物；[计] 网络；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'netwә:k/",
+  "pos": ""
+ },
+ "neutral": {
+  "meaning": "n. 中立者, 中立国, 非彩色, 空档；a. 中立的, 中性的, 无色的；【标签】四级大纲",
+  "phonetic": "/'nju:trәl/",
+  "pos": ""
+ },
+ "never": {
+  "meaning": "adv. 从不, 决不, 不曾；[法] 永不, 决不, 从来没有；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'nevә/",
+  "pos": ""
+ },
+ "nevertheless": {
+  "meaning": "adv. 然而, 虽然如此；conj. 然而；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.nevәðә'les/",
+  "pos": ""
+ },
+ "new": {
+  "meaning": "a. 新的, 陌生的, 最近的, 不熟悉的；[法] 新发现的, 新的, 重新开始的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/nju:/",
+  "pos": ""
+ },
+ "newly": {
+  "meaning": "adv. 重新, 最近；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'nju:li/",
+  "pos": ""
+ },
+ "news": {
+  "meaning": "n. 新闻, 消息, 报导；[法] 新闻, 消息, 新闻报导；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/nju:z/",
+  "pos": ""
+ },
+ "newspaper": {
+  "meaning": "n. 报纸；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'nju:z.peipә/",
+  "pos": ""
+ },
+ "next": {
+  "meaning": "n. 下一个；a. 下一个的, 其次的, 贴近的；adv. 然后, 下次, 次于；[计] 近邻干扰；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'nekst/",
+  "pos": ""
+ },
+ "nice": {
+  "meaning": "a. 美好的, 和蔼的, 正派的, 做得好的, 精密的, 细微的, 挑剔的, 谨慎的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/nais/",
+  "pos": ""
+ },
+ "niece": {
+  "meaning": "n. 侄女, 甥女；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ni:s/",
+  "pos": ""
+ },
+ "night": {
+  "meaning": "n. 夜, 夜晚, 晚上, 黑暗, 夜晚的工作；[法] 夜, 黑夜, 黑暗；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/nait/",
+  "pos": ""
+ },
+ "nights": {
+  "meaning": "n. 每夜, 在任何夜晚",
+  "phonetic": "/naits/",
+  "pos": ""
+ },
+ "nine": {
+  "meaning": "num. 九, 九个；【标签】柯林斯5星、高频词、四级大纲",
+  "phonetic": "/nain/",
+  "pos": ""
+ },
+ "nineteen": {
+  "meaning": "num. 十九, 十九个；【标签】柯林斯5星、高频词、四级大纲",
+  "phonetic": "/.nain'ti:n/",
+  "pos": ""
+ },
+ "ninety": {
+  "meaning": "num. 九十, 九十个；【标签】柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'nainti/",
+  "pos": ""
+ },
+ "ninth": {
+  "meaning": "num. 第九, 九分之一；【标签】柯林斯4星、四级大纲",
+  "phonetic": "/nainθ/",
+  "pos": ""
+ },
+ "nitrogen": {
+  "meaning": "n. 氮；【标签】四级大纲",
+  "phonetic": "/'naitrәdʒәn/",
+  "pos": ""
+ },
+ "no": {
+  "meaning": "n. 不, 拒绝, 否决票；a. 没有, 不是, 绝非；adv. 不；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/nәu/",
+  "pos": ""
+ },
+ "noble": {
+  "meaning": "n. 贵族；a. 高贵的, 高尚的, 贵族的, 辉煌的；【标签】四级大纲",
+  "phonetic": "/'nәubl/",
+  "pos": ""
+ },
+ "nobody": {
+  "meaning": "n. 小人物, 无名小卒；pron. 无人, 没有人；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'nәubɒdi/",
+  "pos": ""
+ },
+ "nod": {
+  "meaning": "n. 点头, 打盹, 晃动；vi. 点头, 打盹；vt. 点头表示, 点(头)；【标签】高频词、四级大纲",
+  "phonetic": "/nɒd/",
+  "pos": ""
+ },
+ "noise": {
+  "meaning": "n. 噪音, 杂音, 响声, 喧闹；vt. 谣传；vi. 喧闹；[计] 噪声；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/nɒiz/",
+  "pos": ""
+ },
+ "noisy": {
+  "meaning": "a. 嘈杂的, 喧闹的；[机] 噪声的, 嘈杂的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'nɒizi/",
+  "pos": ""
+ },
+ "none": {
+  "meaning": "adv. 一点也不, 毫不；pron. 没有人, 无一物, 并无一个；a. 没有的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/nʌn/",
+  "pos": ""
+ },
+ "nonsense": {
+  "meaning": "n. 无意义的事, 荒谬言行, 荒唐；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'nɒnsәns/",
+  "pos": ""
+ },
+ "noon": {
+  "meaning": "n. 正午, 中午, 全盛期；【标签】四级大纲",
+  "phonetic": "/nu:n/",
+  "pos": ""
+ },
+ "nor": {
+  "meaning": "conj. 也不, 也没有；[计] 或非；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/nɒ:/",
+  "pos": ""
  },
  "normal": {
-  "phonetic": "/ˈnɔːrml/",
-  "pos": "adj.",
-  "meaning": "正常的"
+  "meaning": "n. 常态, 标准, 正常, 普通；a. 正常的, 正规的, 标准的, 师范的, 正态的；[计] 标准, 普通；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'nɒ:ml/",
+  "pos": ""
+ },
+ "normally": {
+  "meaning": "adv. 正规地, 合规则, 正常地；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'nɒ:mәli/",
+  "pos": ""
+ },
+ "north": {
+  "meaning": "n. 北方, 北；a. 北的, 北方的；adv. 向北方, 在北方；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/nɒ:θ/",
+  "pos": ""
+ },
+ "northeast": {
+  "meaning": "n. 东北；a. 东北的, 向东北的, 来自东北的；adv. 向东北, 来自东北；【标签】四级大纲",
+  "phonetic": "/.nɒ:θ'i:st/",
+  "pos": ""
+ },
+ "northern": {
+  "meaning": "n. 北方人；a. 北方的, 向北的, 自北方来的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'nɒ:ðәn/",
+  "pos": ""
+ },
+ "northwest": {
+  "meaning": "n. 西北, 西北方；a. 西北的, 在西北的, 来自西北的；adv. 向西北；【标签】四级大纲",
+  "phonetic": "/.nɒ:θ'west/",
+  "pos": ""
+ },
+ "nose": {
+  "meaning": "n. 鼻子, 突出部分, 嗅觉；vt. 嗅到, 探出, 用鼻子触；vi. 闻, 嗅, 探听, 告密；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/nәuz/",
+  "pos": ""
+ },
+ "not": {
+  "meaning": "adv. 不, 非, 未；[计] 非；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/nɒt/",
+  "pos": ""
+ },
+ "note": {
+  "meaning": "n. 笔记, 记录, 注解, 票据, 符号, 显要, 注重, 便笺, 照会；vt. 记录, 注解, 注意；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/nәut/",
+  "pos": ""
+ },
+ "notebook": {
+  "meaning": "n. 笔记本, 手册, 期票簿；【标签】四级大纲",
+  "phonetic": "/'nәutbuk/",
+  "pos": ""
+ },
+ "nothing": {
+  "meaning": "n. 无, 不关紧要之事, 零；adv. 毫不, 决不；interj. 什么也没有, 无；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'nʌθiŋ/",
+  "pos": ""
  },
  "notice": {
-  "phonetic": "/ˈnoʊtɪs/",
-  "pos": "v.",
-  "meaning": "注意到"
+  "meaning": "n. 注意, 布告, 通知, 预告, 短评；vt. 注意, 通知, 评论, 提及, 关注；vi. 注意；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'nәutis/",
+  "pos": ""
  },
- "nutrition": {
-  "phonetic": "/nuˈtrɪʃn/",
-  "pos": "n.",
-  "meaning": "营养"
+ "noticeable": {
+  "meaning": "a. 显而易见的, 显著的, 值得注意的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'nәutisәbl/",
+  "pos": ""
+ },
+ "noun": {
+  "meaning": "n. 名词；【标签】四级大纲",
+  "phonetic": "/naun/",
+  "pos": ""
+ },
+ "novel": {
+  "meaning": "n. 小说, 长篇故事；a. 新奇的, 异常的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'nɒvl/",
+  "pos": ""
+ },
+ "november": {
+  "meaning": "n. 十一月；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/nәu'vembә/",
+  "pos": ""
+ },
+ "now": {
+  "meaning": "adv. 现在, 刚才, 目前；n. 现在；a. 现在的；conj. 由于；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/nau/",
+  "pos": ""
+ },
+ "nowadays": {
+  "meaning": "n. 现在, 现时, 当今；adv. 时下, 现今；【标签】四级大纲",
+  "phonetic": "/'nauәdeiz/",
+  "pos": ""
+ },
+ "nowhere": {
+  "meaning": "adv. 无处, 到处都无；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'nәuhwєә/",
+  "pos": ""
+ },
+ "nuclear": {
+  "meaning": "a. 核子的, 原子能的, 核的, 中心的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'nju:kliә/",
+  "pos": ""
+ },
+ "nucleus": {
+  "meaning": "n. 核心, 核子, 原子核, 起点；[计] 核心程序；【标签】四级大纲",
+  "phonetic": "/'nju:kliәs/",
+  "pos": ""
+ },
+ "nuisance": {
+  "meaning": "n. 讨厌的东西, 讨厌的人, 损害；【标签】四级大纲",
+  "phonetic": "/'nju:sns/",
+  "pos": ""
+ },
+ "number": {
+  "meaning": "n. 数, 数字, 数目, 号码；vt. 数, 计算, 共计；vi. 计算, 报数；[计] 数字；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'nʌmbә/",
+  "pos": ""
+ },
+ "numerous": {
+  "meaning": "a. 很多的, 数目众多的, 多数的；[机] 多数的, 甚多的；【标签】高频词、四级大纲",
+  "phonetic": "/'nju:mәrәs/",
+  "pos": ""
+ },
+ "nurse": {
+  "meaning": "n. 护士, 保姆, 奶妈；vt. 看护, 照顾, 培养；vi. 喂奶, 看护病人；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/nә:s/",
+  "pos": ""
+ },
+ "nursery": {
+  "meaning": "n. 托儿所, 苗圃, 温床；【标签】四级大纲",
+  "phonetic": "/'nә:sәri/",
+  "pos": ""
+ },
+ "nut": {
+  "meaning": "n. 坚果, 核心, 螺帽；[计] Novell NetWare服务器实用程序；【标签】牛津核心词、四级大纲",
+  "phonetic": "/nʌt/",
+  "pos": ""
+ },
+ "nylon": {
+  "meaning": "n. 尼龙；【标签】四级大纲",
+  "phonetic": "/'nailɒn/",
+  "pos": ""
  }
 }

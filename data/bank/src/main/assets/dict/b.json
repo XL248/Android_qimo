@@ -1,42 +1,1142 @@
 {
- "benefit": {
-  "phonetic": "/ˈbenɪfɪt/",
-  "pos": "n.",
-  "meaning": "益处；受益"
+ "baby": {
+  "meaning": "n. 婴孩；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'beibi/",
+  "pos": ""
  },
- "budget": {
-  "phonetic": "/ˈbʌdʒɪt/",
-  "pos": "n.",
-  "meaning": "预算"
+ "back": {
+  "meaning": "a. 后面的；vt. 使后退, 支持；vi. 倒退, 背靠；adv. 向后地；n. 背部, 后面；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/bæk/",
+  "pos": ""
+ },
+ "background": {
+  "meaning": "n. 背景, 背景资料；[计] 背景, 后台；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'bækgraund/",
+  "pos": ""
+ },
+ "backward": {
+  "meaning": "adv. 向后地, 相反地；a. 向后的, 相反的；[计] 倒推；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'bækwәd/",
+  "pos": ""
+ },
+ "bacteria": {
+  "meaning": "pl. 细菌；【标签】牛津核心词、四级大纲",
+  "phonetic": "/bæk'tiәriә/",
+  "pos": ""
+ },
+ "bad": {
+  "meaning": "a. 坏的；n. 坏；adv. 坏地；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/bæd/",
+  "pos": ""
+ },
+ "badly": {
+  "meaning": "adv. 严重地, 恶劣地, 极度地；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'bædli/",
+  "pos": ""
+ },
+ "badminton": {
+  "meaning": "n. 羽毛球运动；【标签】四级大纲",
+  "phonetic": "/'bædmintәn/",
+  "pos": ""
+ },
+ "bag": {
+  "meaning": "n. 袋子, 袋状物；vt. 使膨大, 装袋, 猎获；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/bæg/",
+  "pos": ""
+ },
+ "baggage": {
+  "meaning": "n. 行李；[经] 行李；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'bægidʒ/",
+  "pos": ""
+ },
+ "bags": {
+  "meaning": "n. 许多",
+  "phonetic": "/bæg/",
+  "pos": ""
+ },
+ "bake": {
+  "meaning": "vt. 烘焙, 烤；vi. 烤面包；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/beik/",
+  "pos": ""
  },
  "balance": {
-  "phonetic": "/ˈbæləns/",
-  "pos": "n.",
-  "meaning": "平衡"
+  "meaning": "n. 平衡, 差额；vi. 平衡, 相等；vt. 称, 权衡, 比较, 使平衡, 结算, 抵消；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'bælәns/",
+  "pos": ""
+ },
+ "ball": {
+  "meaning": "n. 球, 舞会, 球状物；v. 捏成球形；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/bɒ:l/",
+  "pos": ""
+ },
+ "balloon": {
+  "meaning": "n. 气球；vt. 使成气球状；vi. 膨胀如气球, 激增；【标签】四级大纲",
+  "phonetic": "/bә'lu:n/",
+  "pos": ""
+ },
+ "banana": {
+  "meaning": "n. 香蕉；【标签】四级大纲",
+  "phonetic": "/bә'nɑ:nә/",
+  "pos": ""
+ },
+ "band": {
+  "meaning": "n. 带子, 队, 乐队；v. 联合, 结合；[计] 频带; 波段; 区；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/bænd/",
+  "pos": ""
+ },
+ "bang": {
+  "meaning": "n. 重击, 突然巨响, 刘海；v. 发巨响, 重击；adv. 砰然地, 突然巨响地, 直接地；[计] 撞击符；【标签】四级大纲",
+  "phonetic": "/bæŋ/",
+  "pos": ""
+ },
+ "bank": {
+  "meaning": "n. 银行, 堤, 岸；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bæŋk/",
+  "pos": ""
+ },
+ "banner": {
+  "meaning": "n. 旗帜；a. 显著的, 特别好的；【标签】四级大纲",
+  "phonetic": "/'bænә/",
+  "pos": ""
+ },
+ "bar": {
+  "meaning": "n. 条, 棒, 酒吧, 栅, 障碍物；vt. 禁止, 阻挡, 妨碍；[计] 棒形图；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/bɑ:/",
+  "pos": ""
+ },
+ "barber": {
+  "meaning": "n. 理发师；【标签】四级大纲",
+  "phonetic": "/'bɑ:bә/",
+  "pos": ""
+ },
+ "bare": {
+  "meaning": "a. 赤裸的, 缺少的, 无遮蔽的, 坦率的；vt. 使赤裸, 露出；【标签】四级大纲",
+  "phonetic": "/bєә/",
+  "pos": ""
+ },
+ "bargain": {
+  "meaning": "n. 交易, 买卖协定, 特价商品；v. 讲价, 交易；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'bɑ:gin/",
+  "pos": ""
+ },
+ "bark": {
+  "meaning": "n. 树皮, 吠声；vi. 吠, 叫骂；vt. 喊出, 剥树皮；【标签】四级大纲",
+  "phonetic": "/bɑ:k/",
+  "pos": ""
+ },
+ "barn": {
+  "meaning": "n. 谷仓；【标签】四级大纲",
+  "phonetic": "/bɑ:n/",
+  "pos": ""
+ },
+ "barrel": {
+  "meaning": "n. 桶；vt. 装入桶内；【标签】四级大纲",
+  "phonetic": "/'bærәl/",
+  "pos": ""
  },
  "barrier": {
-  "phonetic": "/ˈbæriər/",
-  "pos": "n.",
-  "meaning": "障碍"
+  "meaning": "n. 障碍, 栅栏；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'bæriә/",
+  "pos": ""
+ },
+ "base": {
+  "meaning": "n. 底部, 垒, 基础, 基地；vt. 以...作基础；a. 卑鄙的, 低劣的；[计] 基准；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/beis/",
+  "pos": ""
+ },
+ "basic": {
+  "meaning": "n. 基本原理, 要素, 基本规律；a. 基本的, 碱性的；(计算机)BASIC语言；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'beisik/",
+  "pos": ""
+ },
+ "basically": {
+  "meaning": "adv. 基本上, 主要地；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'beisikli/",
+  "pos": ""
+ },
+ "basin": {
+  "meaning": "n. 盆, 盆地；【标签】四级大纲",
+  "phonetic": "/'beisn/",
+  "pos": ""
+ },
+ "basis": {
+  "meaning": "n. 基础, 主要成分；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'beisis/",
+  "pos": ""
+ },
+ "basket": {
+  "meaning": "n. 篮, 篮子；vt. 装入篮；【标签】四级大纲",
+  "phonetic": "/'bɑ:skit/",
+  "pos": ""
+ },
+ "basketball": {
+  "meaning": "n. 篮球；【标签】高频词、四级大纲",
+  "phonetic": "/'bɑ:skitbɒ:l/",
+  "pos": ""
+ },
+ "bat": {
+  "meaning": "n. 蝙蝠, 球棒；v. 用球棒打, 眨眼；[计] 成批；【标签】四级大纲",
+  "phonetic": "/bæt/",
+  "pos": ""
+ },
+ "bath": {
+  "meaning": "n. 沐浴, 浴室；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bæθ.bɑ:θ/",
+  "pos": ""
+ },
+ "bathe": {
+  "meaning": "vt. 沐浴, 用水洗；vi. 洗澡；【标签】四级大纲",
+  "phonetic": "/beið/",
+  "pos": ""
+ },
+ "bathroom": {
+  "meaning": "n. 浴室, 厕所；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'bɑ:θru:m/",
+  "pos": ""
+ },
+ "battery": {
+  "meaning": "n. 电池, 殴打；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'bætәri/",
+  "pos": ""
+ },
+ "battle": {
+  "meaning": "n. 战役；v. 战斗；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'bætl/",
+  "pos": ""
+ },
+ "bay": {
+  "meaning": "n. 海湾, 狗吠声, 月桂；vt. 吠, 使走投无路；vi. 吠；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bei/",
+  "pos": ""
+ },
+ "be": {
+  "meaning": "v. 是, 表示, 在；[计] 后端, 总线允许；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/bi:/",
+  "pos": ""
+ },
+ "beach": {
+  "meaning": "n. 海滩；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bi:tʃ/",
+  "pos": ""
+ },
+ "beam": {
+  "meaning": "n. 横梁, 杆, 光线, 容光焕发；vi. 用梁支承, 微笑, 射出光线；vt. 照耀, 感到欣喜；[计] 束；【标签】四级大纲",
+  "phonetic": "/bi:m/",
+  "pos": ""
+ },
+ "bean": {
+  "meaning": "n. 豆子；【标签】高频词、四级大纲",
+  "phonetic": "/bi:n/",
+  "pos": ""
+ },
+ "bear": {
+  "meaning": "n. 熊；vt. 忍受, 支承, 产生, 怀有, 通过卖空使跌价；vi. 忍受, 结果实, 压挤, 行进, 转向；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bєә/",
+  "pos": ""
+ },
+ "beard": {
+  "meaning": "n. 胡须；vt. 抓住胡须, 公开反对；【标签】牛津核心词、四级大纲",
+  "phonetic": "/biәd/",
+  "pos": ""
+ },
+ "beast": {
+  "meaning": "n. 畜生, 动物, 野兽, 兽性；【标签】四级大纲",
+  "phonetic": "/bi:st/",
+  "pos": ""
+ },
+ "beat": {
+  "meaning": "n. 心跳(声), 打, 敲打声, 拍子；v. 打, 拍打, 打败；a. 疲乏的, 颓废的；beat的过去式；[计] 拍; 节拍；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/bi:t/",
+  "pos": ""
+ },
+ "beautiful": {
+  "meaning": "a. 美丽的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'bju:tiful/",
+  "pos": ""
+ },
+ "beauty": {
+  "meaning": "n. 美, 美人；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'bju:ti/",
+  "pos": ""
+ },
+ "because": {
+  "meaning": "conj. 因为；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/bi'kɒ:z/",
+  "pos": ""
+ },
+ "become": {
+  "meaning": "vi. 变成, 变得；vt. 适合；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/bi'kʌm/",
+  "pos": ""
+ },
+ "bed": {
+  "meaning": "n. 床, 睡眠处, 河床, 底座, 路基, 一层；vt. 提供宿处, 栽种, 安装；vi. 睡, 形成坚实的一层；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/bed/",
+  "pos": ""
+ },
+ "bee": {
+  "meaning": "n. 蜜蜂, 聚会；【标签】四级大纲",
+  "phonetic": "/bi:/",
+  "pos": ""
+ },
+ "beef": {
+  "meaning": "n. 牛肉, 肌肉；vt. 养(牛), 宰(牛)；vi. 抱怨, 告发；【标签】牛津核心词、四级大纲",
+  "phonetic": "/bi:f/",
+  "pos": ""
+ },
+ "been": {
+  "meaning": "be的过去分词",
+  "phonetic": "/bi:n/",
+  "pos": ""
+ },
+ "beer": {
+  "meaning": "n. 啤酒；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/biә/",
+  "pos": ""
+ },
+ "before": {
+  "meaning": "prep. 在...之前；adv. 在前；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/bi'fɒ:/",
+  "pos": ""
+ },
+ "beg": {
+  "meaning": "v. 乞求, 乞讨, 请求；【标签】四级大纲",
+  "phonetic": "/beg/",
+  "pos": ""
+ },
+ "beggar": {
+  "meaning": "n. 乞丐；vt. 使贫穷, 使成乞丐；【标签】四级大纲",
+  "phonetic": "/'begә/",
+  "pos": ""
+ },
+ "begin": {
+  "meaning": "v. 开始；[计] 开始；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/bi'gin/",
+  "pos": ""
+ },
+ "beginner": {
+  "meaning": "n. 初学者；【标签】四级大纲",
+  "phonetic": "/bi'ginә/",
+  "pos": ""
+ },
+ "beginning": {
+  "meaning": "n. 开始；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bi'giniŋ/",
+  "pos": ""
+ },
+ "behalf": {
+  "meaning": "n. 利益, 方面；【标签】牛津核心词、四级大纲",
+  "phonetic": "/bi'hɑ:f/",
+  "pos": ""
+ },
+ "behave": {
+  "meaning": "vi. 举止端正, 行为规矩；vt. 检点(自己的)行为, 使表现好；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bi'heiv/",
+  "pos": ""
  },
  "behavior": {
-  "phonetic": "/bɪˈheɪvjər/",
-  "pos": "n.",
-  "meaning": "行为"
+  "meaning": "n. 行为, 举止；【标签】高频词、四级大纲",
+  "phonetic": "/bi'heivjә/",
+  "pos": ""
+ },
+ "behind": {
+  "meaning": "adv. 在后地；prep. 在...背后；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/bi'haind/",
+  "pos": ""
+ },
+ "being": {
+  "meaning": "n. 存在, 性质, 生命, 人, 生物, be的现在分词；【标签】高频词、四级大纲",
+  "phonetic": "/'bi:iŋ/",
+  "pos": ""
+ },
+ "belief": {
+  "meaning": "n. 信念, 相信, 信仰；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bi'li:f/",
+  "pos": ""
+ },
+ "believe": {
+  "meaning": "v. 相信；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/bi'li:v/",
+  "pos": ""
+ },
+ "bell": {
+  "meaning": "n. 铃, 钟；[计] 响铃命令；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bel/",
+  "pos": ""
  },
  "belong": {
-  "phonetic": "/bɪˈlɔːŋ/",
-  "pos": "v.",
-  "meaning": "属于"
+  "meaning": "vi. 属于, 合适；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bi'lɒŋ/",
+  "pos": ""
+ },
+ "beloved": {
+  "meaning": "a. 心爱的；n. 心爱的人；【标签】四级大纲",
+  "phonetic": "/bi'lʌvd/",
+  "pos": ""
+ },
+ "below": {
+  "meaning": "prep. 在下面；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/bi'lәu/",
+  "pos": ""
+ },
+ "belt": {
+  "meaning": "n. 带子, 地带；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/belt/",
+  "pos": ""
+ },
+ "bench": {
+  "meaning": "n. 长椅子；[机] 台；【标签】高频词、四级大纲",
+  "phonetic": "/bentʃ/",
+  "pos": ""
+ },
+ "bend": {
+  "meaning": "vi. 变弯曲, 屈服；vt. 使弯曲, 使屈服；n. 弯曲；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bend/",
+  "pos": ""
+ },
+ "beneath": {
+  "meaning": "prep. 在...下方；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bi'ni:θ/",
+  "pos": ""
+ },
+ "beneficial": {
+  "meaning": "a. 有益的, 受益的；[经] 有使用权的, 可享利益的；【标签】四级大纲",
+  "phonetic": "/.beni'fiʃәl/",
+  "pos": ""
+ },
+ "benefit": {
+  "meaning": "n. 利益；vt. 有益于；vi. 受益；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'benifit/",
+  "pos": ""
+ },
+ "berry": {
+  "meaning": "n. 浆果；vi. 采集浆果；【标签】四级大纲",
+  "phonetic": "/'beri/",
+  "pos": ""
+ },
+ "beside": {
+  "meaning": "prep. 在旁边；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bi'said/",
+  "pos": ""
+ },
+ "besides": {
+  "meaning": "prep. 除...之外；adv. 而且, 此外；【标签】四级大纲",
+  "phonetic": "/bi'saidz/",
+  "pos": ""
+ },
+ "best": {
+  "meaning": "a. 最好的；adv. 最好地；n. 最好的人；【标签】高频词、四级大纲",
+  "phonetic": "/best/",
+  "pos": ""
+ },
+ "bet": {
+  "meaning": "n. 打赌, 赌注；v. 打赌；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bet/",
+  "pos": ""
+ },
+ "betray": {
+  "meaning": "vt. 出卖, 背叛, 辜负, 暴露；[法] 出卖, 背叛, 泄漏；【标签】四级大纲",
+  "phonetic": "/bi'trei/",
+  "pos": ""
+ },
+ "better": {
+  "meaning": "a. 较好的；adv. 比较好；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'betә/",
+  "pos": ""
+ },
+ "between": {
+  "meaning": "prep. 在...之间；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/bi'twi:n/",
+  "pos": ""
+ },
+ "beyond": {
+  "meaning": "prep. 超过, 在那一边, 迟于；adv. 在远处；n. 更远处；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/bi'jɒnd/",
+  "pos": ""
+ },
+ "bible": {
+  "meaning": "n. 圣经；【标签】高频词、四级大纲",
+  "phonetic": "/'baibl/",
+  "pos": ""
+ },
+ "bicycle": {
+  "meaning": "n. 自行车；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'baisikl/",
+  "pos": ""
+ },
+ "big": {
+  "meaning": "a. 大的, 重要的；adv. 大量地；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/big/",
+  "pos": ""
+ },
+ "bike": {
+  "meaning": "n. 自行车, 脚踏车；【标签】高频词、四级大纲",
+  "phonetic": "/baik/",
+  "pos": ""
+ },
+ "bikes": {
+  "meaning": "n. 自行车( bike的名词复数 )；v. 自行车( bike的第三人称单数 )",
+  "phonetic": "/baiks/",
+  "pos": ""
+ },
+ "bill": {
+  "meaning": "n. 帐单, 清单, 钞票, 鸟嘴, 广告, 法案, 票据；vt. 开帐单, (用招贴)宣布；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/bil/",
+  "pos": ""
+ },
+ "billion": {
+  "meaning": "num. 十亿, 十亿个；【标签】柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'biljәn/",
+  "pos": ""
+ },
+ "bind": {
+  "meaning": "vt. 绑, 约束, 装订, 包扎, 使结合；vi. 凝固, 有约束力；[计] 赋值, 绑定；【标签】高频词、四级大纲",
+  "phonetic": "/baind/",
+  "pos": ""
+ },
+ "biology": {
+  "meaning": "n. 生物学；【标签】牛津核心词、四级大纲",
+  "phonetic": "/bai'ɒlәdʒi/",
+  "pos": ""
+ },
+ "bird": {
+  "meaning": "n. 鸟, 羽毛球；vi. 打鸟；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/bә:d/",
+  "pos": ""
+ },
+ "birth": {
+  "meaning": "n. 出生, 起源；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bә:θ/",
+  "pos": ""
+ },
+ "birthday": {
+  "meaning": "n. 生日；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'bә:θdei/",
+  "pos": ""
+ },
+ "biscuit": {
+  "meaning": "n. 饼干；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'biskit/",
+  "pos": ""
+ },
+ "bit": {
+  "meaning": "n. 少量, 马嚼子, 辅币；vt. 给马上嚼子, 控制；bite的过去式和过去分词；[计] 比特, 二进制数位, 机内测试；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/bit/",
+  "pos": ""
+ },
+ "bite": {
+  "meaning": "n. 咬, 一口；v. 咬, 刺痛, 穿透；【标签】牛津核心词、柯林斯5星、四级大纲",
+  "phonetic": "/bait/",
+  "pos": ""
+ },
+ "bitter": {
+  "meaning": "a. 苦的, 痛苦的, 怀恨的；adv. 刺骨；v. (使)变苦；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'bitә/",
+  "pos": ""
+ },
+ "bitterly": {
+  "meaning": "adv. 怨恨地, 悲痛地, 残酷地；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'bitәli/",
+  "pos": ""
+ },
+ "black": {
+  "meaning": "n. 黑色, 黑颜料；a. 黑色的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/blæk/",
+  "pos": ""
+ },
+ "blackboard": {
+  "meaning": "n. 黑板；【标签】四级大纲",
+  "phonetic": "/'blækbɒ:d/",
+  "pos": ""
+ },
+ "blade": {
+  "meaning": "n. 叶片, 刀锋, 刀口, 剑；【标签】牛津核心词、四级大纲",
+  "phonetic": "/bleid/",
+  "pos": ""
+ },
+ "blame": {
+  "meaning": "n. 过失, 责备；vt. 责备, 归咎于；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/bleim/",
+  "pos": ""
+ },
+ "blank": {
+  "meaning": "n. 空格, 空白；a. 空白的, 空虚的, 完全的, 无色的；vi. 消失, 成为空白；vt. 使无效, 取消, 封锁；[计] 空白；【标签】牛津核心词、四级大纲",
+  "phonetic": "/blæŋk/",
+  "pos": ""
+ },
+ "blanket": {
+  "meaning": "n. 毛毯, 毯子；vt. 掩盖, 覆盖；a. 总共的；【标签】四级大纲",
+  "phonetic": "/'blæŋkit/",
+  "pos": ""
+ },
+ "blast": {
+  "meaning": "n. 一阵风, 爆炸, 枯萎病；vt. 炸, 使枯萎；vi. 炸, 猛攻, 猛烈抨击, 枯萎；【标签】四级大纲",
+  "phonetic": "/blæst/",
+  "pos": ""
+ },
+ "blaze": {
+  "meaning": "n. 火焰, 烈火, 光辉；vi. 燃烧, 发光；vt. 使燃烧, 宣布, 在树皮上刻痕；【标签】四级大纲",
+  "phonetic": "/bleiz/",
+  "pos": ""
+ },
+ "bleed": {
+  "meaning": "vi. 流血, 悲痛, 渗出；vt. 使出血, 榨取；【标签】四级大纲",
+  "phonetic": "/bli:d/",
+  "pos": ""
+ },
+ "blend": {
+  "meaning": "vt. 混合；【标签】四级大纲",
+  "phonetic": "/blend/",
+  "pos": ""
+ },
+ "bless": {
+  "meaning": "vt. 祝福, 祈佑, 使神圣化；【标签】四级大纲",
+  "phonetic": "/bles/",
+  "pos": ""
+ },
+ "blind": {
+  "meaning": "n. 蒙蔽物, 窗帘；a. 盲目的, 瞎的, 不加思考的；vt. 使失明, 蒙蔽, 遮暗；adv. 盲目地；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/blaind/",
+  "pos": ""
+ },
+ "block": {
+  "meaning": "n. 街区, 木块, 石块, 块；vt. 阻塞, 封锁, 使成块状；[计] 块, 数据块；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/blɒk/",
+  "pos": ""
+ },
+ "blood": {
+  "meaning": "n. 血, 血统, 流血, 气质, 生命；vt. 使出血, 用血涂；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/blʌd/",
+  "pos": ""
+ },
+ "bloom": {
+  "meaning": "n. 花, 开花, 青春, 钢块；vi. 开花, 焕发青春, 茂盛；vt. 使茂盛, 把...轧成钢坯；【标签】四级大纲",
+  "phonetic": "/blu:m/",
+  "pos": ""
+ },
+ "blossom": {
+  "meaning": "n. 花, 花开的状态, 兴旺期；vi. 开花, 兴旺, 发展；【标签】四级大纲",
+  "phonetic": "/'blɒsәm/",
+  "pos": ""
+ },
+ "blow": {
+  "meaning": "n. 吹, 打击, 殴打, 花开；v. 吹, 风吹, 吹响, 开花；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/blәu/",
+  "pos": ""
+ },
+ "blue": {
+  "meaning": "n. 蓝色；a. 蓝色的, 下流的, 忧郁的；vt. 染成蓝色；vi. 变蓝；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/blu:/",
+  "pos": ""
+ },
+ "board": {
+  "meaning": "n. 木板, 甲板, 膳食, 会议桌；vt. 乘船, 供膳食, 用板覆盖；vi. 搭伙；[计] 板；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/bɒ:d/",
+  "pos": ""
+ },
+ "boast": {
+  "meaning": "n. 吹牛；vi. 吹牛, 自夸；vt. 夸口说, 自恃有；【标签】四级大纲",
+  "phonetic": "/bәust/",
+  "pos": ""
+ },
+ "boat": {
+  "meaning": "n. 船；vi. 乘船；vt. 以船运；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/bәut/",
+  "pos": ""
+ },
+ "body": {
+  "meaning": "n. 身体, 人, 尸体, 主要部分, 团体；vt. 赋以形体；[计] 体；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'bɒdi/",
+  "pos": ""
+ },
+ "boil": {
+  "meaning": "n. 煮沸, 沸腾, 疖；v. 煮沸, 激动；【标签】牛津核心词、四级大纲",
+  "phonetic": "/bɒil/",
+  "pos": ""
+ },
+ "bold": {
+  "meaning": "a. 大胆的；n. 粗体；[计] 粗体；【标签】四级大纲",
+  "phonetic": "/bәuld/",
+  "pos": ""
+ },
+ "bolt": {
+  "meaning": "n. 门闩, 螺钉, 筛子, 闪电, 意外事件；vt. 闩住, 发射, 脱口而出, 筛, 囫囵吞下；vi. 囫囵吞枣, 射箭, 脱缰, 退出党派；adv. 突然；【标签】四级大纲",
+  "phonetic": "/bәult/",
+  "pos": ""
+ },
+ "bomb": {
+  "meaning": "n. 炸弹；vt. 轰炸, 投弹于；vi. 失败；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/bɒm/",
+  "pos": ""
+ },
+ "bond": {
+  "meaning": "n. 捆绑物, 结合, 债券, 契约, 粘合剂, 保证人, 键, 关栈保留；vt. 存入关栈, 使黏合；vi. 结合；【标签】柯林斯4星、高频词、四级大纲",
+  "phonetic": "/bɒnd/",
+  "pos": ""
+ },
+ "bone": {
+  "meaning": "n. 骨头, 骨, 骨制品；vt. 剔骨；vi. 专心致志；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bәun/",
+  "pos": ""
+ },
+ "book": {
+  "meaning": "n. 书, 书籍, 帐簿, 名册, 工作簿；v. 登记, 预订；[计] 工作簿；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/buk/",
+  "pos": ""
+ },
+ "booking": {
+  "meaning": "n. 预约演出合同；[机] 书型模法",
+  "phonetic": "/'bukiŋ/",
+  "pos": ""
+ },
+ "boot": {
+  "meaning": "n. 长靴, 踢, 解雇, 效用；vt. 使穿靴, 踢, 解雇, 有用；[计] 引导, 自举；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bu:t/",
+  "pos": ""
+ },
+ "booth": {
+  "meaning": "n. 亭, 摊棚；[经] 货摊, 电话间；【标签】四级大纲",
+  "phonetic": "/bu:θ/",
+  "pos": ""
+ },
+ "border": {
+  "meaning": "n. 边缘, 边境, 边界, 花坛；vt. 在...上镶边, 接近；vi. 接界, 近似；[计] 边框；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'bɒ:dә/",
+  "pos": ""
+ },
+ "bore": {
+  "meaning": "n. 令人讨厌的人, 激浪, 枪膛, 孔；vt. 使烦扰, 钻孔；vi. 钻孔；bear的过去式；[计] 内径; 孔径；【标签】牛津核心词、四级大纲",
+  "phonetic": "/bɒ:/",
+  "pos": ""
+ },
+ "born": {
+  "meaning": "a. 天生的；bear的过去分词；【标签】柯林斯4星、高频词、四级大纲",
+  "phonetic": "/bɒ:n/",
+  "pos": ""
+ },
+ "borrow": {
+  "meaning": "vt. 借, 借入, 借用；vi. 借；[计] 借位; 借位数；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'bɒrәu/",
+  "pos": ""
+ },
+ "bosom": {
+  "meaning": "n. 胸部, 胸, 胸怀, 内部, 中间；vt. 怀抱；【标签】四级大纲",
+  "phonetic": "/'buzәm/",
+  "pos": ""
+ },
+ "boss": {
+  "meaning": "n. 老板, 上司, 岩瘤, 浮雕, 母牛；vt. 指挥, 控制, 浮雕；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/bɒs/",
+  "pos": ""
+ },
+ "both": {
+  "meaning": "a. 两者的；adv. 两者都；pron. 两者；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/bәuθ/",
+  "pos": ""
+ },
+ "bother": {
+  "meaning": "vt. 烦扰, 迷惑；vi. 烦恼, 操心；n. 麻烦, 纠纷, 讨厌的人；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'bɒðә/",
+  "pos": ""
+ },
+ "bottle": {
+  "meaning": "n. 瓶子, 酒瓶；vt. 装瓶, 抑制, 围困；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'bɒtl/",
+  "pos": ""
+ },
+ "bottom": {
+  "meaning": "n. 底部；a. 底部的；vt. 给...装底, 查明真相；vi. 到达底部, 建立基础；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'bɒtәm/",
+  "pos": ""
+ },
+ "bough": {
+  "meaning": "n. 大树枝；【标签】四级大纲",
+  "phonetic": "/bau/",
+  "pos": ""
+ },
+ "bounce": {
+  "meaning": "n. 跳, 跳跃, 弹力, 撞击；vi. 反跳, 弹跳；vt. 使跳回, 撞击；[计] 打回；【标签】四级大纲",
+  "phonetic": "/bauns/",
+  "pos": ""
+ },
+ "bound": {
+  "meaning": "n. 跃, 回跳, 范围, 边界；a. 受约束的, 装有封面的, 有义务的, 关联的, 被束缚的, 准备去...的, 便秘的；vi. 跳跃, 弹起；vt. 使跳, 限制, 形成...的疆界；bind过去式和过去分词；[计] 装订的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/baund/",
+  "pos": ""
+ },
+ "boundary": {
+  "meaning": "n. 边界, 分界线；[计] 边界；【标签】高频词、四级大纲",
+  "phonetic": "/'baundri/",
+  "pos": ""
+ },
+ "bow": {
+  "meaning": "n. 弓, 眼睛框；v. 用弓拉琴, 弯成弓形；n. 鞠躬, 屈服；【标签】四级大纲",
+  "phonetic": "/bәu.bau/",
+  "pos": ""
+ },
+ "bowl": {
+  "meaning": "n. 碗, 木球, 大酒杯；v. 滚木球, 快而稳地行驶；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bәul/",
+  "pos": ""
+ },
+ "box": {
+  "meaning": "n. 盒子, 箱, 方框, 一巴掌；vt. 装...入盒中, 装箱, 打耳光；vi. 拳击；[计] 方框；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/bɒks/",
+  "pos": ""
+ },
+ "boy": {
+  "meaning": "n. 男孩；[法] 男孩, 少年, 儿子；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/bɒi/",
+  "pos": ""
+ },
+ "brain": {
+  "meaning": "n. 脑；vt. 打碎脑部；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/brein/",
+  "pos": ""
+ },
+ "brake": {
+  "meaning": "n. 刹车, 阻碍, 丛林；v. 刹车；【标签】四级大纲",
+  "phonetic": "/breik/",
+  "pos": ""
+ },
+ "branch": {
+  "meaning": "n. 树枝, 支店, 支流, 分部；vi. 分支, 出枝；vt. 分割, 用枝状叶脉刺绣花纹装饰；[计] 分支, 目录分支；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bræntʃ/",
+  "pos": ""
+ },
+ "brand": {
+  "meaning": "n. 商标, 牌子, 烙印；vt. 打烙印于；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/brænd/",
+  "pos": ""
+ },
+ "brandy": {
+  "meaning": "n. 白兰地酒；【标签】四级大纲",
+  "phonetic": "/'brændi/",
+  "pos": ""
+ },
+ "brass": {
+  "meaning": "n. 黄铜, 黄铜制品；a. 黄铜的, 铜管乐器的；v. 镀以黄铜, 支付；【标签】四级大纲",
+  "phonetic": "/bræs.brɑ:s/",
+  "pos": ""
+ },
+ "brave": {
+  "meaning": "a. 勇敢的, 美好的, 华丽的；n. 勇敢者；vt. 勇敢地面对；【标签】牛津核心词、四级大纲",
+  "phonetic": "/breiv/",
+  "pos": ""
+ },
+ "bread": {
+  "meaning": "n. 面包, 生计, 食物；vt. 裹以面包屑；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bred/",
+  "pos": ""
+ },
+ "breadth": {
+  "meaning": "n. 宽度；[法] 违背, 违犯, 未遵守；【标签】四级大纲",
+  "phonetic": "/bredθ/",
+  "pos": ""
+ },
+ "break": {
+  "meaning": "n. 休息, 中断, 破裂处, 绝交, 破晓, 突变；vt. 打破, 弄破, 弄坏, 破坏, 违反, 打断, 削弱, 放弃；vi. 破碎, 决裂, 破晓, 突变, 变弱, 暂停；n. 分隔符；[计] 分隔符; 中断; DOS内部命令:设定扫描中断按键的时机；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/breik/",
+  "pos": ""
+ },
+ "breakfast": {
+  "meaning": "n. 早餐；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'brekfәst/",
+  "pos": ""
+ },
+ "breast": {
+  "meaning": "n. 胸部, 乳房, 胸怀；vt. 以胸对着, 面对；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/brest/",
+  "pos": ""
+ },
+ "breath": {
+  "meaning": "n. 呼吸, 气息, 瞬间；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/breθ/",
+  "pos": ""
+ },
+ "breathe": {
+  "meaning": "vi. 呼吸, 生存, 低语；vt. 呼吸, 使喘息, 发散, 低声说；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bri:ð/",
+  "pos": ""
+ },
+ "breed": {
+  "meaning": "n. 种类, 品种；v. 养育, 引起, 饲养, 繁殖；【标签】牛津核心词、四级大纲",
+  "phonetic": "/bri:d/",
+  "pos": ""
+ },
+ "breeze": {
+  "meaning": "n. 微风, 煤屑, 轻而易举的事；vi. 吹微风, 逃走；【标签】四级大纲",
+  "phonetic": "/bri:z/",
+  "pos": ""
+ },
+ "brick": {
+  "meaning": "n. 砖块, 积木；a. 用砖做的；vt. 用砖造, 用砖砌；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/brik/",
+  "pos": ""
+ },
+ "bridge": {
+  "meaning": "n. 桥, 舰桥, 桥梁, 桥牌；vt. 架桥于, 跨越；[计] 桥, 网桥, 桥接器；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/bridʒ/",
+  "pos": ""
  },
  "brief": {
-  "phonetic": "/briːf/",
-  "pos": "adj.",
-  "meaning": "简短的"
+  "meaning": "n. 摘要, 简报；a. 简短的, 短暂的；vt. 对...作简报, 摘要, 节录；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/bri:f/",
+  "pos": ""
+ },
+ "bright": {
+  "meaning": "a. 明亮的, 聪明的, 鲜明的, 欢快的；adv. 明亮地, 欢快地；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/brait/",
+  "pos": ""
+ },
+ "brighten": {
+  "meaning": "vi. 变亮, 活跃；vt. 使生辉, 使快活；【标签】四级大纲",
+  "phonetic": "/'braitn/",
+  "pos": ""
+ },
+ "brilliant": {
+  "meaning": "a. 光辉的, 灿烂的, 有才气的；[机] 亮的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'briljәnt/",
+  "pos": ""
+ },
+ "brim": {
+  "meaning": "n. 边, 边缘, (河)边；vt. 注满, 使满溢；vi. 满溢；【标签】四级大纲",
+  "phonetic": "/brim/",
+  "pos": ""
+ },
+ "bring": {
+  "meaning": "vt. 带来, 产生, 促使, 提出；vi. 生产；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/briŋ/",
+  "pos": ""
+ },
+ "brisk": {
+  "meaning": "a. 强烈的, 寒冷而干燥的, 活泼的；vt. 使活泼；vi. 活跃起来；【标签】四级大纲",
+  "phonetic": "/brisk/",
+  "pos": ""
+ },
+ "bristle": {
+  "meaning": "n. 刚毛, 猪鬃；vi. 直立, 发怒, 充满；vt. 使直立；【标签】四级大纲",
+  "phonetic": "/'brisl/",
+  "pos": ""
+ },
+ "britain": {
+  "meaning": "n. 英国；【标签】高频词、四级大纲",
+  "phonetic": "/'britәn/",
+  "pos": ""
+ },
+ "british": {
+  "meaning": "a. 英国的；n. 英国人, 英国英语；【标签】高频词、四级大纲",
+  "phonetic": "/'britiʃ/",
+  "pos": ""
+ },
+ "brittle": {
+  "meaning": "a. 易碎的, 脆弱的, 易坏的；[机] 脆的, 脆性的, 易碎的；【标签】四级大纲",
+  "phonetic": "/'britl/",
+  "pos": ""
  },
  "broad": {
-  "phonetic": "/brɔːd/",
-  "pos": "adj.",
-  "meaning": "宽阔的"
+  "meaning": "a. 宽广的, 辽阔的, 广大的, 显著的；adv. 宽阔地；n. 宽阔部分；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/brɒ:d/",
+  "pos": ""
+ },
+ "broadcast": {
+  "meaning": "n. 广播, 传播；a. 广播的；v. 广播；adv. 经广播, 四散地；[计] 广播命令, 广播；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'brɒ:dkæst/",
+  "pos": ""
+ },
+ "broken": {
+  "meaning": "a. 坏掉的, 打破的, 断掉的；break的过去分词；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'brәukәn/",
+  "pos": ""
+ },
+ "bronze": {
+  "meaning": "n. 青铜, 铜像；a. 青铜色的；【标签】四级大纲",
+  "phonetic": "/brɒnz/",
+  "pos": ""
+ },
+ "brood": {
+  "meaning": "n. 一窝, 一伙；vt. 孵, 沉思；【标签】四级大纲",
+  "phonetic": "/bru:d/",
+  "pos": ""
+ },
+ "brook": {
+  "meaning": "n. 小溪；vt. 容忍；【标签】四级大纲",
+  "phonetic": "/bruk/",
+  "pos": ""
+ },
+ "broom": {
+  "meaning": "n. 扫帚, 金雀花；vt. 扫除；【标签】四级大纲",
+  "phonetic": "/bru:m/",
+  "pos": ""
+ },
+ "brother": {
+  "meaning": "n. 兄弟；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'brʌðә/",
+  "pos": ""
+ },
+ "brow": {
+  "meaning": "n. 眉毛, 额；【标签】四级大纲",
+  "phonetic": "/brau/",
+  "pos": ""
+ },
+ "brown": {
+  "meaning": "n. 褐色；a. 褐色的；v. (使)变褐色；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/braun/",
+  "pos": ""
+ },
+ "bruise": {
+  "meaning": "n. 青肿, 挫伤, 擦伤；vi. 受伤, 擦伤；vt. 使受伤, 研碎；【标签】四级大纲",
+  "phonetic": "/bru:z/",
+  "pos": ""
+ },
+ "brush": {
+  "meaning": "n. 刷子, 毛笔, 争吵；vt. 刷；vi. 擦过, 掠过；[计] 电刷；【标签】牛津核心词、四级大纲",
+  "phonetic": "/brʌʃ/",
+  "pos": ""
+ },
+ "brute": {
+  "meaning": "n. 畜生, 残忍或好色之人；a. 残忍的, 无理性的, 畜生的；【标签】四级大纲",
+  "phonetic": "/bru:t/",
+  "pos": ""
+ },
+ "bubble": {
+  "meaning": "n. 泡沫；vi. 冒泡, 沸腾；vt. 使冒泡, 滔滔不绝地说；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'bʌbl/",
+  "pos": ""
+ },
+ "bucket": {
+  "meaning": "n. 桶；[计] 存储桶; 桶；【标签】四级大纲",
+  "phonetic": "/'bʌkit/",
+  "pos": ""
+ },
+ "bud": {
+  "meaning": "n. 芽, 花蕾；vi. 发芽, 萌芽；vt. 使发芽；【标签】四级大纲",
+  "phonetic": "/bʌd/",
+  "pos": ""
+ },
+ "build": {
+  "meaning": "v. 建立, 建筑；n. 构造, 体格；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/bild/",
+  "pos": ""
+ },
+ "building": {
+  "meaning": "n. 建筑物, 建筑；[法] 营造, 建筑, 建筑物；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'bildiŋ/",
+  "pos": ""
+ },
+ "buildings": {
+  "meaning": "n. 建筑物（building的复数）",
+  "phonetic": "/'bildiŋ/",
+  "pos": ""
+ },
+ "bulb": {
+  "meaning": "n. 球茎, 电灯泡；【标签】四级大纲",
+  "phonetic": "/bʌlb/",
+  "pos": ""
+ },
+ "bulk": {
+  "meaning": "n. 大小, 体积, 大块, 大多数；vt. 显得大, 显得重要；【标签】四级大纲",
+  "phonetic": "/bʌlk/",
+  "pos": ""
+ },
+ "bull": {
+  "meaning": "n. 公牛；[法] 买方, 买空者；【标签】四级大纲",
+  "phonetic": "/bul/",
+  "pos": ""
+ },
+ "bullet": {
+  "meaning": "n. 子弹；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'bulit/",
+  "pos": ""
+ },
+ "bunch": {
+  "meaning": "n. 串, 束；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bʌntʃ/",
+  "pos": ""
+ },
+ "bundle": {
+  "meaning": "n. 捆, 束；vt. 包扎, 胡乱塞进；vi. 匆忙离开；【标签】四级大纲",
+  "phonetic": "/'bʌndl/",
+  "pos": ""
+ },
+ "burden": {
+  "meaning": "n. 负担, 重载, 担子, 责任；vt. 装货于, 烦扰, 使负担；【标签】高频词、四级大纲",
+  "phonetic": "/'bә:dn/",
+  "pos": ""
+ },
+ "bureau": {
+  "meaning": "n. 局, 办公处；[经] 局, 司, 处；【标签】四级大纲",
+  "phonetic": "/'bjuәrәu/",
+  "pos": ""
+ },
+ "burn": {
+  "meaning": "vt. 烧, 烧毁, 烧伤；vi. 燃烧, 发热, 烧毁；n. 烧伤, 烙印；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/bә:n/",
+  "pos": ""
+ },
+ "burst": {
+  "meaning": "n. 破裂, 突发, 爆发；v. 爆裂, 突发, 充满；[计] 二进制位组; 字符组; 脉冲串；【标签】牛津核心词、四级大纲",
+  "phonetic": "/bә:st/",
+  "pos": ""
+ },
+ "bury": {
+  "meaning": "vt. 埋葬, 埋藏；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'beri/",
+  "pos": ""
+ },
+ "bus": {
+  "meaning": "n. 公共汽车；[计] 总线; 汇流条; 母线；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/bʌs/",
+  "pos": ""
+ },
+ "bush": {
+  "meaning": "n. 矮树丛；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/buʃ/",
+  "pos": ""
+ },
+ "business": {
+  "meaning": "n. 生意, 事情, 业务, 商业, 商行, 职责；[经] 企业, 商业, 营业；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'biznis/",
+  "pos": ""
+ },
+ "busy": {
+  "meaning": "a. 忙碌的, 热闹的, 没空的；vt. 使忙；vi. 忙碌；[计] 忙; 忙碌；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'bizi/",
+  "pos": ""
+ },
+ "but": {
+  "meaning": "prep. 除了；conj. 但是；adv. 仅仅；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/bʌt/",
+  "pos": ""
+ },
+ "butcher": {
+  "meaning": "n. 屠夫, 肉商, 小贩；vt. 屠宰, 屠杀；【标签】四级大纲",
+  "phonetic": "/'butʃә/",
+  "pos": ""
+ },
+ "butter": {
+  "meaning": "n. 奶油, 黄油；vt. 涂黄油于；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'bʌtә/",
+  "pos": ""
+ },
+ "butterfly": {
+  "meaning": "n. 蝴蝶；【标签】四级大纲",
+  "phonetic": "/'bʌtәflai/",
+  "pos": ""
+ },
+ "button": {
+  "meaning": "n. 钮扣, 按钮；vi. 扣住；vt. 钉钮扣于, 扣紧；[计] 按钮；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'bʌtәn/",
+  "pos": ""
+ },
+ "buy": {
+  "meaning": "vt. 买, 获得；vi. 买；n. 购买, 买得的东西；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/bai/",
+  "pos": ""
+ },
+ "by": {
+  "meaning": "prep. 被, 经, 由, 在...之旁；adv. 经过, 在近处；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/bai/",
+  "pos": ""
  }
 }

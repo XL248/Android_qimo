@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 错题本：感叹号盾牌 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="42dp"
+    android:height="42dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#C62828"
+        android:pathData="M12,4h24a8,8 0 0 1 8,8v24a8,8 0 0 1 -8,8H12a8,8 0 0 1 -8,-8V12a8,8 0 0 1 8,-8z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M23,12h2v16h-2zM23,31h2v2h-2z" />
+</vector>

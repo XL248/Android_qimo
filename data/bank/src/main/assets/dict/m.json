@@ -1,52 +1,1132 @@
 {
+ "machine": {
+  "meaning": "n. 机器, 机械装置, 机构, 自动售货机, 机械般工作的人；vt. 以机器制造；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/mә'ʃi:n/",
+  "pos": ""
+ },
+ "mad": {
+  "meaning": "a. 疯狂的, 发疯的, 生气的, 愚蠢的, 狂欢的；n. 狂怒；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/mæd/",
+  "pos": ""
+ },
+ "madam": {
+  "meaning": "n. 女士, 夫人；【标签】四级大纲",
+  "phonetic": "/'mædәm/",
+  "pos": ""
+ },
+ "made": {
+  "meaning": "a. 人工制成的, 成功的, 创造的；make的过去式和过去分词",
+  "phonetic": "/meid/",
+  "pos": ""
+ },
+ "magazine": {
+  "meaning": "n. 杂志, 仓库, 弹盒, 胶卷盒；[计] 卡片箱, 介质装卸程序；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/.mægә'zi:n/",
+  "pos": ""
+ },
+ "magic": {
+  "meaning": "n. 魔术, 魔法；a. 魔术的, 有魔力的, 不可思议的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'mædʒik/",
+  "pos": ""
+ },
+ "magnet": {
+  "meaning": "n. 磁铁, 有吸引力之人, 有吸引力之物；【标签】四级大纲",
+  "phonetic": "/'mægnit/",
+  "pos": ""
+ },
+ "magnetic": {
+  "meaning": "a. 有磁性的, 有吸引力的, 催眠术的；【标签】四级大纲",
+  "phonetic": "/mæg'netik/",
+  "pos": ""
+ },
+ "magnificent": {
+  "meaning": "a. 华丽的, 高尚的, 宏伟的；【标签】四级大纲",
+  "phonetic": "/mæg'nifisnt/",
+  "pos": ""
+ },
+ "maid": {
+  "meaning": "n. 少女, 未婚女子, 女仆；【标签】四级大纲",
+  "phonetic": "/meid/",
+  "pos": ""
+ },
+ "mail": {
+  "meaning": "n. 邮件, 邮政, 邮递, 盔甲；vt. 邮寄, 给...穿盔甲；[计] 邮件；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/meil/",
+  "pos": ""
+ },
+ "main": {
+  "meaning": "n. 主要部分, 干线, 体力, 力量, 主群组；a. 主要的, 重要的, 全力的；[计] 主群组；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/mein/",
+  "pos": ""
+ },
+ "mainland": {
+  "meaning": "n. 大陆, 本土；[法] 大陆；【标签】四级大纲",
+  "phonetic": "/'meinlәnd/",
+  "pos": ""
+ },
+ "mainly": {
+  "meaning": "adv. 主要地, 大抵；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'meinli/",
+  "pos": ""
+ },
  "maintain": {
-  "phonetic": "/meɪnˈteɪn/",
-  "pos": "v.",
-  "meaning": "保持；维护"
+  "meaning": "vt. 维持, 维修, 保持, 坚持, 供养, 主张；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/mein'tein/",
+  "pos": ""
+ },
+ "maintenance": {
+  "meaning": "n. 维护, 保持, 维修, 生活费用, 坚持, 扶养；[计] 维护; 维修；【标签】高频词、四级大纲",
+  "phonetic": "/'meintәnәns/",
+  "pos": ""
+ },
+ "major": {
+  "meaning": "n. 主修课, 成年人, 陆军少校；a. 主要的, 较多的, 大部分的, 成年的, 严重的；vi. 主修；[计] 主要, 主要刻度；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'meidʒә/",
+  "pos": ""
  },
  "majority": {
-  "phonetic": "/məˈdʒɔːrəti/",
-  "pos": "n.",
-  "meaning": "多数"
+  "meaning": "n. 多数, 大半；[计] 多数逻辑；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/mә'dʒɒriti/",
+  "pos": ""
+ },
+ "make": {
+  "meaning": "vt. 制造, 安排, 创造, 构成, 使得, 产生, 造成, 整理, 布置, 引起, 到达, 进行；vi. 开始, 前进, 增大, 被制造, 被处理；n. 制造, 构造, 性情；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/meik/",
+  "pos": ""
+ },
+ "male": {
+  "meaning": "n. 男人, 雄性动物；a. 男性的, 雄性的, 有力的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/meil/",
+  "pos": ""
+ },
+ "man": {
+  "meaning": "n. 男人, 人类, 人；vt. 为...配备人手, 操纵, 使振奋；[计] 城域网, 手册；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/mæn/",
+  "pos": ""
  },
  "manage": {
-  "phonetic": "/ˈmænɪdʒ/",
-  "pos": "v.",
-  "meaning": "管理；设法完成"
+  "meaning": "vi. 处理；vt. 管理, 控制, 维持, 达成, 经营, 运用；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'mænidʒ/",
+  "pos": ""
+ },
+ "management": {
+  "meaning": "n. 经营, 支配, 管理；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'mænidʒmәnt/",
+  "pos": ""
+ },
+ "manager": {
+  "meaning": "n. 经理, 管理员, 管理器；[计] 管理器；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'mænidʒә/",
+  "pos": ""
+ },
+ "managers": {
+  "meaning": "n. 管理者, 经理（manager复数）",
+  "phonetic": "/'mænidʒә/",
+  "pos": ""
+ },
+ "mankind": {
+  "meaning": "n. 人类, 男性；【标签】四级大纲",
+  "phonetic": "/mæn'kaind/",
+  "pos": ""
+ },
+ "manly": {
+  "meaning": "a. 象男人的, 强壮的, 适于男人的；【标签】四级大纲",
+  "phonetic": "/'mænli/",
+  "pos": ""
+ },
+ "manner": {
+  "meaning": "n. 样子, 礼貌, 风格；[法] 方式, 方法, 样式；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'mænә/",
+  "pos": ""
+ },
+ "manual": {
+  "meaning": "n. 手册, 指南；a. 手的, 手动的, 手工的, 体力的；[计] 人工的, 手动的；【标签】四级大纲",
+  "phonetic": "/'mænjuәl/",
+  "pos": ""
  },
  "manufacture": {
-  "phonetic": "/ˌmænjuˈfæktʃər/",
-  "pos": "v.",
-  "meaning": "制造"
+  "meaning": "n. 产品, 制造；vt. 制造, 假造；vi. 制造；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.mænju'fæktʃә/",
+  "pos": ""
+ },
+ "manufacturer": {
+  "meaning": "n. 制造业者, 厂商；[经] 制造人, 制造商, 制造厂；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.mænju'fæktʃәrә/",
+  "pos": ""
+ },
+ "many": {
+  "meaning": "n. 多数, 多数人；a. 许多的；pron. 许多；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'meni/",
+  "pos": ""
+ },
+ "map": {
+  "meaning": "n. 地图, 天体图, 映像；vt. 映射, 绘制...地图, 计划；[计] 实用程序, 映射, 制造自动化协议；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/mæp/",
+  "pos": ""
+ },
+ "marble": {
+  "meaning": "n. 大理石, 石弹, 雕刻品；a. 大理石的, 冷酷无情的, 有大理石花纹的；【标签】四级大纲",
+  "phonetic": "/'mɑ:bl/",
+  "pos": ""
+ },
+ "march": {
+  "meaning": "n. 三月, 进行, 行军, 步伐, 长途跋涉, 进行曲, 边界；vi. 进军, 前进, 交界；vt. 使行军, 使行进；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/mɑ:tʃ/",
+  "pos": ""
  },
  "margin": {
-  "phonetic": "/ˈmɑːrdʒɪn/",
-  "pos": "n.",
-  "meaning": "边缘；利润"
+  "meaning": "n. 页边的空白, 边缘, 界限, 余裕, 差数, 差额, 保证金；vt. 加边于, 加旁注于；[计] 页边距；【标签】高频词、四级大纲",
+  "phonetic": "/'mɑ:dʒin/",
+  "pos": ""
+ },
+ "marine": {
+  "meaning": "n. 舰队, 水兵, 海景画；a. 海的, 海产的, 海底的, 船舶的, 海运的；【标签】四级大纲",
+  "phonetic": "/mә'ri:n/",
+  "pos": ""
+ },
+ "mark": {
+  "meaning": "n. 标志, 分数, 马克, 痕迹, 斑点, 靶子, 刻度, 记号, 符号, 戳记, 标准, 起跑线；vt. 做标记于, 留意, 打分数, 表明, 标志, 记录；vi. 作记号, 记得分；[计] 标志; 标记; 传号；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/mɑ:k/",
+  "pos": ""
+ },
+ "market": {
+  "meaning": "n. 市场, 交易, 集市, 推销地区, 行情, 市面, 销路；vt. 在市场上交易, 使上市, 销售；vi. 在市场上买卖；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'mɑ:kit/",
+  "pos": ""
+ },
+ "marriage": {
+  "meaning": "n. 婚姻, 结婚, 婚礼, 合并；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'mæridʒ/",
+  "pos": ""
+ },
+ "married": {
+  "meaning": "a. 已婚的, 婚姻的；[法] 结了婚的, 有配偶的, 夫妇的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'mærid/",
+  "pos": ""
+ },
+ "marry": {
+  "meaning": "vt. 与...结婚, 娶, 嫁；vi. 结婚；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'mæri/",
+  "pos": ""
+ },
+ "marvelous": {
+  "meaning": "a. 令人惊异的, 了不起的, 不平常的；【标签】四级大纲",
+  "phonetic": "/'mɑ:vәlәs/",
+  "pos": ""
+ },
+ "marxism": {
+  "meaning": "n. 马克思主义；[法] 马克思的, 马克思主义的; 马克思主义；【标签】四级大纲",
+  "phonetic": "/'mɑ:ksizm/",
+  "pos": ""
+ },
+ "marxist": {
+  "meaning": "a. 马克思主义的；n. 马克思主义者；【标签】四级大纲",
+  "phonetic": "/'mɑ:ksist/",
+  "pos": ""
+ },
+ "mask": {
+  "meaning": "n. 面具, 假面具, 掩饰, 石膏面模；vt. 戴面具, 掩饰, 使模糊；vi. 化装, 戴面具, 掩饰, 参加化装舞会；[计] 屏蔽; 掩码；【标签】高频词、四级大纲",
+  "phonetic": "/mæsk/",
+  "pos": ""
+ },
+ "mass": {
+  "meaning": "n. 块, 大多数, 质量, 大量, 群众, 弥撒；a. 群众的, 大规模的, 整个的；vt. 使集合, 集中；vi. 聚集；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/mæs/",
+  "pos": ""
+ },
+ "master": {
+  "meaning": "n. 主人, 硕士, 大师, 母机；a. 主人的, 主要的；vt. 征服, 控制, 精通；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'mɑ:stә. 'mæstә/",
+  "pos": ""
+ },
+ "masterpiece": {
+  "meaning": "n. 杰作, 名著；【标签】四级大纲",
+  "phonetic": "/'mɑ:stәpi:s/",
+  "pos": ""
+ },
+ "mat": {
+  "meaning": "n. 垫, 丛, 衬边；a. 粗糙的, 无光泽的；vi. 纠缠在一起；vt. 铺席于...上, 使无光泽, 使缠结；【标签】四级大纲",
+  "phonetic": "/mæt/",
+  "pos": ""
+ },
+ "match": {
+  "meaning": "n. 比赛, 火柴, 对手；vt. 使相配, 使比赛, 与...竞争；vi. 结婚, 相配；[计] 比较；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/mætʃ/",
+  "pos": ""
+ },
+ "mate": {
+  "meaning": "n. 配偶, 对手, 助手, (象棋)将死；vt. 使配对, 使一致, 结伴, (象棋)将死；vi. 成配偶, 紧密配合；【标签】牛津核心词、四级大纲",
+  "phonetic": "/meit/",
+  "pos": ""
+ },
+ "material": {
+  "meaning": "n. 材料, 物资, 素材, 布料, 资料；a. 物质的, 肉体的, 重要的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/mә'tiәriәl/",
+  "pos": ""
+ },
+ "materialism": {
+  "meaning": "n. 唯物主义；【标签】四级大纲",
+  "phonetic": "/mә'tiәriәlizm/",
+  "pos": ""
+ },
+ "mathematical": {
+  "meaning": "a. 数学的, 精确的；[机] 数学上的；【标签】四级大纲",
+  "phonetic": "/.mæθә'mætikl/",
+  "pos": ""
+ },
+ "mathematics": {
+  "meaning": "n. 数学；[机] 数学；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.mæθә'mætiks/",
+  "pos": ""
+ },
+ "maths": {
+  "meaning": "n. 数学；【标签】四级大纲",
+  "phonetic": "/mæθs/",
+  "pos": ""
+ },
+ "matter": {
+  "meaning": "n. 事件, 物质, 原因, 素材, 实体, 重要；vi. 有关系；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'mætә/",
+  "pos": ""
+ },
+ "mature": {
+  "meaning": "a. 成熟的, 到期的, 充分考虑的；vt. 使成熟；vi. 成熟, 到期；【标签】四级大纲",
+  "phonetic": "/mә'tjuә/",
+  "pos": ""
+ },
+ "maximum": {
+  "meaning": "n. 极点, 最大量, 极大；a. 最高的, 最大的, 最大极限的；[计] 最大值；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'mæksimәn/",
+  "pos": ""
+ },
+ "may": {
+  "meaning": "n. 五月；aux. 愿能, 可以, 愿意；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/mei/",
+  "pos": ""
+ },
+ "maybe": {
+  "meaning": "adv. 也许, 大概；n. 可能性；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'meibi:/",
+  "pos": ""
+ },
+ "mayor": {
+  "meaning": "n. 市长；[法] 市长；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'mєә/",
+  "pos": ""
+ },
+ "me": {
+  "meaning": "pron. 我；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/mi:/",
+  "pos": ""
+ },
+ "meadow": {
+  "meaning": "n. 草地, 牧场；【标签】四级大纲",
+  "phonetic": "/'medәu/",
+  "pos": ""
+ },
+ "meal": {
+  "meaning": "n. 一餐, 膳食, 粗粉；vi. 进餐；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/mi:l/",
+  "pos": ""
+ },
+ "meals": {
+  "meaning": "n. 膳食；谷类（meal的复数）",
+  "phonetic": "/mi:l/",
+  "pos": ""
+ },
+ "mean": {
+  "meaning": "a. 低劣的, 卑贱的, 简陋的, 吝啬的, 惭愧的, 平均的, 中间的, 普通的；vt. 意谓, 想要, 意欲, 预定；vi. 用意, 有意义；n. 平均数, 中间, 中庸；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/mi:n/",
+  "pos": ""
+ },
+ "meaning": {
+  "meaning": "n. 意义, 含义, 目的, 意图；a. 意味深长的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'mi:niŋ/",
+  "pos": ""
+ },
+ "means": {
+  "meaning": "n. 方法, 手段, 工具, 财产, 收入；[经] 方法, 手段, 工具; 意谓；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/mi:nz/",
+  "pos": ""
+ },
+ "meant": {
+  "meaning": "mean的过去式和过去分词",
+  "phonetic": "/ment/",
+  "pos": ""
+ },
+ "meantime": {
+  "meaning": "n. 间隔时间, 其时；adv. 其间；【标签】四级大纲",
+  "phonetic": "/'mi:ntaim/",
+  "pos": ""
+ },
+ "meanwhile": {
+  "meaning": "n. 其时, 其间；adv. 同时, 于此时；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'mi:nhwail/",
+  "pos": ""
+ },
+ "measurable": {
+  "meaning": "a. 可测量的, 不久的, 重要的；【标签】四级大纲",
+  "phonetic": "/'meʒәrәbl/",
+  "pos": ""
  },
  "measure": {
-  "phonetic": "/ˈmeʒər/",
-  "pos": "v.",
-  "meaning": "测量"
+  "meaning": "n. 尺寸, 量度器, 量度标准, 测量, 量具, 程度, 范围, 限度, 分寸, 措施, 方法；vt. 测量, 测度, 估量, 权衡, 调节, 拿(自己或自己的力量等)作较量；vi. 度量；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'meʒә/",
+  "pos": ""
+ },
+ "measurement": {
+  "meaning": "n. 尺寸, 度量, 度量单位；[计] 度量, 度量单位；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'meʒәdmәnt/",
+  "pos": ""
+ },
+ "meat": {
+  "meaning": "n. 肉, 餐, 食物；[经] 肉类；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/mi:t/",
+  "pos": ""
+ },
+ "mechanic": {
+  "meaning": "n. 机械工, 技工；a. 手工的；【标签】四级大纲",
+  "phonetic": "/mi'kænik/",
+  "pos": ""
+ },
+ "mechanical": {
+  "meaning": "a. 机械的, 机械性的, 力学的；【标签】四级大纲",
+  "phonetic": "/mi'kænikәl/",
+  "pos": ""
+ },
+ "mechanically": {
+  "meaning": "adv. 机械, 用机械, 机械学, 物理, 力学, 呆板, 无意识, 手工操作, 技工；【标签】四级大纲",
+  "phonetic": "/mi'kænikәli/",
+  "pos": ""
+ },
+ "mechanics": {
+  "meaning": "n. 机械学, 结构, 力学；【标签】四级大纲",
+  "phonetic": "/mi'kæniks/",
+  "pos": ""
+ },
+ "medal": {
+  "meaning": "n. 奖牌, 勋章；vt. 授勋予；【标签】四级大纲",
+  "phonetic": "/'medl/",
+  "pos": ""
+ },
+ "medical": {
+  "meaning": "n. 医生, 体格检查；a. 医学的, 内科的, 药的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'medikl/",
+  "pos": ""
+ },
+ "medicine": {
+  "meaning": "n. 药, 医学, 内科；vt. 给...用药；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'medisin/",
+  "pos": ""
+ },
+ "mediterranean": {
+  "meaning": "n. 地中海, 地中海民族；a. 地中海的, 地中海民族的；【标签】四级大纲",
+  "phonetic": "/.meditә'reiniәn/",
+  "pos": ""
+ },
+ "medium": {
+  "meaning": "n. 媒体, 方法, 媒介；a. 半生熟的, 中间的；[计] 媒体, 中；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'mi:diәm/",
+  "pos": ""
+ },
+ "meet": {
+  "meaning": "n. 会, 集会；a. 适宜的, 合适的；vt. 遇见, 引见, 认识, 满足, 对付；vi. 相遇, 接触；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/mi:t/",
+  "pos": ""
+ },
+ "meeting": {
+  "meaning": "n. 会议, 会面；[法] 会议, 会谈, 集会；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'mi:tiŋ/",
+  "pos": ""
+ },
+ "meetings": {
+  "meaning": "n. 会议, 集会, 会见（meeting的复数形式）",
+  "phonetic": "/'mi:tiŋ/",
+  "pos": ""
+ },
+ "melon": {
+  "meaning": "n. 瓜, 甜瓜, 红利, 赃物；【标签】四级大纲",
+  "phonetic": "/'melәn/",
+  "pos": ""
+ },
+ "melt": {
+  "meaning": "n. 熔化, 熔化物, 溶解；v. (使)熔化, (使)溶解, (使)消散, (使)变软；【标签】牛津核心词、四级大纲",
+  "phonetic": "/melt/",
+  "pos": ""
+ },
+ "member": {
+  "meaning": "n. 成员, 会员；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'membә/",
+  "pos": ""
+ },
+ "memorial": {
+  "meaning": "n. 纪念物, 请愿书；a. 记念的, 记忆的；【标签】四级大纲",
+  "phonetic": "/mi'mɒ:riәl/",
+  "pos": ""
+ },
+ "memory": {
+  "meaning": "n. 记忆, 记忆力, 回忆, 纪念, 存储；n. 内存；[计] 存储器, 内存, 查看内存实用程序；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'memәri/",
+  "pos": ""
+ },
+ "mend": {
+  "meaning": "n. 改进, 修补, 好转；vt. 修改, 改进, 加快, 修理；vi. 好转, 改善；【标签】四级大纲",
+  "phonetic": "/mend/",
+  "pos": ""
+ },
+ "mental": {
+  "meaning": "a. 心智的, 精神病的, 心理的, 颏的；n. 精神病患者；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'mentl/",
+  "pos": ""
+ },
+ "mention": {
+  "meaning": "n. 提到, 言及, 陈述；vt. 提到, 提及；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'menʃәn/",
+  "pos": ""
+ },
+ "menu": {
+  "meaning": "n. 菜单, (功能)选择单；[计] 菜单；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'menju:/",
+  "pos": ""
+ },
+ "merchant": {
+  "meaning": "n. 商人, 店主；a. 商业的, 商人的；【标签】高频词、四级大纲",
+  "phonetic": "/'mә:tʃәnt/",
+  "pos": ""
+ },
+ "mercury": {
+  "meaning": "n. 水银, 汞, 使者；【标签】四级大纲",
+  "phonetic": "/'mә:kjuri/",
+  "pos": ""
+ },
+ "mercy": {
+  "meaning": "n. 仁慈, 宽恕, 慈悲, 怜悯, 幸运；[法] 权宜处置权, 决定权, 宽恕；【标签】四级大纲",
+  "phonetic": "/'mә:si/",
+  "pos": ""
+ },
+ "mere": {
+  "meaning": "n. 小湖, 池塘；a. 仅仅的, 只不过的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/miә/",
+  "pos": ""
+ },
+ "merely": {
+  "meaning": "adv. 只；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'miәli/",
+  "pos": ""
+ },
+ "merit": {
+  "meaning": "n. 优点, 功绩, 价值, 功过, 真相；vt. 值得；vi. 应受；【标签】四级大纲",
+  "phonetic": "/'merit/",
+  "pos": ""
+ },
+ "merry": {
+  "meaning": "a. 快乐的, 愉快的, 嬉戏作乐的；【标签】四级大纲",
+  "phonetic": "/'meri/",
+  "pos": ""
+ },
+ "mess": {
+  "meaning": "n. 食堂, 伙食, 用膳, 一份食品, 混乱, 乱七八糟, 困境；vt. 将...弄糟, 妨碍, 使紊乱, 使就餐；vi. 陷入困境, 搞乱, 用膳；【标签】牛津核心词、四级大纲",
+  "phonetic": "/mes/",
+  "pos": ""
+ },
+ "message": {
+  "meaning": "n. 消息, 通讯, 讯息, 教训, 预言, 广告词；vt. 通知；vi. 通报, 报告, 报信；[计] 报文; 消息; 信息；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'mesidʒ/",
+  "pos": ""
+ },
+ "messenger": {
+  "meaning": "n. 报信者, 使者；[经] 使者, 送信者, 通信员；【标签】四级大纲",
+  "phonetic": "/'mesindʒә/",
+  "pos": ""
+ },
+ "metal": {
+  "meaning": "n. 金属, 金属制品, 合金, 本质, 质料；a. 金属制的；vt. 以金属覆盖；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'metәl/",
+  "pos": ""
+ },
+ "meter": {
+  "meaning": "n. 米, 公尺, 仪表, 计量器；vt. 以仪表计量；【标签】四级大纲",
+  "phonetic": "/'mi:tә/",
+  "pos": ""
  },
  "method": {
-  "phonetic": "/ˈmeθəd/",
-  "pos": "n.",
-  "meaning": "方法"
+  "meaning": "n. 方法, 办法, 条理, 秩序；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'meθәd/",
+  "pos": ""
+ },
+ "metre": {
+  "meaning": "n. 公尺, 格律, 韵律；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'mi:tә/",
+  "pos": ""
+ },
+ "metric": {
+  "meaning": "a. 公尺的, 公制的, 计量的；【标签】四级大纲",
+  "phonetic": "/'metrik/",
+  "pos": ""
+ },
+ "metro": {
+  "meaning": "n. 地铁",
+  "phonetic": "/'metrәu/",
+  "pos": ""
+ },
+ "microcomputer": {
+  "meaning": "n. 微电脑, 微机；[计] 微型计算机; 微计算机；【标签】四级大纲",
+  "phonetic": "/.maikrәu'kɒmpjutә/",
+  "pos": ""
+ },
+ "microphone": {
+  "meaning": "n. 扩音器, 麦克风；【标签】四级大纲",
+  "phonetic": "/'maikrәfәun/",
+  "pos": ""
+ },
+ "microscope": {
+  "meaning": "n. 显微镜；【标签】四级大纲",
+  "phonetic": "/'maikrәuskәup/",
+  "pos": ""
+ },
+ "midday": {
+  "meaning": "n. 正午, 中午；a. 正午的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'middei/",
+  "pos": ""
+ },
+ "middle": {
+  "meaning": "n. 中央, 中间, 腰部；a. 中央的, 中庸的, 中间的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'midl/",
+  "pos": ""
+ },
+ "midnight": {
+  "meaning": "n. 午夜, 子夜, 半夜；a. 午夜的, 半夜的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'midnait/",
+  "pos": ""
+ },
+ "midst": {
+  "meaning": "n. 中间；prep. 在...中间；【标签】四级大纲",
+  "phonetic": "/midst/",
+  "pos": ""
+ },
+ "might": {
+  "meaning": "n. 力量, 权力；aux. 可能, 也许；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/mait/",
+  "pos": ""
+ },
+ "mild": {
+  "meaning": "a. 温和的, 温柔的, 淡味的, 适度的, 轻微的, (肥皂等)软性的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/maild/",
+  "pos": ""
+ },
+ "mile": {
+  "meaning": "n. 英里, 很大距离；[机] 英里, 哩；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/mail/",
+  "pos": ""
+ },
+ "military": {
+  "meaning": "n. 军队；a. 军事的, 军人的, 适于战争的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'militәri/",
+  "pos": ""
+ },
+ "milk": {
+  "meaning": "n. 奶, 乳状物；vt. 挤乳, 榨取；vi. 产乳；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/milk/",
+  "pos": ""
+ },
+ "mill": {
+  "meaning": "n. 压榨机, 磨坊, 制造厂；vt. 碾磨, 磨细, 搅拌, 使乱转；vi. 乱转, 被碾磨；【标签】高频词、四级大纲",
+  "phonetic": "/mil/",
+  "pos": ""
+ },
+ "millimetre": {
+  "meaning": "n. 毫米；[机] 公厘；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'milimi:tә/",
+  "pos": ""
+ },
+ "million": {
+  "meaning": "n. 百万, 无数；num. 百万；【标签】柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'miljәn/",
+  "pos": ""
+ },
+ "mind": {
+  "meaning": "n. 思想, 愿望, 智力, 记忆, 心理, 情绪, 理智, 主意, 心意；vi. 介意, 注意, 留心；vt. 注意, 留意, 专心于, 照看, 介意；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/maind/",
+  "pos": ""
+ },
+ "mine": {
+  "meaning": "n. 矿, 矿藏, 地雷；vt. 挖掘, 开采, 在...布雷, 破坏；vi. 开矿, 埋设地雷；pron. 我的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/main/",
+  "pos": ""
+ },
+ "miner": {
+  "meaning": "n. 矿工, 开矿机, 坑道工兵；[经] 矿工；【标签】四级大纲",
+  "phonetic": "/'mainә/",
+  "pos": ""
+ },
+ "mineral": {
+  "meaning": "n. 矿物, 无机物, 苏打水；a. 矿物的, 似矿物的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'minәrәl/",
+  "pos": ""
+ },
+ "minimum": {
+  "meaning": "a. 最小的, 最低的；n. 最小值；[计] 最小值；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'minimәm/",
+  "pos": ""
+ },
+ "minister": {
+  "meaning": "n. 部长, 牧师, 公使；vi. 服侍, 救助, 主持宗教仪式；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ministә/",
+  "pos": ""
+ },
+ "ministry": {
+  "meaning": "n. 部, 内阁, 服务；[经] 部；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ministri/",
+  "pos": ""
  },
  "minor": {
-  "phonetic": "/ˈmaɪnər/",
-  "pos": "adj.",
-  "meaning": "次要的"
+  "meaning": "n. 未成年人, 副修科目；a. 较小的, 二流的, 未成年的；vi. 副修；[计] 次要；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'mainә/",
+  "pos": ""
+ },
+ "minority": {
+  "meaning": "n. 少数, 未成年, 少数民族；a. 少数的, 属于少数派的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/mai'nɒriti/",
+  "pos": ""
+ },
+ "minus": {
+  "meaning": "n. 负号, 不足；a. 减的, 负的, 阴性的；prep. 减, 缺；[计] 负差；【标签】四级大纲",
+  "phonetic": "/'mainәs/",
+  "pos": ""
+ },
+ "minute": {
+  "meaning": "n. 分, 分钟, 片刻, 备忘录, 笔记；vt. 记录, 摘录, 测定时间；a. 微小的, 详细的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'minit. mai'nju:t/",
+  "pos": ""
+ },
+ "minutes": {
+  "meaning": "n. 会议记录；[法] 备忘录, 会议记录, 审判记录",
+  "phonetic": "/'minit. mai'nju:t/",
+  "pos": ""
+ },
+ "miracle": {
+  "meaning": "n. 奇迹, 奇事；【标签】四级大纲",
+  "phonetic": "/'mirәkl/",
+  "pos": ""
+ },
+ "mirror": {
+  "meaning": "n. 镜子, 写真, 典范；vt. 反映, 映出；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'mirә/",
+  "pos": ""
+ },
+ "miserable": {
+  "meaning": "a. 悲惨的；痛苦的；卑鄙的；【标签】四级大纲",
+  "phonetic": "/'mizәrәbl/",
+  "pos": ""
+ },
+ "mislead": {
+  "meaning": "vt. 误导；【标签】四级大纲",
+  "phonetic": "/mis'li:d/",
+  "pos": ""
+ },
+ "miss": {
+  "meaning": "n. 失误, 避免, 失败, 小姐；vt. 未得到, 未达到, 未听到, 未觉察, 逃脱, 遗漏, 错过, 思念；vi. 失败, 击不中；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/mis/",
+  "pos": ""
+ },
+ "missed": {
+  "meaning": "v. 投偏；未抓住；错过（miss的过去分词）",
+  "phonetic": "/mis/",
+  "pos": ""
+ },
+ "missile": {
+  "meaning": "n. 发射物, 导弹, 飞弹, 火箭；a. 可发射的；【标签】高频词、四级大纲",
+  "phonetic": "/'misail/",
+  "pos": ""
+ },
+ "missing": {
+  "meaning": "a. 不见的, 缺少的；[法] 行踪不明的, 失踪的, 遗失的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'misiŋ/",
+  "pos": ""
+ },
+ "mission": {
+  "meaning": "n. 任务, 代表团, 使命, 传教团；vt. 派遣, 向...传教；【标签】柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'miʃәn/",
+  "pos": ""
+ },
+ "mist": {
+  "meaning": "n. 雾, 迷蒙, 朦胧不清；vt. 使模糊, 使蒙上雾；vi. 变模糊, 下雾；【标签】四级大纲",
+  "phonetic": "/mist/",
+  "pos": ""
+ },
+ "mistake": {
+  "meaning": "n. 错误, 误会；vi. 犯错, 误认；vt. 误解, 弄错；[计] 错误；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/mis'teik/",
+  "pos": ""
+ },
+ "mister": {
+  "meaning": "n. 先生；【标签】四级大纲",
+  "phonetic": "/'mistә/",
+  "pos": ""
+ },
+ "mistress": {
+  "meaning": "n. 主妇, 女主人, 情妇；【标签】四级大纲",
+  "phonetic": "/'mistris/",
+  "pos": ""
+ },
+ "misunderstand": {
+  "meaning": "vt. 误解, 误会；【标签】四级大纲",
+  "phonetic": "/.misʌndә'stænd/",
+  "pos": ""
+ },
+ "mix": {
+  "meaning": "n. 混合物, 混乱, 糊涂；vt. 使混合, 弄混, 使结合, 混淆；vi. 相混合, 交往, 参与；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/miks/",
+  "pos": ""
+ },
+ "mixture": {
+  "meaning": "n. 混合, 混淆, 混合物；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'mikstʃә/",
+  "pos": ""
+ },
+ "moan": {
+  "meaning": "n. 呻吟, 悲叹；vi. 呻吟, 抱怨, 悲叹；vt. 呻吟着说；【标签】四级大纲",
+  "phonetic": "/mәun/",
+  "pos": ""
+ },
+ "mobile": {
+  "meaning": "a. 移动的, 易变的, 机动的；n. 活动物体；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'mәubil/",
+  "pos": ""
+ },
+ "mode": {
+  "meaning": "n. 模态, 调式, 样式, 文体, 状态, 方式, 风尚；[计] 方式; DOS外部命令:设定各种设备命令；【标签】高频词、四级大纲",
+  "phonetic": "/mәud/",
+  "pos": ""
+ },
+ "model": {
+  "meaning": "n. 模型, 模范, 模特儿；a. 模范的, 作模型用的；vi. 做模型, 做模特儿；vt. 使模仿, 塑造；[计] 模型；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'mɒdәl/",
+  "pos": ""
+ },
+ "moderate": {
+  "meaning": "a. 适度的, 稳健的, 中等的, 节制的；vt. 节制, 减轻, 使缓和；vi. 变缓和, 主持会议；【标签】四级大纲",
+  "phonetic": "/'mɒdәrәt/",
+  "pos": ""
+ },
+ "modern": {
+  "meaning": "n. 现代人, 有思想的人；a. 现代的, 时髦的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'mɒdәn/",
+  "pos": ""
  },
  "modest": {
-  "phonetic": "/ˈmɑːdɪst/",
-  "pos": "adj.",
-  "meaning": "适度的；谦虚的"
+  "meaning": "a. 谦逊的, 羞怯的, 端庄的, 适度的；[经] 适当的；【标签】四级大纲",
+  "phonetic": "/'mɒdist/",
+  "pos": ""
+ },
+ "modify": {
+  "meaning": "vt. 修正, 变更, 修饰, 缓和, 减轻；vi. 被修改；[计] 修改；【标签】四级大纲",
+  "phonetic": "/'mɒdifai/",
+  "pos": ""
+ },
+ "moist": {
+  "meaning": "a. 潮湿的, 多雨的, 感伤的, 含泪的；【标签】四级大纲",
+  "phonetic": "/mɒist/",
+  "pos": ""
+ },
+ "moisture": {
+  "meaning": "n. 湿气, 水分, 降雨；【标签】四级大纲",
+  "phonetic": "/'mɒistʃә/",
+  "pos": ""
+ },
+ "molecule": {
+  "meaning": "n. 分子, 些微；【标签】四级大纲",
+  "phonetic": "/'mɒlikju:l/",
+  "pos": ""
+ },
+ "moment": {
+  "meaning": "n. 片刻, 瞬间, 重要, 阶段, 力矩；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'mәumәnt/",
+  "pos": ""
+ },
+ "monday": {
+  "meaning": "n. 星期一；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'mʌndi/",
+  "pos": ""
+ },
+ "money": {
+  "meaning": "n. 金钱, 一笔款, 财富, 货币, 金额；[经] 货币, 金钱, 财产；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'mʌni/",
+  "pos": ""
+ },
+ "monitor": {
+  "meaning": "n. 监督器, 级长, 监听员, 班长, 监视器, 告诫物；v. 监视, 监听, 监督；[计] 监视器, 监视程序; 监视；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'mɒnitә/",
+  "pos": ""
+ },
+ "monkey": {
+  "meaning": "n. 猴子, 猿, 打桩锤；vi. 淘气, 胡闹；vt. 嘲弄；【标签】四级大纲",
+  "phonetic": "/'mʌŋki/",
+  "pos": ""
+ },
+ "month": {
+  "meaning": "n. 月；[经] 月；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/mʌnθ/",
+  "pos": ""
+ },
+ "monthly": {
+  "meaning": "n. 月刊；a. 每月的, 每月一次的；【标签】四级大纲",
+  "phonetic": "/'mʌnθli/",
+  "pos": ""
+ },
+ "monument": {
+  "meaning": "n. 纪念碑, 纪念物, 石碑；【标签】四级大纲",
+  "phonetic": "/'mɒnjumәnt/",
+  "pos": ""
+ },
+ "mood": {
+  "meaning": "n. 心情, 气氛, 生气, 基调；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/mu:d/",
+  "pos": ""
+ },
+ "moon": {
+  "meaning": "n. 月亮, 月球, 月光；vi. 闲荡；vt. 虚度；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/mu:n/",
+  "pos": ""
+ },
+ "moral": {
+  "meaning": "n. 道德, 品行, 寓意；a. 道德的, 品性端正的, 精神上的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'mɒrәl/",
+  "pos": ""
+ },
+ "more": {
+  "meaning": "n. 更多；a. 多的, 程度较大的, 更大的；adv. 多, 更多, 进一步；[计] DOS外部命令:显示满屏后自动暂停, 并显示:\"--More--\", 按任意键继续；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/mɒ:/",
+  "pos": ""
+ },
+ "moreover": {
+  "meaning": "adv. 而且, 此外；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/mɒ:'әuvә/",
+  "pos": ""
+ },
+ "morning": {
+  "meaning": "n. 早晨, 早上, 初期；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'mɒ:niŋ/",
+  "pos": ""
+ },
+ "mornings": {
+  "meaning": "n. 每天上午, 在任何上午",
+  "phonetic": "/'mɒ:niŋ/",
+  "pos": ""
+ },
+ "mortal": {
+  "meaning": "n. 生物, 人类；a. 不免一死的, 人类的, 临终的；【标签】四级大纲",
+  "phonetic": "/'mɒ:tәl/",
+  "pos": ""
+ },
+ "mosquito": {
+  "meaning": "n. 蚊子；【标签】四级大纲",
+  "phonetic": "/mә'ski:tәu/",
+  "pos": ""
+ },
+ "most": {
+  "meaning": "n. 最多, 最大；a. 大多数的, 几乎全部的, 最多的；adv. 最, 最多, 极其；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/mәust/",
+  "pos": ""
+ },
+ "mostly": {
+  "meaning": "adv. 大概, 大部分, 主要；[经] 大部份；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'mәustli/",
+  "pos": ""
+ },
+ "mother": {
+  "meaning": "n. 母亲, 修女院长；vt. 产生, 照看, 收养；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'mʌðә/",
+  "pos": ""
+ },
+ "motion": {
+  "meaning": "n. 移动, 手势, 动作, 意向, 请求, 提议；v. 打手势；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'mәuʃәn/",
+  "pos": ""
+ },
+ "motivate": {
+  "meaning": "vt. 给与动机, 刺激, 提高...的学习欲望, 促动；[经] 促动, 激发, 激励；【标签】四级大纲",
+  "phonetic": "/'mәutiveit/",
+  "pos": ""
  },
  "motive": {
-  "phonetic": "/ˈmoʊtɪv/",
-  "pos": "n.",
-  "meaning": "动机"
+  "meaning": "n. 动机, 目的, 主题, 基调；a. 运动的, 成为动机的；【标签】四级大纲",
+  "phonetic": "/'mәutiv/",
+  "pos": ""
+ },
+ "motor": {
+  "meaning": "n. 马达, 发动机, 原动力, 汽车；a. 马达的, 发动机的, 汽车的, 发动的；vt. 推动, 以汽车载运；vi. 乘汽车, 驾车；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'mәutә/",
+  "pos": ""
+ },
+ "mould": {
+  "meaning": "n. 模子, 模制品, 松软沃土, 霉；vt. 形成, 浇铸, 用泥土覆盖；vi. 发霉；【标签】四级大纲",
+  "phonetic": "/mәuld/",
+  "pos": ""
+ },
+ "mount": {
+  "meaning": "n. 乘骑用马, 框, 衬纸, 山；vi. 乘马, 爬上, 增长；vt. 爬上, 使上马, 装上, 装裱, 安放, 制作...的标本, 设置, 上演；[计] 安装；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/maunt/",
+  "pos": ""
+ },
+ "mountain": {
+  "meaning": "n. 山, 山脉, 大堆；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'mauntin/",
+  "pos": ""
+ },
+ "mourn": {
+  "meaning": "v. 哀悼, 忧伤, 服丧；【标签】四级大纲",
+  "phonetic": "/mɒ:n/",
+  "pos": ""
+ },
+ "mouse": {
+  "meaning": "n. 老鼠, 胆小羞怯的人, 鼠标；vi. 捕鼠, 窥探；vt. 探出；[计] 鼠标；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/maus/",
+  "pos": ""
+ },
+ "mouth": {
+  "meaning": "n. 嘴, 口, 口腔, 口状物；vi. 装腔作势说话, 做鬼脸；vt. 说出, 做作地说；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/mauθ/",
+  "pos": ""
+ },
+ "mouthful": {
+  "meaning": "n. 一口, 满口；【标签】四级大纲",
+  "phonetic": "/'mauθful/",
+  "pos": ""
+ },
+ "move": {
+  "meaning": "n. 移动, 迁居, 步骤；vt. 移动, 开动, 感动, 搬(家)；vi. 移动, 离开, 运行, 迁移, 摇动, 搬家, 交往, 进展, 脱手；[计] 移动; 传送; DOS外部命令:移动文件, 它可将文件移动到指定的地方；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/mu:v/",
+  "pos": ""
+ },
+ "moved": {
+  "meaning": "v. move 的过去式/过去分词：移动，搬迁；感动（此处取“搬迁”义）",
+  "phonetic": "/muːv/",
+  "pos": "v."
+ },
+ "movement": {
+  "meaning": "n. 运动, 动作, 运转, 移动, 倾向, 变化, 活动, 乐章；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'mu:vmәnt/",
+  "pos": ""
+ },
+ "movie": {
+  "meaning": "n. 电影；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'mu:vi/",
+  "pos": ""
+ },
+ "much": {
+  "meaning": "n. 大量, 许多, 重要的事；a. 很多的, 重要的；adv. 多, 甚, 几乎；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/mʌtʃ/",
+  "pos": ""
+ },
+ "mud": {
+  "meaning": "n. 泥, 诽谤；vt. 弄脏；【标签】牛津核心词、四级大纲",
+  "phonetic": "/mʌd/",
+  "pos": ""
+ },
+ "muddy": {
+  "meaning": "a. 泥泞的, 浑浊的, 模糊的；vt. 使污浊, 使沾上泥污；【标签】四级大纲",
+  "phonetic": "/'mʌdi/",
+  "pos": ""
+ },
+ "mug": {
+  "meaning": "n. 有柄大杯, 脸, 苦读者；vt. 给...拍照, 攻击, 苦读；vi. 拼命用功；【标签】四级大纲",
+  "phonetic": "/mʌg/",
+  "pos": ""
+ },
+ "multiple": {
+  "meaning": "n. 倍数, 并联；a. 多样的, 许多的, 多功能的；【标签】高频词、四级大纲",
+  "phonetic": "/'mʌltipl/",
+  "pos": ""
+ },
+ "multiply": {
+  "meaning": "v. 繁殖, 乘, 增加；[计] 乘；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'mʌltiplai/",
+  "pos": ""
+ },
+ "murder": {
+  "meaning": "n. 谋杀；vt. 谋杀, 损毁, 破坏；vi. 犯杀人罪；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'mә:dә/",
+  "pos": ""
+ },
+ "murderer": {
+  "meaning": "n. 凶手, 杀人者, 谋害者；[法] 谋杀犯, 凶手；【标签】四级大纲",
+  "phonetic": "/'mә:dәrә/",
+  "pos": ""
+ },
+ "muscle": {
+  "meaning": "n. 肌肉, 臂力；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'mʌsl/",
+  "pos": ""
+ },
+ "museum": {
+  "meaning": "n. 博物馆；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/mju:'ziәm/",
+  "pos": ""
+ },
+ "mushroom": {
+  "meaning": "n. 蘑菇形物, 蘑菇, 暴发户；vi. 迅速生长, 迅速增加, 采蘑菇；a. 蘑菇形的, 迅速生长的；【标签】四级大纲",
+  "phonetic": "/'mʌʃrum/",
+  "pos": ""
+ },
+ "music": {
+  "meaning": "n. 音乐, 乐曲；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'mju:zik/",
+  "pos": ""
+ },
+ "musical": {
+  "meaning": "n. 音乐片, 音乐舞台剧；a. 音乐的, 声音美妙的, 喜爱音乐的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'mju:zikl/",
+  "pos": ""
+ },
+ "musician": {
+  "meaning": "n. 音乐家, 乐师, 作曲家；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/mju:'ziʃәn/",
+  "pos": ""
+ },
+ "must": {
+  "meaning": "n. 必须, 未发酵葡萄汁, 绝对必要的事物；aux. 必须；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/mʌst/",
+  "pos": ""
+ },
+ "mute": {
+  "meaning": "n. 哑子, 哑音字母, 弱音器；a. 哑的, 无声的, 沉默的；vt. 减弱...的声音；vi. 排泄；【标签】四级大纲",
+  "phonetic": "/mju:t/",
+  "pos": ""
+ },
+ "mutter": {
+  "meaning": "n. 喃喃低语；vi. 喃喃自语, 作低沉声；vt. 出怨言, 抱怨地说；【标签】四级大纲",
+  "phonetic": "/'mʌtә/",
+  "pos": ""
+ },
+ "mutton": {
+  "meaning": "n. 羊肉；【标签】四级大纲",
+  "phonetic": "/'mʌtn/",
+  "pos": ""
+ },
+ "mutual": {
+  "meaning": "a. 相互的, 共有的；[经] 相互的；【标签】高频词、四级大纲",
+  "phonetic": "/'mju:tʃuәl/",
+  "pos": ""
+ },
+ "my": {
+  "meaning": "pron. 我的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/mai/",
+  "pos": ""
+ },
+ "myself": {
+  "meaning": "pron. 我自己, 我亲自, 我独自；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/mai'self/",
+  "pos": ""
+ },
+ "mysterious": {
+  "meaning": "a. 神秘的, 难解的, 不可思议的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/mis'tiәriәs/",
+  "pos": ""
+ },
+ "mystery": {
+  "meaning": "n. 秘密, 神秘, 奥秘；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'mistәri/",
+  "pos": ""
  }
 }

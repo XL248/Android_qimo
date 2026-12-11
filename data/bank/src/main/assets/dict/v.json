@@ -1,22 +1,377 @@
 {
+ "vacant": {
+  "meaning": "a. 空的, 空白的, 空虚的, 空闲的, 茫然的, 空缺的；[法] 空的, 空虚的, 闲暇的；【标签】四级大纲",
+  "phonetic": "/'veikәnt/",
+  "pos": ""
+ },
+ "vacation": {
+  "meaning": "n. 假期, 休假；[法] 假期, 停审期, 休庭期；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/vei'keiʃәn/",
+  "pos": ""
+ },
+ "vacuum": {
+  "meaning": "n. 真空, 空间, 真空吸尘器；a. 真空的, 产生真空的, 利用真空的；vt. 用吸尘器打扫；【标签】四级大纲",
+  "phonetic": "/''vækjuәm/",
+  "pos": ""
+ },
+ "vague": {
+  "meaning": "a. 含糊的, 不清楚的, 茫然的；【标签】四级大纲",
+  "phonetic": "/veig/",
+  "pos": ""
+ },
+ "vain": {
+  "meaning": "a. 无价值的, 徒然的, 空虚的, 自负的, 愚蠢的；【标签】四级大纲",
+  "phonetic": "/vein/",
+  "pos": ""
+ },
+ "valid": {
+  "meaning": "a. 有确实根据的, 有法律效力的, 正当的, 正确的；[经] 有效的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'vælid/",
+  "pos": ""
+ },
+ "valley": {
+  "meaning": "n. 山谷, 溪谷, 流域, 凹地；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'væli/",
+  "pos": ""
+ },
+ "valuable": {
+  "meaning": "a. 有价值的, 贵重的, 宝贵的, 可估价的；[经] 有价值的, 可估价的, 贵重的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'væljuәbl/",
+  "pos": ""
+ },
  "value": {
-  "phonetic": "/ˈvæljuː/",
-  "pos": "n.",
-  "meaning": "价值"
+  "meaning": "n. 价值, 价格, 购买力, 评价, 估价, 计算结果；vt. 评价, 估价, 重视；[计] 计算结果；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'vælju:/",
+  "pos": ""
+ },
+ "van": {
+  "meaning": "n. 货车, 篷车, 先锋, 前驱, 前卫；vt. 用货车搬运；[计] 增值网；【标签】牛津核心词、四级大纲",
+  "phonetic": "/væn/",
+  "pos": ""
+ },
+ "vanish": {
+  "meaning": "vi. 消失, 不见, 成为零；【标签】四级大纲",
+  "phonetic": "/'væniʃ/",
+  "pos": ""
+ },
+ "vanity": {
+  "meaning": "n. 虚荣心, 虚无, 自负, 空虚, 时髦的小摆饰；【标签】四级大纲",
+  "phonetic": "/'væniti/",
+  "pos": ""
+ },
+ "vapour": {
+  "meaning": "n. 汽, 蒸气；vi. 蒸发, 吹牛；vt. 使蒸发, 使汽化；【标签】四级大纲",
+  "phonetic": "/'veipә/",
+  "pos": ""
+ },
+ "variable": {
+  "meaning": "n. 易变的事物, 变数, 可变物, 变量；a. 可变的, 不定的, 易变的, 变量的；[计] 变量；【标签】高频词、四级大纲",
+  "phonetic": "/'vєәriәbl/",
+  "pos": ""
+ },
+ "variation": {
+  "meaning": "n. 变更, 变化, 变种, 变奏；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.vєәri'eiʃәn/",
+  "pos": ""
  },
  "variety": {
-  "phonetic": "/vəˈraɪəti/",
-  "pos": "n.",
-  "meaning": "多样"
+  "meaning": "n. 多样, 种类, 变种, 杂耍；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/vә'raiәti/",
+  "pos": ""
  },
  "various": {
-  "phonetic": "/ˈveriəs/",
-  "pos": "adj.",
-  "meaning": "各种的"
+  "meaning": "a. 不同的, 各种的, 多方面的, 许多的, 个别的, 杂色的；[法] 不同的, 种种的, 各式各样的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'vєәriәs/",
+  "pos": ""
+ },
+ "vary": {
+  "meaning": "vt. 改变, 使多样化；vi. 变化, 有不同, 违反；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'vєәri/",
+  "pos": ""
+ },
+ "vase": {
+  "meaning": "n. 花瓶, 瓶；【标签】四级大纲",
+  "phonetic": "/veis/",
+  "pos": ""
+ },
+ "vast": {
+  "meaning": "a. 巨大的, 广大的, 非常的, 大量的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/vɑ:st/",
+  "pos": ""
+ },
+ "vegetable": {
+  "meaning": "n. 蔬菜, 植物, 无精打采之人；a. 蔬菜的, 植物的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'vedʒәtәbl/",
+  "pos": ""
+ },
+ "vehicle": {
+  "meaning": "n. 交通工具, 车辆, 传播媒介；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'vi:ikl/",
+  "pos": ""
+ },
+ "veil": {
+  "meaning": "n. 面纱, 面罩, 借口, 幕, 帐, 遮蔽物；vt. 戴面纱, 隐藏, 遮蔽, 掩饰；vi. 蒙上面纱；【标签】四级大纲",
+  "phonetic": "/veil/",
+  "pos": ""
+ },
+ "velocity": {
+  "meaning": "n. 速度, 迅速；【标签】四级大纲",
+  "phonetic": "/vi'lɒsәti/",
+  "pos": ""
+ },
+ "velvet": {
+  "meaning": "n. 天鹅绒；a. 天鹅绒的；【标签】四级大纲",
+  "phonetic": "/'velvit/",
+  "pos": ""
+ },
+ "venture": {
+  "meaning": "n. 冒险, 风险；vt. 敢于, 冒...的危险；vi. 冒险；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ventʃә/",
+  "pos": ""
+ },
+ "verb": {
+  "meaning": "n. 动词；[计] 动词；【标签】四级大纲",
+  "phonetic": "/vә:b/",
+  "pos": ""
+ },
+ "verify": {
+  "meaning": "vt. 证明, 查证, 证实, 检验, 校验；[计] 校验, 检验; DOS内部命令:设定写入磁盘时是否验证写入的正确性；【标签】四级大纲",
+  "phonetic": "/'verifai/",
+  "pos": ""
+ },
+ "version": {
+  "meaning": "n. 一种描述, 版本, 译文；[计] 版本；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'vә:ʒәn/",
+  "pos": ""
+ },
+ "vertical": {
+  "meaning": "a. 垂直的, 直立的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'vә:tikl/",
+  "pos": ""
+ },
+ "very": {
+  "meaning": "a. 真正的, 恰好的, 十足的, 特有的；adv. 非常, 完全；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'veri/",
+  "pos": ""
+ },
+ "vessel": {
+  "meaning": "n. 船, 容器, 脉管；【标签】高频词、四级大纲",
+  "phonetic": "/'vesl/",
+  "pos": ""
+ },
+ "vest": {
+  "meaning": "n. 背心, 汗背心；vt. 使穿衣服, 授予；vi. 穿衣服, 归属；【标签】四级大纲",
+  "phonetic": "/vest/",
+  "pos": ""
+ },
+ "veteran": {
+  "meaning": "n. 老手, 退伍军人, 老兵, 老树；a. 老兵的, 老练的, 经验丰富的；【标签】高频词、四级大纲",
+  "phonetic": "/'vetәrәn/",
+  "pos": ""
+ },
+ "vex": {
+  "meaning": "vt. 使烦恼, 使苦恼；vi. 烦恼；【标签】四级大纲",
+  "phonetic": "/veks/",
+  "pos": ""
+ },
+ "via": {
+  "meaning": "prep. 经由, 经过, 通过；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/vaiә/",
+  "pos": ""
+ },
+ "vibrate": {
+  "meaning": "vi. 振动, 颤动, 激动, 摇摆, 踌躇；vt. 使颤动, 使振动, 使摆动；【标签】四级大纲",
+  "phonetic": "/'vaibreit/",
+  "pos": ""
+ },
+ "vibration": {
+  "meaning": "n. 振动, 颤动；【标签】四级大纲",
+  "phonetic": "/vai'breiʃәn/",
+  "pos": ""
+ },
+ "vice": {
+  "meaning": "n. 恶习, 恶行, 罪恶, 堕落, 缺陷, 恶癖, 老虎钳；vt. 钳住；prep. 代替；【标签】四级大纲",
+  "phonetic": "/vais/",
+  "pos": ""
+ },
+ "victim": {
+  "meaning": "n. 受害人, 牺牲者, 牺牲品；[法] 受害人, 被害人, 遭难者；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'viktim/",
+  "pos": ""
+ },
+ "victorious": {
+  "meaning": "a. 胜利的, 得胜的, 战胜的；【标签】四级大纲",
+  "phonetic": "/vik'tɔ:riәs/",
+  "pos": ""
+ },
+ "victory": {
+  "meaning": "n. 胜利, 战胜, 克服；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'viktәri/",
+  "pos": ""
+ },
+ "video": {
+  "meaning": "n. 影像, 电视；a. 图像的, 电视的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'vidiәu/",
+  "pos": ""
+ },
+ "view": {
+  "meaning": "n. 视野, 风景, 见解, 视力, 观看, 视图, 指望, 意图, 印象；vt. 看, 考虑, 视察, 查看, 估量；[计] 视图；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/vju:/",
+  "pos": ""
+ },
+ "viewpoint": {
+  "meaning": "n. 观点；【标签】四级大纲",
+  "phonetic": "/'vju:pɒint/",
+  "pos": ""
+ },
+ "vigorous": {
+  "meaning": "a. 精力充沛的, 元气旺盛的, 茁壮的, 有力的；【标签】四级大纲",
+  "phonetic": "/'vigәrәs/",
+  "pos": ""
+ },
+ "village": {
+  "meaning": "n. 村庄；a. 乡村的, 村庄的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'vilidʒ/",
+  "pos": ""
+ },
+ "vine": {
+  "meaning": "n. 藤本植物, 葡萄, 藤, 蔓；vi. 形成藤蔓；【标签】四级大纲",
+  "phonetic": "/vain/",
+  "pos": ""
+ },
+ "vinegar": {
+  "meaning": "n. 醋, 尖酸刻薄；vt. 加醋于；【标签】四级大纲",
+  "phonetic": "/'vinigә/",
+  "pos": ""
+ },
+ "violence": {
+  "meaning": "n. 猛烈, 暴力, 暴虐, 暴行；[法] 暴行, 暴力, 暴乱；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'vaiәlәns/",
+  "pos": ""
+ },
+ "violent": {
+  "meaning": "a. 暴力的, 猛烈的, 激烈的, 极端的, 凶暴的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'vaiәlәnt/",
+  "pos": ""
+ },
+ "violet": {
+  "meaning": "n. 堇菜, 紫罗兰；a. 堇菜科的, 紫罗兰色的；【标签】四级大纲",
+  "phonetic": "/'vaiәlit/",
+  "pos": ""
+ },
+ "violin": {
+  "meaning": "n. 小提琴；【标签】四级大纲",
+  "phonetic": "/.vaiә'lin/",
+  "pos": ""
+ },
+ "virtually": {
+  "meaning": "adv. 事实上；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'vә:tʃuәli/",
+  "pos": ""
+ },
+ "virtue": {
+  "meaning": "n. 德行, 美德, 优点, 功效, 效力；[法] 美德, 贞操, 优点；【标签】高频词、四级大纲",
+  "phonetic": "/'vә:tju:/",
+  "pos": ""
+ },
+ "visible": {
+  "meaning": "a. 看得见的, 明显的, 显然的；n. 可见物；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'vizәbl/",
+  "pos": ""
+ },
+ "vision": {
+  "meaning": "n. 视觉, 眼光, 视力, 幻想；vt. 梦见, 想象, 显示；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'viʒәn/",
+  "pos": ""
+ },
+ "visit": {
+  "meaning": "n. 拜访, 访问, 游览, 视察；vt. 拜访, 访问, 参观, 视察, 降临；vi. 访问, 参观, 闲谈；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'vizit/",
+  "pos": ""
+ },
+ "visitor": {
+  "meaning": "n. 参观者, 游客, 访客；[法] 视察人, 检视人, 检查员；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'vizitә/",
+  "pos": ""
+ },
+ "visual": {
+  "meaning": "a. 视觉的；【标签】高频词、四级大纲",
+  "phonetic": "/'viʒuәl/",
+  "pos": ""
  },
  "vital": {
-  "phonetic": "/ˈvaɪtl/",
-  "pos": "adj.",
-  "meaning": "至关重要的"
+  "meaning": "a. 生命的, 重要的, 充满活力的, 生死攸关的, 致命的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'vaitl/",
+  "pos": ""
+ },
+ "vitamin": {
+  "meaning": "n. 维生素；【标签】四级大纲",
+  "phonetic": "/'vaitәmin/",
+  "pos": ""
+ },
+ "vivid": {
+  "meaning": "a. 生动的, 鲜明的, 鲜艳的, 活泼的, 逼真的, 清晰的；【标签】四级大纲",
+  "phonetic": "/'vivid/",
+  "pos": ""
+ },
+ "vocabulary": {
+  "meaning": "n. 词汇(量), 词汇表；[计] 词表；【标签】牛津核心词、四级大纲",
+  "phonetic": "/vә'kæbjulәri/",
+  "pos": ""
+ },
+ "voice": {
+  "meaning": "n. 声音, 嗓音, 嗓子, 愿望, 发言权, 表达, 喉舌, 语态；vt. 表达, 吐露, 调音；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/vɒis/",
+  "pos": ""
+ },
+ "volcano": {
+  "meaning": "n. 火山；【标签】四级大纲",
+  "phonetic": "/vɒl'keinәu/",
+  "pos": ""
+ },
+ "volleyball": {
+  "meaning": "n. 排球；【标签】四级大纲",
+  "phonetic": "/'vɒlibɒ:l/",
+  "pos": ""
+ },
+ "volt": {
+  "meaning": "n. 伏特；【标签】四级大纲",
+  "phonetic": "/vәult/",
+  "pos": ""
+ },
+ "voltage": {
+  "meaning": "n. 电压, 伏特数；【标签】四级大纲",
+  "phonetic": "/'vәultidʒ/",
+  "pos": ""
+ },
+ "volume": {
+  "meaning": "n. 册, 卷, 体积, 容量, 大量, 许多, 份量, 音量；vi. 成团卷起；vt. 把...收集成卷；a. 大量的；[计] 卷；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'vɒljum/",
+  "pos": ""
+ },
+ "voluntary": {
+  "meaning": "a. 自动的, 自愿的, 故意的, 志愿的, 自发的；n. 自愿行动, 志愿者, 自由调；【标签】高频词、四级大纲",
+  "phonetic": "/'vɒlәntәri/",
+  "pos": ""
+ },
+ "volunteer": {
+  "meaning": "n. 志愿者；a. 志愿的；v. 自愿；【标签】高频词",
+  "phonetic": "/.vɒlәn'tiә/",
+  "pos": ""
+ },
+ "volunteers": {
+  "meaning": "n. 义务工作者( volunteer的名词复数 ); 志愿者; 自告奋勇者; 主动做某事的人；v. 自动提供, 自愿效劳( volunteer的第三人称单数 ); 主动建议（或告诉）; （未经当事人同意）举荐; 自愿参军, 当志愿兵",
+  "phonetic": "/ˌvɔlənˈtiəz/",
+  "pos": ""
+ },
+ "vote": {
+  "meaning": "n. 投票, 选举, 选票, 表决, 选举权, 得票数；vi. 投票, 选举；vt. 投票选举, 投票决定, 公认, 使投票；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/vәut/",
+  "pos": ""
+ },
+ "voyage": {
+  "meaning": "n. 航行, 航海, 航程, 旅行, 航空；vi. 航海, 航行；vt. 航行越过, 飞过；【标签】四级大纲",
+  "phonetic": "/'vɒiidʒ/",
+  "pos": ""
  }
 }

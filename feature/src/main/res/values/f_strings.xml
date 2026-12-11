@@ -12,10 +12,27 @@
     <string name="f_home_errors">错题本</string>
     <string name="f_home_profile">我的学习数据</string>
     <string name="f_submit">提交答案</string>
+    <string name="f_submitted">已提交</string>
     <string name="f_next">下一题</string>
     <string name="f_prev">上一题</string>
     <string name="f_show_cn">显示中文</string>
     <string name="f_hide_cn">隐藏中文</string>
     <string name="f_back">返回</string>
     <string name="f_empty">这里还没有内容</string>
+
+    <!-- 首页文案 -->
+    <string name="f_home_slogan">每天 10 分钟，把真题一句一句啃下来</string>
+    <string name="f_home_pick">今天练哪一块</string>
+    <string name="f_home_score_label">我的积分</string>
+    <string name="f_home_goal">今日目标 %1$d / %2$d 题</string>
+    <string name="f_home_goal_done">今日目标已完成，明天继续保持</string>
+    <string name="f_home_footer">三人课程设计 · 前端 / 题库 / 存储 分层解耦</string>
+
+    <!-- 练习页通用 -->
+    <string name="f_tip_pick">点一下选项，选好再提交</string>
+    <string name="f_tip_no_pick">先选一个答案</string>
+    <string name="f_tip_done">这题已经交过了</string>
+    <string name="f_result_right">回答正确</string>
+    <string name="f_result_wrong">回答错误</string>
+    <string name="f_word_missing">词库里还没有这个词。换一个词试试？</string>
 </resources>

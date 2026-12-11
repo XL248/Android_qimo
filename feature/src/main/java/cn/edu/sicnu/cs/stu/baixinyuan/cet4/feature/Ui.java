@@ -7,6 +7,8 @@ import android.widget.Toast;
 
 import java.util.Locale;
 
+import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.DictEntry;
+
 /** 小工具集合：尺寸换算、提示、格式化。纯展示逻辑，不碰数据。 */
 public final class Ui {
 
@@ -85,5 +87,30 @@ public final class Ui {
             default:
                 return "练习";
         }
+    }
+
+    /**
+     * 词典条目排版成一个浮层正文：音标单独一行、词性加粗感描述、释义保留换行。
+     * 阅读页与精听页共用，避免两处各写一份导致显示不一致。
+     */
+    public static String dictText(DictEntry entry) {
+        if (entry == null) {
+            return "";
+        }
+        StringBuilder sb = new StringBuilder();
+        if (entry.phonetic != null && !entry.phonetic.isEmpty()) {
+            sb.append(entry.phonetic);
+        }
+        if (entry.pos != null && !entry.pos.isEmpty()) {
+            if (sb.length() > 0) {
+                sb.append("    ");
+            }
+            sb.append(entry.pos);
+        }
+        if (sb.length() > 0) {
+            sb.append("\n\n");
+        }
+        sb.append(entry.meaning == null ? "" : entry.meaning);
+        return sb.toString();
     }
 }

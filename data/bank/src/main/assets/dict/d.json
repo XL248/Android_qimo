@@ -1,112 +1,1262 @@
 {
- "decline": {
-  "phonetic": "/dɪˈklaɪn/",
-  "pos": "v.",
-  "meaning": "下降；拒绝"
+ "daily": {
+  "meaning": "a. 每日的, 日常的；adv. 每日地, 日常地；n. 日报；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'deili/",
+  "pos": ""
+ },
+ "dairy": {
+  "meaning": "n. 牛奶公司, 乳品店, 乳牛场；【标签】四级大纲",
+  "phonetic": "/'dєәri/",
+  "pos": ""
+ },
+ "dam": {
+  "meaning": "n. 水坝, 障碍；v. 控制, 筑坝；[计] 直接存取法；【标签】四级大纲",
+  "phonetic": "/dæm/",
+  "pos": ""
  },
  "damage": {
-  "phonetic": "/ˈdæmɪdʒ/",
-  "pos": "n.",
-  "meaning": "损害"
+  "meaning": "n. 损害, 伤害；v. 损害；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'dæmidʒ/",
+  "pos": ""
+ },
+ "damp": {
+  "meaning": "n. 潮湿, 湿气；a. 潮湿的；vt. 使潮湿, 使阻尼, 抑止；vi. 变潮湿, 衰减；【标签】牛津核心词、四级大纲",
+  "phonetic": "/dæmp/",
+  "pos": ""
+ },
+ "dance": {
+  "meaning": "n. 跳舞, 舞蹈, 舞会；v. 跳舞；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/dæns. dɑ:ns/",
+  "pos": ""
+ },
+ "danger": {
+  "meaning": "n. 危险, 威胁；[法] 危险, 危险物, 危机；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'deindʒә/",
+  "pos": ""
+ },
+ "dangerous": {
+  "meaning": "a. 危险的；[法] 危险的, 危害的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'deindʒәrәs/",
+  "pos": ""
+ },
+ "dare": {
+  "meaning": "n. 挑战, 挑动, 大胆；v. 敢, 胆敢；【标签】牛津核心词、四级大纲",
+  "phonetic": "/dєә/",
+  "pos": ""
+ },
+ "daring": {
+  "meaning": "a. 大胆的；【标签】四级大纲",
+  "phonetic": "/'dєәriŋ/",
+  "pos": ""
+ },
+ "dark": {
+  "meaning": "n. 黑暗, 夜, 黄昏, 模糊；a. 黑暗的, 暗的, 深色的, 隐密的, 模糊的, 无知的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/dɑ:k/",
+  "pos": ""
+ },
+ "darling": {
+  "meaning": "n. 亲爱的, 可爱的人, 可爱的物；a. 可爱的, 亲爱的；【标签】四级大纲",
+  "phonetic": "/'dɑ:liŋ/",
+  "pos": ""
+ },
+ "dash": {
+  "meaning": "n. 冲撞, 破折号, 短跑；vi. 猛冲, 冲撞；vt. 泼溅, 使猛撞, 搀和, 使破灭, 使沮丧；【标签】四级大纲",
+  "phonetic": "/dæʃ/",
+  "pos": ""
+ },
+ "data": {
+  "meaning": "pl. 资料, 数据；[计] 数据; DOS内部命令:用于显示或设定系统的日期；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'deitә/",
+  "pos": ""
+ },
+ "date": {
+  "meaning": "n. 日期, 约会, 枣椰树；vt. 约会, 定日期；vi. 注明日期, 过时；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/deit/",
+  "pos": ""
+ },
+ "daughter": {
+  "meaning": "n. 女儿；a. 女儿的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'dɒ:tә/",
+  "pos": ""
+ },
+ "dawn": {
+  "meaning": "n. 破晓, 黎明；vi. 破晓；【标签】四级大纲",
+  "phonetic": "/dɒ:n/",
+  "pos": ""
+ },
+ "day": {
+  "meaning": "n. 天, 日子, 白天, 工作日；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/dei/",
+  "pos": ""
+ },
+ "daylight": {
+  "meaning": "n. 白昼, 日光；vt. 使沐浴于日光；vi. 享有日光；【标签】四级大纲",
+  "phonetic": "/'deilait/",
+  "pos": ""
+ },
+ "days": {
+  "meaning": "n. 一生, 时期；adv. 每天, 在白天",
+  "phonetic": "/deiz/",
+  "pos": ""
+ },
+ "dead": {
+  "meaning": "a. 死的, 不活泼的, 麻木的, 熄灭的；n. 死者；adv. 完全地, 直接地；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ded/",
+  "pos": ""
+ },
+ "deadline": {
+  "meaning": "n. 最后期限, 截止期限；[经] 截止日期",
+  "phonetic": "/'dedlain/",
+  "pos": ""
+ },
+ "deadly": {
+  "meaning": "a. 致命的, 致死的；adv. 非常, 如死一般地；【标签】四级大纲",
+  "phonetic": "/'dedli/",
+  "pos": ""
+ },
+ "deaf": {
+  "meaning": "a. 聋的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/def/",
+  "pos": ""
+ },
+ "deal": {
+  "meaning": "n. 交易, 协定, 数量, 买卖, 松木板；vi. 处理, 应付, 做生意；vt. 分配, 发牌, 给予；[计] 发牌；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/di:l/",
+  "pos": ""
+ },
+ "dear": {
+  "meaning": "n. 亲爱的人；a. 亲爱的, 昂贵的, 严重的, 急迫的；interj. 啊；adv. 深爱地, 高价地；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'diә/",
+  "pos": ""
+ },
+ "death": {
+  "meaning": "n. 死亡；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/deθ/",
+  "pos": ""
  },
  "debate": {
-  "phonetic": "/dɪˈbeɪt/",
-  "pos": "n.",
-  "meaning": "辩论"
+  "meaning": "n. 辩论, 讨论；v. 争论, 辩论；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di'beit/",
+  "pos": ""
+ },
+ "debt": {
+  "meaning": "n. 债务, 罪过；[经] 借款, 欠款, 债务；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/det/",
+  "pos": ""
  },
  "decade": {
-  "phonetic": "/ˈdekeɪd/",
-  "pos": "n.",
-  "meaning": "十年"
+  "meaning": "n. 十年, 十；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'dekeid/",
+  "pos": ""
+ },
+ "decay": {
+  "meaning": "n. 衰退, 腐败；v. (使)衰退, (使)腐败；【标签】牛津核心词、四级大纲",
+  "phonetic": "/di'kei/",
+  "pos": ""
+ },
+ "deceit": {
+  "meaning": "n. 欺骗, 谎言；[经] 诈骗, 欺骗；【标签】四级大纲",
+  "phonetic": "/di'si:t/",
+  "pos": ""
+ },
+ "deceive": {
+  "meaning": "v. 欺骗, 行骗；【标签】四级大纲",
+  "phonetic": "/di'si:v/",
+  "pos": ""
+ },
+ "december": {
+  "meaning": "n. 十二月；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di'sembә/",
+  "pos": ""
+ },
+ "decent": {
+  "meaning": "a. 有分寸的, 得体的, 大方的；【标签】四级大纲",
+  "phonetic": "/'di:sәnt/",
+  "pos": ""
+ },
+ "decide": {
+  "meaning": "v. 决定, 判决；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/di'said/",
+  "pos": ""
+ },
+ "decision": {
+  "meaning": "n. 决定, 决心, 决断；[计] 判定；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/di'siʒәn/",
+  "pos": ""
+ },
+ "deck": {
+  "meaning": "n. 甲板, (汽车后部的)行李仓；vt. 装饰, 打扮, 装甲板；[计] 纸牌背面图案；【标签】高频词、四级大纲",
+  "phonetic": "/dek/",
+  "pos": ""
+ },
+ "declare": {
+  "meaning": "v. 宣布, 声明, 申报, 断言；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di'klєә/",
+  "pos": ""
+ },
+ "decorate": {
+  "meaning": "v. 装饰；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'dekәreit/",
+  "pos": ""
  },
  "decrease": {
-  "phonetic": "/dɪˈkriːs/",
-  "pos": "v.",
-  "meaning": "减少"
+  "meaning": "n. 减少, 减少量；v. 减少；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'di:kri:s/",
+  "pos": ""
  },
- "dedicate": {
-  "phonetic": "/ˈdedɪkeɪt/",
-  "pos": "v.",
-  "meaning": "致力于"
+ "deduce": {
+  "meaning": "vt. 推论, 演绎出；[法] 推断, 推出, 演绎；【标签】四级大纲",
+  "phonetic": "/di'dju:s/",
+  "pos": ""
+ },
+ "deed": {
+  "meaning": "n. 行为, 实行, 契约；vt. 立契转让；【标签】四级大纲",
+  "phonetic": "/di:d/",
+  "pos": ""
+ },
+ "deep": {
+  "meaning": "a. 深的；adv. 深入地；n. 深渊, 深处；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di:p/",
+  "pos": ""
+ },
+ "deepen": {
+  "meaning": "vi. 深化；vt. 使加深, 使强烈；【标签】四级大纲",
+  "phonetic": "/'dipәn/",
+  "pos": ""
+ },
+ "deer": {
+  "meaning": "n. 鹿；【标签】高频词、四级大纲",
+  "phonetic": "/diә/",
+  "pos": ""
+ },
+ "defeat": {
+  "meaning": "n. 败北, 失败；vt. 击败, 使落空；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di'fi:t/",
+  "pos": ""
+ },
+ "defect": {
+  "meaning": "n. 缺点；【标签】四级大纲",
+  "phonetic": "/di'fekt/",
+  "pos": ""
+ },
+ "defence": {
+  "meaning": "n. 防卫, 防卫设备；[经] (诉讼程序中的)辩护；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di'fens/",
+  "pos": ""
  },
  "defend": {
-  "phonetic": "/dɪˈfend/",
-  "pos": "v.",
-  "meaning": "防御；辩护"
+  "meaning": "vt. 防护, 辩护, 防卫；[法] 作...的辩护律师, 辩护, 为...答辩；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di'fend/",
+  "pos": ""
+ },
+ "define": {
+  "meaning": "vt. 定义, 规定, 使明确；[计] 定义；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/di'fain/",
+  "pos": ""
+ },
+ "definite": {
+  "meaning": "a. 明确的, 一定的；[法] 明确的, 确切的, 一定的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'definit/",
+  "pos": ""
+ },
+ "definitely": {
+  "meaning": "adv. 明确无疑地, 清楚地；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'definitli/",
+  "pos": ""
+ },
+ "definition": {
+  "meaning": "n. 定义, 精确度, 清晰度；[计] 清晰度; 清晰度；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.defi'niʃәn/",
+  "pos": ""
+ },
+ "degree": {
+  "meaning": "n. 程度, 度数, 学位, 度；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di'gri:/",
+  "pos": ""
+ },
+ "delay": {
+  "meaning": "n. 耽搁, 迟滞；v. 耽搁, 延迟；[计] 延迟, 延时；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di'lei/",
+  "pos": ""
+ },
+ "delegation": {
+  "meaning": "n. 代表团, 派遣代表团, 代表的地位(或权力)；[经] 派遣, 委任, 委托；【标签】四级大纲",
+  "phonetic": "/.deli'geiʃәn/",
+  "pos": ""
+ },
+ "delete": {
+  "meaning": "vt. 删除；[计] 删除；【标签】四级大纲",
+  "phonetic": "/di'li:t/",
+  "pos": ""
+ },
+ "delicate": {
+  "meaning": "a. 细致优雅的, 微妙的, 美味的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'delikәt/",
+  "pos": ""
+ },
+ "delicious": {
+  "meaning": "a. 美味的；【标签】四级大纲",
+  "phonetic": "/di'liʃәs/",
+  "pos": ""
+ },
+ "delight": {
+  "meaning": "n. 高兴, 愉快；vt. 使高兴, 乐于；vi. 感到高兴(或愉快、快乐)；【标签】牛津核心词、四级大纲",
+  "phonetic": "/di'lait/",
+  "pos": ""
  },
  "deliver": {
-  "phonetic": "/dɪˈlɪvər/",
-  "pos": "v.",
-  "meaning": "递送；发表"
+  "meaning": "vt. 递送, 陈述, 释放, 发表, 引渡, 投递, 交付；[经] 交运；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di'livә/",
+  "pos": ""
+ },
+ "delivery": {
+  "meaning": "n. 递送, 交付, 分娩, 交货, 引渡；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/di'livәri/",
+  "pos": ""
  },
  "demand": {
-  "phonetic": "/dɪˈmænd/",
-  "pos": "n.",
-  "meaning": "需求"
+  "meaning": "n. 要求, 需求, 需要；v. 要求, 查询；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/di'mɑ:nd/",
+  "pos": ""
+ },
+ "democracy": {
+  "meaning": "n. 民主政治, 民主主义；[法] 民主, 民主政治, 民主政体；【标签】柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di'mɒkrәsi/",
+  "pos": ""
+ },
+ "democratic": {
+  "meaning": "a. 民主的；[法] 民主的, 民主政体的, 平民的；【标签】柯林斯4星、高频词、四级大纲",
+  "phonetic": "/.demә'krætik/",
+  "pos": ""
  },
  "demonstrate": {
-  "phonetic": "/ˈdemənstreɪt/",
-  "pos": "v.",
-  "meaning": "证明；演示"
+  "meaning": "vt. 示范, 证明；vi. 示威；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'demәnstreit/",
+  "pos": ""
+ },
+ "dense": {
+  "meaning": "a. 密集的, 浓厚的；【标签】四级大纲",
+  "phonetic": "/dens/",
+  "pos": ""
+ },
+ "density": {
+  "meaning": "n. 密度；【标签】四级大纲",
+  "phonetic": "/'densiti/",
+  "pos": ""
  },
  "deny": {
-  "phonetic": "/dɪˈnaɪ/",
-  "pos": "v.",
-  "meaning": "否认"
+  "meaning": "v. 否认, 拒绝；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di'nai/",
+  "pos": ""
+ },
+ "depart": {
+  "meaning": "vi. 离开, 出发, 背离, 违反, 去世；【标签】四级大纲",
+  "phonetic": "/di'pɑ:t/",
+  "pos": ""
+ },
+ "department": {
+  "meaning": "n. 部门, 系, 机关；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/di'pɑ:tmәnt/",
+  "pos": ""
+ },
+ "departure": {
+  "meaning": "n. 离开, 出发, 违背, 偏离；[经] 启运；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/di'pɑ:tʃә/",
+  "pos": ""
  },
  "depend": {
-  "phonetic": "/dɪˈpend/",
-  "pos": "v.",
-  "meaning": "依赖"
+  "meaning": "vi. 靠, 视...而定, 信赖；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di'pend/",
+  "pos": ""
+ },
+ "dependent": {
+  "meaning": "n. 依赖他人者；a. 依赖的, 从属的；【标签】高频词、四级大纲",
+  "phonetic": "/di'pendәnt/",
+  "pos": ""
+ },
+ "deposit": {
+  "meaning": "n. 存款, 定金, 堆积物；vt. 存放, 堆积；vi. 沉淀；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/di'pɒzit/",
+  "pos": ""
+ },
+ "depress": {
+  "meaning": "vt. 使沮丧, 压低, 降低, 使萧条；【标签】牛津核心词、四级大纲",
+  "phonetic": "/di'pres/",
+  "pos": ""
+ },
+ "depth": {
+  "meaning": "n. 深度, 深处, 深奥；[计] 深度；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/depθ/",
+  "pos": ""
+ },
+ "derive": {
+  "meaning": "vt. 得自；vi. 起源；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/di'raiv/",
+  "pos": ""
+ },
+ "descend": {
+  "meaning": "vi. 下降, 世代相传, 屈尊, 袭击；vt. 下降；【标签】四级大纲",
+  "phonetic": "/di'send/",
+  "pos": ""
+ },
+ "describe": {
+  "meaning": "vt. 描述, 描绘, 画；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/di'skraib/",
+  "pos": ""
+ },
+ "description": {
+  "meaning": "n. 描述, 说明, 种类；[经] 说明书(物品), 品名种类, 货物名称；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/di'skripʃәn/",
+  "pos": ""
+ },
+ "desert": {
+  "meaning": "n. 沙漠, 应得的赏罚, 功劳；a. 沙漠的, 不毛的；vt. 放弃, 遗弃, 擅离；vi. 逃掉；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'dezәt. di'sә:t/",
+  "pos": ""
+ },
+ "deserve": {
+  "meaning": "vt. 该得到, 值得；vi. 应得报答；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/di'zә:v/",
+  "pos": ""
  },
  "design": {
-  "phonetic": "/dɪˈzaɪn/",
-  "pos": "n.",
-  "meaning": "设计"
+  "meaning": "n. 设计, 图样, 方案, 企图；v. 设计, 计划；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/di'zain/",
+  "pos": ""
+ },
+ "desirable": {
+  "meaning": "a. 令人想望的, 可取的；【标签】四级大纲",
+  "phonetic": "/di'zairәbl/",
+  "pos": ""
+ },
+ "desire": {
+  "meaning": "n. 欲望, 要求；vt. 想要, 请求；vi. 渴望；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di'zaiә/",
+  "pos": ""
+ },
+ "desk": {
+  "meaning": "n. 书桌, 办公桌, 工作台；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/desk/",
+  "pos": ""
+ },
+ "despair": {
+  "meaning": "n. 绝望, 失望；vi. 绝望；【标签】四级大纲",
+  "phonetic": "/di'spєә/",
+  "pos": ""
+ },
+ "desperate": {
+  "meaning": "a. 不顾一切的, 危急的, 令人绝望的, 极渴望的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'despәrәt/",
+  "pos": ""
+ },
+ "despise": {
+  "meaning": "vt. 轻视；【标签】四级大纲",
+  "phonetic": "/di'spaiz/",
+  "pos": ""
  },
  "despite": {
-  "phonetic": "/dɪˈspaɪt/",
-  "pos": "prep.",
-  "meaning": "尽管"
+  "meaning": "n. 轻视, 憎恨；prep. 虽然, 尽管；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di'spait/",
+  "pos": ""
+ },
+ "destination": {
+  "meaning": "n. 目的地, 目标, 目的；[计] 目的文件, 目的单元；【标签】四级大纲",
+  "phonetic": "/.desti'neiʃәn/",
+  "pos": ""
+ },
+ "destroy": {
+  "meaning": "vt. 破坏, 毁坏, 消灭；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di'strɒi/",
+  "pos": ""
+ },
+ "destruction": {
+  "meaning": "n. 破坏, 毁灭；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/di'strʌkʃәn/",
+  "pos": ""
+ },
+ "detail": {
+  "meaning": "n. 细节, 详情；vt. 详述, 选派；vi. 画详图；[计] 详细数据；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'di:teil/",
+  "pos": ""
+ },
+ "detect": {
+  "meaning": "vt. 发现, 察觉, 探测；[法] 发现, 查明, 探测；【标签】高频词、四级大纲",
+  "phonetic": "/di'tekt/",
+  "pos": ""
+ },
+ "detection": {
+  "meaning": "n. 发现, 察觉, 探测；[计] 检波; 检测；【标签】四级大纲",
+  "phonetic": "/di'tekʃәn/",
+  "pos": ""
+ },
+ "determination": {
+  "meaning": "n. 决心, 果断；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/di.tә:mi'neiʃәn/",
+  "pos": ""
  },
  "determine": {
-  "phonetic": "/dɪˈtɜːrmɪn/",
-  "pos": "v.",
-  "meaning": "决定；查明"
+  "meaning": "v. 决定, 决心；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di'tә:min/",
+  "pos": ""
+ },
+ "develop": {
+  "meaning": "vt. 发展, 使发达, 进步, 洗印, 显影；vi. 发展, 生长；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/di'velәp/",
+  "pos": ""
+ },
+ "development": {
+  "meaning": "n. 发展；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/di'velәpmәnt/",
+  "pos": ""
  },
  "device": {
-  "phonetic": "/dɪˈvaɪs/",
-  "pos": "n.",
-  "meaning": "装置"
+  "meaning": "n. 装置, 设计, 策略, 发明物, 设备；[计] 设备; DOS内部命令:该命令要求DOS安装一个设备驱动程序；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/di'vais/",
+  "pos": ""
+ },
+ "devil": {
+  "meaning": "n. 魔鬼；vt. 折磨, 戏弄；【标签】四级大纲",
+  "phonetic": "/'devәl/",
+  "pos": ""
+ },
+ "devise": {
+  "meaning": "vt. 设计, 发明, 图谋, 遗赠给；n. 遗赠；【标签】四级大纲",
+  "phonetic": "/di'vaiz/",
+  "pos": ""
+ },
+ "devote": {
+  "meaning": "vt. 投入于, 献身；【标签】牛津核心词、四级大纲",
+  "phonetic": "/di'vәut/",
+  "pos": ""
+ },
+ "dew": {
+  "meaning": "n. 露珠, 露水；vt. (用露水)沾湿；vi. 结露水；【标签】四级大纲",
+  "phonetic": "/dju:/",
+  "pos": ""
+ },
+ "diagram": {
+  "meaning": "n. 图表；图解；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'daiәɡræm/",
+  "pos": ""
+ },
+ "dial": {
+  "meaning": "n. 刻度盘, 钟面, 转盘；v. 拨；【标签】四级大纲",
+  "phonetic": "/'daiәl/",
+  "pos": ""
+ },
+ "dialect": {
+  "meaning": "n. 方言, 同源语；【标签】四级大纲",
+  "phonetic": "/'daiәlekt/",
+  "pos": ""
+ },
+ "dialog": {
+  "meaning": "n. 会话, 对话；[计] 对话；【标签】四级大纲",
+  "phonetic": "/'daiәlɒg/",
+  "pos": ""
+ },
+ "diameter": {
+  "meaning": "n. 直径；【标签】四级大纲",
+  "phonetic": "/dai'æmitә/",
+  "pos": ""
+ },
+ "diamond": {
+  "meaning": "n. 钻石, 菱形；[计] 菱形；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'daiәmәnd/",
+  "pos": ""
+ },
+ "diary": {
+  "meaning": "n. 日记；[经] 日记簿；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'daiәri/",
+  "pos": ""
+ },
+ "dictate": {
+  "meaning": "vi. 听写, 口述, 口授；vt. 口述, 使听写, 命令；n. 命令, 指挥, 指令；【标签】四级大纲",
+  "phonetic": "/'dikteit/",
+  "pos": ""
+ },
+ "dictation": {
+  "meaning": "n. 听写, 口述, 命令；【标签】四级大纲",
+  "phonetic": "/dik'teiʃәn/",
+  "pos": ""
+ },
+ "dictionary": {
+  "meaning": "n. 字典, 词典；[计] 词典；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'dikʃәnәri/",
+  "pos": ""
+ },
+ "did": {
+  "meaning": "do的过去式",
+  "phonetic": "/did/",
+  "pos": ""
+ },
+ "die": {
+  "meaning": "vi. 死亡, 消逝, 平息, 熄灭, 漠然, 渴望；vt. 死；n. 骰子, 冲模；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/dai/",
+  "pos": ""
+ },
+ "differ": {
+  "meaning": "vi. 不一致, 不同；[机] 差异, 不同；【标签】高频词、四级大纲",
+  "phonetic": "/'difә/",
+  "pos": ""
+ },
+ "difference": {
+  "meaning": "n. 不同, 差异；[计] 差分；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'difәrәns/",
+  "pos": ""
+ },
+ "different": {
+  "meaning": "a. 不同的；[机] 差动, 微分的, 差速器；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'difәrәnt/",
+  "pos": ""
+ },
+ "difficult": {
+  "meaning": "a. 困难的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'difikәlt/",
+  "pos": ""
+ },
+ "difficulty": {
+  "meaning": "n. 困难, 难点；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'difikәlti/",
+  "pos": ""
+ },
+ "dig": {
+  "meaning": "vt. 挖, 翻土, 发掘；vi. 挖掘；[计] 数字, 数位；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/dig/",
+  "pos": ""
+ },
+ "digest": {
+  "meaning": "n. 文摘；vi. 消化；vt. 消化, 理解；[计] 摘要；【标签】四级大纲",
+  "phonetic": "/di'dʒest/",
+  "pos": ""
  },
  "digital": {
-  "phonetic": "/ˈdɪdʒɪtl/",
-  "pos": "adj.",
-  "meaning": "数字的"
+  "meaning": "a. 数字显示的, 数字的；n. 数字仪表, 数字式电子表(或时钟)；[计] 数字, 数字式；【标签】高频词、四级大纲",
+  "phonetic": "/'didʒitәl/",
+  "pos": ""
+ },
+ "diligent": {
+  "meaning": "a. 勤勉的, 用功的；【标签】四级大纲",
+  "phonetic": "/'dilidʒәnt/",
+  "pos": ""
+ },
+ "dim": {
+  "meaning": "a. 暗淡的, 模糊的；vt. 使暗淡；[计] 数据解释模块；【标签】四级大纲",
+  "phonetic": "/dim/",
+  "pos": ""
+ },
+ "dimension": {
+  "meaning": "n. 尺寸, 次元, 面积, 维数；vt. 标出尺寸；【标签】高频词、四级大纲",
+  "phonetic": "/dai'menʃәn/",
+  "pos": ""
+ },
+ "dining": {
+  "meaning": "n. 正餐, 宴会；【标签】高频词",
+  "phonetic": "/'dainiŋ/",
+  "pos": ""
+ },
+ "dinner": {
+  "meaning": "n. 晚餐, 正餐, 宴会；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'dinә/",
+  "pos": ""
+ },
+ "dip": {
+  "meaning": "v. 浸, 降下, 把(手、勺等)伸入, 舀取；n. 浸, 涉猎；[计] 双列直插式组件, 分布式输入输出系统, 双排直插封装；【标签】四级大纲",
+  "phonetic": "/dip/",
+  "pos": ""
+ },
+ "direct": {
+  "meaning": "a. 直接的, 坦白的；vt. 指示, 指挥, 命令, 导演；vi. 指导, 指挥；adv. 直接地；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/di'rekt/",
+  "pos": ""
+ },
+ "direction": {
+  "meaning": "n. 方向, 指导, 趋势；[计] 方向; 流向；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di'rekʃәn/",
+  "pos": ""
+ },
+ "directly": {
+  "meaning": "adv. 径直地, 直接地, 直率地, 正好地, 直截了当地, (非正式)立即, 马上；conj. 一...(就...), 一当...就...；[计] 直接的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/di'rektli, dai'rektli/",
+  "pos": ""
+ },
+ "director": {
+  "meaning": "n. 主管, 导演, 董事；[计] 寻向偶极子; 指挥仪；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/di'rektә/",
+  "pos": ""
+ },
+ "dirt": {
+  "meaning": "n. 污垢, 泥土；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/dә:t/",
+  "pos": ""
+ },
+ "dirty": {
+  "meaning": "a. 肮脏的, 卑鄙的；vt. 弄脏；vi. 变脏；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'dә:ti/",
+  "pos": ""
+ },
+ "disable": {
+  "meaning": "vt. 使失去能力, 使残废, (律)使无资格；[计] 使无效, 禁止, 关闭；【标签】四级大纲",
+  "phonetic": "/dis'eibl/",
+  "pos": ""
+ },
+ "disadvantage": {
+  "meaning": "n. 缺点, 不利, 坏处；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.disәd'vɑ:ntidʒ/",
+  "pos": ""
+ },
+ "disagree": {
+  "meaning": "vi. 不一致, 不适宜；[法] 抵触, 不同意, 争执；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.disә'gri:/",
+  "pos": ""
+ },
+ "disappear": {
+  "meaning": "vi. 消失, 不见；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.disә'piә/",
+  "pos": ""
+ },
+ "disappoint": {
+  "meaning": "vt. 使失望；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.disә'pɒint/",
+  "pos": ""
+ },
+ "disaster": {
+  "meaning": "n. 灾祸, 不幸, 彻底失败；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/di'zɑ:stә/",
+  "pos": ""
+ },
+ "discard": {
+  "meaning": "vt. 丢弃, 抛弃；vi. 垫牌；n. 垫牌, 抛弃；【标签】四级大纲",
+  "phonetic": "/dis'kɑ:d/",
+  "pos": ""
+ },
+ "discharge": {
+  "meaning": "vt. 卸下, 放出, 解雇, 拔染, 履行, 放电；vi. 卸货, 流出；n. 卸货, 流出, 放电；【标签】四级大纲",
+  "phonetic": "/dis'tʃɑ:dʒ/",
+  "pos": ""
  },
  "discipline": {
-  "phonetic": "/ˈdɪsəplɪn/",
-  "pos": "n.",
-  "meaning": "纪律；学科"
+  "meaning": "n. 训练, 纪律；vt. 训练, 惩罚；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'disiplin/",
+  "pos": ""
+ },
+ "disclose": {
+  "meaning": "vt. 揭露, 透露；[法] 揭发, 揭露, 公开；【标签】四级大纲",
+  "phonetic": "/dis'klәuz/",
+  "pos": ""
+ },
+ "discount": {
+  "meaning": "n. 折扣, 贴现率；vt. 打折扣；vi. 贴现；【标签】牛津核心词",
+  "phonetic": "/'diskaunt/",
+  "pos": ""
+ },
+ "discourage": {
+  "meaning": "vt. 使气馁, 阻碍；【标签】四级大纲",
+  "phonetic": "/dis'kʌridʒ/",
+  "pos": ""
+ },
+ "discover": {
+  "meaning": "vt. 发现, 找到, 暴露；vi. 发现；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/dis'kʌvә/",
+  "pos": ""
+ },
+ "discovery": {
+  "meaning": "n. 发现, 被发现的事物；[法] 要求告知, 发现, 发觉；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/dis'kʌvәri/",
+  "pos": ""
+ },
+ "discuss": {
+  "meaning": "vt. 讨论, 论述；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/dis'kʌs/",
+  "pos": ""
+ },
+ "discussion": {
+  "meaning": "n. 讨论；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/dis'kʌʃәn/",
+  "pos": ""
+ },
+ "disease": {
+  "meaning": "n. 疾病, 弊病；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di'zi:z/",
+  "pos": ""
+ },
+ "disguise": {
+  "meaning": "n. 假面目, 假装；vt. 假装, 隐瞒；【标签】四级大纲",
+  "phonetic": "/dis'gaiz/",
+  "pos": ""
+ },
+ "disgust": {
+  "meaning": "n. 厌恶, 嫌恶；vi. 令人厌恶；vt. 使作呕；【标签】牛津核心词、四级大纲",
+  "phonetic": "/dis'gʌst/",
+  "pos": ""
+ },
+ "dish": {
+  "meaning": "n. 盘子, 碟, 菜肴；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/diʃ/",
+  "pos": ""
+ },
+ "dishonor": {
+  "meaning": "n. 不名誉；vt. 玷辱, 使蒙羞；【标签】四级大纲",
+  "phonetic": "/dis'ɒnә/",
+  "pos": ""
+ },
+ "disk": {
+  "meaning": "n. 圆盘, 磁盘；[计] 磁盘；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/disk/",
+  "pos": ""
+ },
+ "dislike": {
+  "meaning": "n. 嫌恶；vt. 讨厌, 不喜欢；【标签】牛津核心词、四级大纲",
+  "phonetic": "/dis'laik/",
+  "pos": ""
+ },
+ "dismiss": {
+  "meaning": "vt. 解散, 开除, 解职；vi. 解散；[计] 解散；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/dis'mis/",
+  "pos": ""
+ },
+ "disorder": {
+  "meaning": "n. 杂乱, 混乱；vt. 扰乱, 使失调；【标签】高频词、四级大纲",
+  "phonetic": "/dis'ɒ:dә/",
+  "pos": ""
+ },
+ "display": {
+  "meaning": "n. 显示, 陈列, 炫耀, 显示器；vt. 陈列, 显示, 表现, 夸示；[计] 显示器; 显示；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/dis'plei/",
+  "pos": ""
+ },
+ "displease": {
+  "meaning": "v. 使不愉快, 使(人)生气；【标签】四级大纲",
+  "phonetic": "/dis'pli:z/",
+  "pos": ""
+ },
+ "disposal": {
+  "meaning": "n. 丢掉, 处理, 排列, 销毁, 布置；【标签】四级大纲",
+  "phonetic": "/dis'pәuzәl/",
+  "pos": ""
+ },
+ "dispose": {
+  "meaning": "vt. 处理, 排列, 布置；vi. 处置；【标签】四级大纲",
+  "phonetic": "/dis'pәuz/",
+  "pos": ""
+ },
+ "dispute": {
+  "meaning": "n. 争论；【标签】柯林斯4星、高频词、四级大纲",
+  "phonetic": "/dis'pju:t/",
+  "pos": ""
+ },
+ "dissatisfy": {
+  "meaning": "vt. 使感觉不满, 不满足；【标签】四级大纲",
+  "phonetic": "/dis'sætisfai/",
+  "pos": ""
+ },
+ "dissolve": {
+  "meaning": "v. 溶解, 解散；【标签】牛津核心词、四级大纲",
+  "phonetic": "/di'zɒlv/",
+  "pos": ""
+ },
+ "distance": {
+  "meaning": "n. 距离, 远方, 遥远；[计] 位距；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'distәns/",
+  "pos": ""
+ },
+ "distant": {
+  "meaning": "a. 远的, 疏远的；[经] 远期的；【标签】高频词、四级大纲",
+  "phonetic": "/'distәnt/",
+  "pos": ""
+ },
+ "distinct": {
+  "meaning": "a. 清楚的, 显著的, 不同的；【标签】高频词、四级大纲",
+  "phonetic": "/dis'tiŋkt/",
+  "pos": ""
+ },
+ "distinction": {
+  "meaning": "n. 区别；【标签】高频词、四级大纲",
+  "phonetic": "/dis'tiŋkʃәn/",
+  "pos": ""
  },
  "distinguish": {
-  "phonetic": "/dɪˈstɪŋɡwɪʃ/",
-  "pos": "v.",
-  "meaning": "区分"
+  "meaning": "v. 区别, 辨别；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/dis'tiŋgwiʃ/",
+  "pos": ""
+ },
+ "distress": {
+  "meaning": "n. 苦恼, 贫困, 痛苦；vt. 使苦恼；a. 亏本出售的；【标签】四级大纲",
+  "phonetic": "/di'stres/",
+  "pos": ""
  },
  "distribute": {
-  "phonetic": "/dɪˈstrɪbjuːt/",
-  "pos": "v.",
-  "meaning": "分配；分发"
+  "meaning": "vt. 分配, 散布, 分发；[经] 分配, 分发；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/di'stribju:t/",
+  "pos": ""
+ },
+ "distribution": {
+  "meaning": "n. 分配；[计] 分布；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.distrә'bju:ʃәn/",
+  "pos": ""
+ },
+ "district": {
+  "meaning": "n. 区域, 地方；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'distrikt/",
+  "pos": ""
+ },
+ "disturb": {
+  "meaning": "vt. 扰乱, 妨碍, 使不安；[法] 滋扰, 扰乱；【标签】牛津核心词、四级大纲",
+  "phonetic": "/dis'tә:b/",
+  "pos": ""
+ },
+ "ditch": {
+  "meaning": "n. 沟渠；vt. 在...开沟；vi. 开沟；【标签】四级大纲",
+  "phonetic": "/ditʃ/",
+  "pos": ""
+ },
+ "dive": {
+  "meaning": "n. 潜水, 跳水；vi. 跳水, 俯冲, 猛冲；vt. 把...突然伸入；【标签】四级大纲",
+  "phonetic": "/daiv/",
+  "pos": ""
  },
  "diverse": {
-  "phonetic": "/daɪˈvɜːrs/",
-  "pos": "adj.",
-  "meaning": "多样的"
+  "meaning": "a. 不同的, 变化多的；【标签】高频词、四级大纲",
+  "phonetic": "/dai'vә:s/",
+  "pos": ""
+ },
+ "divide": {
+  "meaning": "vi. 分开, 分配, 分裂；vt. 分, 分开, 分裂, 除；n. 分配, 分水岭；[计] 除；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di'vaid/",
+  "pos": ""
+ },
+ "division": {
+  "meaning": "n. 分, 分开, 除法, 部门(如部、处、系等), 师；[计] 部分；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/di'viʒәn/",
+  "pos": ""
+ },
+ "divorce": {
+  "meaning": "n. 离婚；vt. 与...离婚；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/di'vɒ:s/",
+  "pos": ""
+ },
+ "do": {
+  "meaning": "v. 做, 进行, 完成；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/du:/",
+  "pos": ""
+ },
+ "dock": {
+  "meaning": "n. 码头, 船坞, 被告席, 尾巴的骨肉部分；vt. 使靠码头, 使(船)进港, 剪短；vi. 进港；【标签】四级大纲",
+  "phonetic": "/dɒk/",
+  "pos": ""
+ },
+ "doctor": {
+  "meaning": "n. 医生, 博士；vt. 授以博士学位, 诊断, 修改；vi. 行医；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'dɒktә/",
+  "pos": ""
+ },
+ "document": {
+  "meaning": "n. 文件, 公文, 文档；vt. 证明, 为...引证；[计] 文档；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'dɒkjumәnt/",
+  "pos": ""
+ },
+ "does": {
+  "meaning": "v. 做；工作；有用（do的第三人称单数形式）",
+  "phonetic": "/dʌz; dәz/",
+  "pos": ""
+ },
+ "dog": {
+  "meaning": "n. 狗, 坏蛋；vt. 跟踪, 尾随；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/dɒg/",
+  "pos": ""
+ },
+ "doing": {
+  "meaning": "n. 行为, 活动",
+  "phonetic": "/'du:iŋ/",
+  "pos": ""
+ },
+ "dollar": {
+  "meaning": "n. 美元, 元(加、澳等国货币单位)；[经] 纯经济的, 美元, 元；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'dɒlә/",
+  "pos": ""
  },
  "domestic": {
-  "phonetic": "/dəˈmestɪk/",
-  "pos": "adj.",
-  "meaning": "国内的；家庭的"
+  "meaning": "a. 家庭的, 国内的, 驯养的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/dәu'mestik/",
+  "pos": ""
+ },
+ "donkey": {
+  "meaning": "n. 驴子, 笨蛋, 顽固者, 辅助发动机, 辅助泵；【标签】四级大纲",
+  "phonetic": "/'dɒŋki/",
+  "pos": ""
+ },
+ "door": {
+  "meaning": "n. 门；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/dɒ:/",
+  "pos": ""
+ },
+ "dorm": {
+  "meaning": "n. 宿舍；【标签】四级大纲",
+  "phonetic": "/dɒ:m/",
+  "pos": ""
+ },
+ "dormitory": {
+  "meaning": "n. 宿舍；【标签】四级大纲",
+  "phonetic": "/'dɒ:mitәri/",
+  "pos": ""
+ },
+ "dorms": {
+  "meaning": "n. 宿舍( dorm的复数形式 )",
+  "phonetic": "/dɔ:mz/",
+  "pos": ""
+ },
+ "dose": {
+  "meaning": "n. 剂量, 服用量；vt. 给药, (用药)医治；vi. 服药；【标签】四级大纲",
+  "phonetic": "/dәus/",
+  "pos": ""
+ },
+ "dot": {
+  "meaning": "n. 点, 圆点, 小数点, 小东西, 嫁妆；vt. 作小点记号, 加小点于；vi. 打上点；[计] 点；【标签】牛津核心词、四级大纲",
+  "phonetic": "/dɒt/",
+  "pos": ""
+ },
+ "double": {
+  "meaning": "n. 两倍；a. 两倍的, 双重的；vt. 使加倍；vi. 加倍, 代替, 快步走；[计] 双精度型；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'dʌbl/",
+  "pos": ""
+ },
+ "doubt": {
+  "meaning": "n. 怀疑, 疑惑；v. 怀疑, 不信；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/daut/",
+  "pos": ""
+ },
+ "doubtful": {
+  "meaning": "a. 可疑的, 疑心的, 不明确的；[法] 怀疑的, 有疑问的, 未确的；【标签】四级大纲",
+  "phonetic": "/'dautful/",
+  "pos": ""
+ },
+ "doubtless": {
+  "meaning": "a. 无疑的, 确定的；adv. 无疑地, 确定地；【标签】四级大纲",
+  "phonetic": "/'dautlis/",
+  "pos": ""
+ },
+ "down": {
+  "meaning": "a. 向下的；adv. 下, 下去, 降下；prep. 往下, 沿着；n. 丘陵, 软毛, 开阔的高地；[计] 向下, 退下命令；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/daun/",
+  "pos": ""
+ },
+ "downstairs": {
+  "meaning": "n. 楼下；a. 楼下的；adv. 在楼下；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'daun'stєәz/",
+  "pos": ""
+ },
+ "downward": {
+  "meaning": "a. 向下的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'daunwәd/",
+  "pos": ""
+ },
+ "dozen": {
+  "meaning": "n. 打, 十二个；a. 一打的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'dʌzn/",
+  "pos": ""
+ },
+ "draft": {
+  "meaning": "n. 气流, 草稿, 汇票, 草案；vt. 起草, 征兵；[计] 草稿；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/dræft. drɑ:ft/",
+  "pos": ""
+ },
+ "drag": {
+  "meaning": "n. 拖, 拖累；v. 拖累, 拖拉, 沉重缓慢地走, 拖动；[计] 拖动；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/dræg/",
+  "pos": ""
+ },
+ "dragon": {
+  "meaning": "n. 龙, 凶暴的人；[法] 凶恶的人, 凶恶严厉的监护人；【标签】四级大纲",
+  "phonetic": "/'drægәn/",
+  "pos": ""
+ },
+ "drain": {
+  "meaning": "n. 排水沟, 消耗, 排水；vt. 排出, 喝光, 耗尽；vi. 排水, 流干；【标签】四级大纲",
+  "phonetic": "/drein/",
+  "pos": ""
+ },
+ "drama": {
+  "meaning": "n. 戏剧, 戏剧艺术；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'drɑ:mә/",
+  "pos": ""
+ },
+ "dramatic": {
+  "meaning": "a. 戏剧性的, 生动的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/drә'mætik/",
+  "pos": ""
+ },
+ "draw": {
+  "meaning": "vi. 拉, 拖, 拔剑；vt. 拖拉, 挨近, 领取, 打成平局, 引导, 抽签决定, 画, 描写, 制订, 草拟, 吸引；n. 拉, 拖, 拔出, 抽签, 平局；[计] 翻牌, 绘图；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/drɒ:/",
+  "pos": ""
+ },
+ "drawer": {
+  "meaning": "n. 抽屉, 开票人；[计] 抽屉；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'drɒ:ә/",
+  "pos": ""
+ },
+ "drawing": {
+  "meaning": "n. 图画, 制图, 拉；[计] 绘图；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'drɒ:iŋ/",
+  "pos": ""
+ },
+ "dread": {
+  "meaning": "n. 恐惧, 可怕的人(或事)；a. 可怕的, 可怖的；v. 恐惧, 害怕；【标签】四级大纲",
+  "phonetic": "/dred/",
+  "pos": ""
+ },
+ "dream": {
+  "meaning": "n. 梦, 空想, 愿望；v. 做梦, 想象, 梦想；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/dri:m/",
+  "pos": ""
+ },
+ "dress": {
+  "meaning": "n. 服装, 覆盖物；vi. 穿着；vt. 给...穿衣, 整理；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/dres/",
+  "pos": ""
+ },
+ "drift": {
+  "meaning": "n. 漂流物, 漂流, 动向；v. (使)漂流；【标签】四级大纲",
+  "phonetic": "/drift/",
+  "pos": ""
+ },
+ "drill": {
+  "meaning": "n. 钻孔机, 钻子, 播种机, 粗斜纹布；v. 训练, 钻孔；【标签】四级大纲",
+  "phonetic": "/dril/",
+  "pos": ""
+ },
+ "drink": {
+  "meaning": "n. 饮料, 酒；v. 喝, 喝酒；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/driŋk/",
+  "pos": ""
+ },
+ "drip": {
+  "meaning": "n. 水滴；v. (使)滴下；【标签】四级大纲",
+  "phonetic": "/drip/",
+  "pos": ""
+ },
+ "drive": {
+  "meaning": "n. 驾车, 快车道, 推进力, 驱动, 动力, 击球, 驱动器；vt. 开车, 驱使, 推动, 驾驶；vi. 开车, 猛击, 飞跑；[计] 驱动器；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/draiv/",
+  "pos": ""
+ },
+ "driver": {
+  "meaning": "n. 驾驶员, 驱动器, 驱动程序；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'draivә/",
+  "pos": ""
+ },
+ "drop": {
+  "meaning": "n. 滴, 微量, 落下, 空投；vi. 放下, 掉下, 下降；vt. 使滴下, 放下, 丢失, 遗漏；[计] 投入, 投入点, 接入点, 分接点；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/drɒp/",
+  "pos": ""
+ },
+ "dropped": {
+  "meaning": "a. 抛踢球得分的",
+  "phonetic": "/drɔpt/",
+  "pos": ""
+ },
+ "drought": {
+  "meaning": "n. 干旱, 缺乏；【标签】四级大纲",
+  "phonetic": "/draut/",
+  "pos": ""
+ },
+ "drown": {
+  "meaning": "vi. 淹死；vt. 把...淹死, 淹没；【标签】四级大纲",
+  "phonetic": "/draun/",
+  "pos": ""
+ },
+ "drug": {
+  "meaning": "n. 药, 麻药, 麻醉药；vi. 吸毒；vt. 使服麻醉药, 使麻木；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/drʌg/",
+  "pos": ""
+ },
+ "drum": {
+  "meaning": "n. 鼓, 鼓声；vi. 击鼓, 作鼓声；vt. 打鼓奏出；[计] 磁鼓；【标签】牛津核心词、四级大纲",
+  "phonetic": "/drʌm/",
+  "pos": ""
+ },
+ "drunk": {
+  "meaning": "a. 喝醉了的；drink的过去式；【标签】牛津核心词、四级大纲",
+  "phonetic": "/drʌŋk/",
+  "pos": ""
+ },
+ "dry": {
+  "meaning": "a. 干的, 无酒的, 枯燥无味的, 干燥的；vt. 把...弄干；vi. 变干；n. 干, 干涸；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/drai/",
+  "pos": ""
+ },
+ "duck": {
+  "meaning": "n. 鸭子；vi. 没入水中, 闪避；vt. 猛按...入水, 躲避；【标签】四级大纲",
+  "phonetic": "/dʌk/",
+  "pos": ""
+ },
+ "due": {
+  "meaning": "n. 应得的东西, 应付款；a. 到期的, 应得的, 应付的, 约定的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/dju:/",
+  "pos": ""
+ },
+ "dull": {
+  "meaning": "a. 钝的, 无趣的, 呆滞的, 阴暗的；vt. 使迟钝, 使阴暗, 缓和；vi. 变迟钝, 减少；【标签】牛津核心词、四级大纲",
+  "phonetic": "/dʌl/",
+  "pos": ""
+ },
+ "dumb": {
+  "meaning": "a. 哑的, 不说话的, 无声音的；【标签】四级大纲",
+  "phonetic": "/dʌm/",
+  "pos": ""
+ },
+ "dump": {
+  "meaning": "n. 垃圾场；vt. 倾倒, 倾销；vi. 倒垃圾, 倾销商品；[计] 转出; 转储; 倾卸; 切断电源；【标签】牛津核心词、四级大纲",
+  "phonetic": "/dʌmp/",
+  "pos": ""
+ },
+ "durable": {
+  "meaning": "a. 持久的, 耐用的；【标签】四级大纲",
+  "phonetic": "/'djurәbl/",
+  "pos": ""
+ },
+ "duration": {
+  "meaning": "n. 持续时间, 持续；[计] 持续时间；【标签】四级大纲",
+  "phonetic": "/dju'reiʃәn/",
+  "pos": ""
+ },
+ "during": {
+  "meaning": "prep. 在...的时候；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'djuәriŋ/",
+  "pos": ""
+ },
+ "dusk": {
+  "meaning": "n. 薄暮, 傍晚, 黄昏；a. 微暗的；v. (使)微暗；【标签】四级大纲",
+  "phonetic": "/dʌsk/",
+  "pos": ""
+ },
+ "dust": {
+  "meaning": "n. 灰尘, 尘埃, 粉末, 花粉, 土, 骚乱；vt. 拂去灰尘, 撒, 弄成粉末；vi. 拂去灰尘, 化为粉末；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/dʌst/",
+  "pos": ""
+ },
+ "duty": {
+  "meaning": "n. 责任, 关税, 职务, 尊敬；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'dju:ti/",
+  "pos": ""
+ },
+ "dwelling": {
+  "meaning": "n. 住处；【标签】四级大纲",
+  "phonetic": "/'dweliŋ/",
+  "pos": ""
+ },
+ "dye": {
+  "meaning": "n. 颜料, 染料；vt. 染, 染色；vi. 被着色；【标签】四级大纲",
+  "phonetic": "/dai/",
+  "pos": ""
+ },
+ "dying": {
+  "meaning": "a. 垂死的；[法] 快要死的, 垂死的, 临终的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'daiiŋ/",
+  "pos": ""
+ },
+ "dynamic": {
+  "meaning": "a. 动态的, 有活力的, 有力的, 动力的, 不断变化的；n. 动力, 动态；[计] 动态的；【标签】四级大纲",
+  "phonetic": "/dai'næmik/",
+  "pos": ""
  }
 }

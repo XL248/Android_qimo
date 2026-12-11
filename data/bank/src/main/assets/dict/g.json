@@ -1,22 +1,667 @@
 {
- "generate": {
-  "phonetic": "/ˈdʒenəreɪt/",
-  "pos": "v.",
-  "meaning": "产生"
+ "gain": {
+  "meaning": "n. 增益, 获得, 利润, 收获, 增加；vt. 得到, 增进, 赚到；vi. 获利, 增加；[计] 增益；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/gein/",
+  "pos": ""
  },
- "global": {
-  "phonetic": "/ˈɡloʊbl/",
-  "pos": "adj.",
-  "meaning": "全球的"
+ "gallery": {
+  "meaning": "n. 走廊, 最高楼座, 画廊, 收集, 图库；[计] 图库；【标签】高频词、四级大纲",
+  "phonetic": "/'gælәri/",
+  "pos": ""
+ },
+ "gallon": {
+  "meaning": "n. 加仑；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'gælәn/",
+  "pos": ""
+ },
+ "game": {
+  "meaning": "n. 比赛, 玩耍, 比分, 得胜, 比赛规则, 策略, 游戏, 野味；vi. 赌博；a. 勇敢的, 有胆量的, 关于野味的, 跛的；[计] 博弈; 对策；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/geim/",
+  "pos": ""
+ },
+ "gang": {
+  "meaning": "n. 队, 群, 帮；vi. 成群结队, 结成一伙；vt. 使成群结队；【标签】高频词、四级大纲",
+  "phonetic": "/gæŋ/",
+  "pos": ""
+ },
+ "gap": {
+  "meaning": "n. 缝隙, 缺口, 间断, 间距, 通用汇编程序；vt. 打开缺口, 造成缝隙；vi. 豁开；[计] 通用汇编程序, 图形应用程序, 间距；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/gæp/",
+  "pos": ""
+ },
+ "garage": {
+  "meaning": "n. 车库, 汽车修理厂, 机库；vt. 把车送入修车场；【标签】牛津核心词、四级大纲",
+  "phonetic": "/gә'rɑ:ʒ. 'gærɑ:ʒ/",
+  "pos": ""
+ },
+ "garbage": {
+  "meaning": "n. 垃圾, 废物；[计] 无用信息；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'gɑ:bidʒ/",
+  "pos": ""
+ },
+ "garden": {
+  "meaning": "n. 花园, 果园, 菜园；vi. 栽培花木；vt. 造园；a. 花园的, 普通的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'gɑ:dn/",
+  "pos": ""
+ },
+ "gardener": {
+  "meaning": "n. 园丁, 花匠, 园艺家；【标签】四级大纲",
+  "phonetic": "/'gɑ:dәnә/",
+  "pos": ""
+ },
+ "gas": {
+  "meaning": "n. 气体, 汽油, 瓦斯；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/gæs/",
+  "pos": ""
+ },
+ "gaseous": {
+  "meaning": "a. 气体的, 气态的, 无实质的；【标签】四级大纲",
+  "phonetic": "/'gæsiәs/",
+  "pos": ""
+ },
+ "gasoline": {
+  "meaning": "n. 汽油；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'gæsәli:n/",
+  "pos": ""
+ },
+ "gasp": {
+  "meaning": "n. 喘气；vi. 喘气, 喘息, 渴望；vt. 气喘吁吁地说；【标签】四级大纲",
+  "phonetic": "/gæsp/",
+  "pos": ""
+ },
+ "gate": {
+  "meaning": "n. 门, 牌楼, 大门, 通道, 闸；vt. 装门于；[计] 门; 栅；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/geit/",
+  "pos": ""
+ },
+ "gather": {
+  "meaning": "n. 集合, 聚集；vi. 聚集, 集合, 渐增；vt. 使聚集, 搜集, 积聚；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'gæðә/",
+  "pos": ""
+ },
+ "gauge": {
+  "meaning": "n. 标准度量, 计量器；vt. 精确计量, 估计；[计] 线规；【标签】四级大纲",
+  "phonetic": "/geidʒ/",
+  "pos": ""
+ },
+ "gay": {
+  "meaning": "a. 欢快的, 艳丽的, 快乐的, 放荡的；【标签】柯林斯4星、高频词、四级大纲",
+  "phonetic": "/gei/",
+  "pos": ""
+ },
+ "gaze": {
+  "meaning": "n. 注视, 凝视；【标签】四级大纲",
+  "phonetic": "/geiz/",
+  "pos": ""
+ },
+ "general": {
+  "meaning": "n. 一般, 将军, 大体；a. 全面的, 大体的, 总的, 一般的, 普遍的；n. 常规；[计] 常规；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'dʒenәrәl/",
+  "pos": ""
+ },
+ "generally": {
+  "meaning": "adv. 通常, 逐渐地, 普遍地；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'dʒenәrәli/",
+  "pos": ""
+ },
+ "generate": {
+  "meaning": "vt. 产生, 发生, 导致；[电] 产生；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'dʒenәreit/",
+  "pos": ""
+ },
+ "generation": {
+  "meaning": "n. 一代, 一世, 产生；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/.dʒenә'reiʃәn/",
+  "pos": ""
+ },
+ "generator": {
+  "meaning": "n. 产生器, 发电机, 生产者；[计] 发生器；【标签】四级大纲",
+  "phonetic": "/'dʒenәreitә/",
+  "pos": ""
+ },
+ "generous": {
+  "meaning": "a. 慷慨的, 有雅量的, 大量的, 丰富的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'dʒenәrәs/",
+  "pos": ""
+ },
+ "genius": {
+  "meaning": "n. 天才, 天赋, 精神, 神魔；【标签】四级大纲",
+  "phonetic": "/'dʒi:njәs/",
+  "pos": ""
+ },
+ "gentle": {
+  "meaning": "a. 温和的, 文雅的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'dʒentl/",
+  "pos": ""
+ },
+ "gentleman": {
+  "meaning": "n. 绅士, 先生；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'dʒentlmәn/",
+  "pos": ""
+ },
+ "gently": {
+  "meaning": "adv. 温和地, 温柔地, 轻轻地, 逐渐地；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'dʒentli/",
+  "pos": ""
+ },
+ "genuine": {
+  "meaning": "a. 真正的, 真实的, 诚恳的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'dʒenjuin/",
+  "pos": ""
+ },
+ "geography": {
+  "meaning": "n. 地理学, 地理；【标签】牛津核心词、四级大纲",
+  "phonetic": "/dʒi'ɒgrәfi/",
+  "pos": ""
+ },
+ "geometry": {
+  "meaning": "n. 几何学；[机] 几何学；【标签】四级大纲",
+  "phonetic": "/dʒi'ɒmәtri/",
+  "pos": ""
+ },
+ "germ": {
+  "meaning": "n. 细菌, 种子, 生殖细胞, 根源；【标签】四级大纲",
+  "phonetic": "/dʒә:m/",
+  "pos": ""
+ },
+ "german": {
+  "meaning": "n. 德国人, 德语；a. 德国的, 德国人的, 德国语的, 同父母的；【标签】高频词、四级大纲",
+  "phonetic": "/'dʒә:mәn/",
+  "pos": ""
+ },
+ "germany": {
+  "meaning": "n. 德国；【标签】高频词、四级大纲",
+  "phonetic": "/'dʒә:mәni/",
+  "pos": ""
+ },
+ "gesture": {
+  "meaning": "n. 手势, 姿态；vi. 作手势, 作姿态；【标签】高频词、四级大纲",
+  "phonetic": "/'dʒestʃә/",
+  "pos": ""
+ },
+ "get": {
+  "meaning": "vt. 得到, 获得, 变成, 使得, 收获, 接通, 抓住, 染上；vi. 到达, 成为, 变得；n. (网球等)救球, 生殖, 幼兽；[计] 取得指令, 获取文件；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/get/",
+  "pos": ""
+ },
+ "ghost": {
+  "meaning": "n. 鬼, 灵魂, 幻影, 一丝, 一点；v. 鬼似地游荡；【标签】四级大纲",
+  "phonetic": "/gәust/",
+  "pos": ""
+ },
+ "giant": {
+  "meaning": "n. 巨人, 大力士, 巨大怪物；a. 庞大的, 巨大的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'dʒaiәnt/",
+  "pos": ""
+ },
+ "gift": {
+  "meaning": "n. 礼物, 赠予, 天才；vt. 赋予；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/gift/",
+  "pos": ""
+ },
+ "girl": {
+  "meaning": "n. 女孩, 少女, 女佣；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/gә:l/",
+  "pos": ""
+ },
+ "give": {
+  "meaning": "n. 弹性, 适应性；vt. 给, 授予, 供给, 产生, 发表, 付出, 献出, 让出；vi. 捐赠, 支持不住, 让步；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/giv/",
+  "pos": ""
+ },
+ "given": {
+  "meaning": "a. 赠予的, 沉溺的, 约定的；give的过去分词；【标签】高频词",
+  "phonetic": "/'givәn/",
+  "pos": ""
+ },
+ "giving": {
+  "meaning": "n. 礼物, 给予物；[法] 给予物, 礼物",
+  "phonetic": "/'giviŋ/",
+  "pos": ""
+ },
+ "glad": {
+  "meaning": "a. 高兴的, 喜欢的, 情愿的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/glæd/",
+  "pos": ""
+ },
+ "glance": {
+  "meaning": "n. 一瞥, 闪光, 掠过, 辉矿类；vi. 扫视, 闪光, 掠过, 提到, 略说；vt. 扫视, 反射, 使掠过；【标签】高频词、四级大纲",
+  "phonetic": "/'glɑ:ns/",
+  "pos": ""
+ },
+ "glare": {
+  "meaning": "n. 闪耀光, 刺眼；vi. 发眩光, 瞪视；vt. 瞪眼表示；【标签】四级大纲",
+  "phonetic": "/glєә/",
+  "pos": ""
+ },
+ "glass": {
+  "meaning": "n. 玻璃, 玻璃杯, 透镜；vt. 装玻璃于, 反射, 反映；vi. 成玻璃状；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/glɑ:s/",
+  "pos": ""
+ },
+ "glide": {
+  "meaning": "n. 滑动, 滑过, 流水；vi. 滑动, 滑翔, 溜走, 流逝；vt. 使滑动；【标签】四级大纲",
+  "phonetic": "/glaid/",
+  "pos": ""
+ },
+ "glimpse": {
+  "meaning": "n. 一瞥, 一闪；vi. 投以一瞥, 闪烁不定；vt. 瞥见；【标签】四级大纲",
+  "phonetic": "/glimps/",
+  "pos": ""
+ },
+ "glitter": {
+  "meaning": "n. 灿烂, 闪烁, 辉耀；【标签】四级大纲",
+  "phonetic": "/'glitә/",
+  "pos": ""
+ },
+ "globe": {
+  "meaning": "n. 球, 球状物, 地球仪, 天体；v. (使)成球状；【标签】四级大纲",
+  "phonetic": "/glәub/",
+  "pos": ""
+ },
+ "gloomy": {
+  "meaning": "a. 抑沉的, 忧闷的, 黑暗的, 悲观的；【标签】四级大纲",
+  "phonetic": "/'glu:mi/",
+  "pos": ""
+ },
+ "glorious": {
+  "meaning": "a. 光荣的；【标签】四级大纲",
+  "phonetic": "/'glɒ:riәs/",
+  "pos": ""
+ },
+ "glory": {
+  "meaning": "n. 光荣, 荣耀, 荣誉, 壮丽, 繁荣；vi. 自豪；【标签】四级大纲",
+  "phonetic": "/'glɒ:ri/",
+  "pos": ""
+ },
+ "glove": {
+  "meaning": "n. 手套；vt. 给...戴手套；【标签】牛津核心词、四级大纲",
+  "phonetic": "/glʌv/",
+  "pos": ""
+ },
+ "glow": {
+  "meaning": "n. 赤热, 光辉, 热情, 热烈, 红光；vi. 发红光, 红光焕发, 发热, 洋溢, 激动；【标签】四级大纲",
+  "phonetic": "/glәu/",
+  "pos": ""
+ },
+ "glue": {
+  "meaning": "n. 胶, 粘性物；vt. 粘合, 胶合；【标签】牛津核心词、四级大纲",
+  "phonetic": "/glu:/",
+  "pos": ""
+ },
+ "go": {
+  "meaning": "vi. 去, 走, 达到, 运转, 查阅, 消失, 结束, 放弃, 花费, 流传, 趋于, 打算, 剩下；vt. 以...打赌, 对付, 忍受, 出产, 为被捕者出(保释金)；n. 去, 尝试, 进行；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/gou/",
+  "pos": ""
+ },
+ "goal": {
+  "meaning": "n. 目标, 终点, 得分, 球门, 守门员；vi. 攻门, 射门得分；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/gәul/",
+  "pos": ""
+ },
+ "goat": {
+  "meaning": "n. 山羊, 替罪羊, 色鬼；【标签】四级大纲",
+  "phonetic": "/gәut/",
+  "pos": ""
+ },
+ "god": {
+  "meaning": "n. 上帝, 神像, 偶像；vt. 使神化；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/^ɔd/",
+  "pos": ""
+ },
+ "gold": {
+  "meaning": "n. 黄金, 钱财, 金块, 金色, 宝贵；a. 金的, 似金的, 金色的, 金制的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/gәuld/",
+  "pos": ""
+ },
+ "golden": {
+  "meaning": "a. 金的, 含金的, 金色的, 贵重的, 繁盛的；[法] 金制的, 金色的, 兴隆的；【标签】高频词、四级大纲",
+  "phonetic": "/'gәuldn/",
+  "pos": ""
+ },
+ "golf": {
+  "meaning": "n. 高尔夫球；vi. 打高尔夫球；【标签】高频词、四级大纲",
+  "phonetic": "/gɒlf/",
+  "pos": ""
+ },
+ "good": {
+  "meaning": "n. 善行, 好处, 利益；a. 好的, 优良的, 上等的, 愉快的, 有益的, 好心的, 慈善的, 虔诚的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/gud/",
+  "pos": ""
+ },
+ "goodbye": {
+  "meaning": "interj. 再见；【标签】牛津核心词、四级大纲",
+  "phonetic": "/gud'bai/",
+  "pos": ""
+ },
+ "goodness": {
+  "meaning": "n. 仁慈, 善良；【标签】四级大纲",
+  "phonetic": "/'gudnis/",
+  "pos": ""
+ },
+ "goods": {
+  "meaning": "n. 货物；[经] 货物, 商品, 动产；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/guds/",
+  "pos": ""
+ },
+ "goose": {
+  "meaning": "n. 鹅, 雌鹅, 鹅肉, 弯把熨斗；vt. 与...性交, 突然加大油门, 使生色, 喝倒彩；【标签】四级大纲",
+  "phonetic": "/gu:s/",
+  "pos": ""
+ },
+ "govern": {
+  "meaning": "v. 统治, 支配, 管理；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'gʌvәn/",
+  "pos": ""
+ },
+ "government": {
+  "meaning": "n. 政府, 内阁；[经] 政府, 政治, 政体；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'gʌvәnmәnt/",
+  "pos": ""
+ },
+ "governor": {
+  "meaning": "n. (美)州长, (英)总督, 统治者, 管理者, 理事；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'gʌvәnә/",
+  "pos": ""
+ },
+ "gown": {
+  "meaning": "n. 睡衣, 法衣, 大学全体师生；vt. 使穿睡衣；【标签】四级大纲",
+  "phonetic": "/gaun/",
+  "pos": ""
+ },
+ "grace": {
+  "meaning": "n. 优雅, 风度, 慈悲, 恩惠, 体面, 赦免, 恩典, 谢恩祷告；vt. 使优美；【标签】四级大纲",
+  "phonetic": "/greis/",
+  "pos": ""
+ },
+ "graceful": {
+  "meaning": "a. 优美的；【标签】四级大纲",
+  "phonetic": "/'greisful/",
+  "pos": ""
+ },
+ "gracious": {
+  "meaning": "a. 亲切的, 慈善的；【标签】四级大纲",
+  "phonetic": "/'greiʃәs/",
+  "pos": ""
+ },
+ "grade": {
+  "meaning": "n. 等级, 年级, 阶段, 成绩, 程度, 坡度, 斜坡；vt. 分等, 分级, 评分；vi. 属于某等级, 逐渐变化；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/greid/",
+  "pos": ""
  },
  "gradual": {
-  "phonetic": "/ˈɡrædʒuəl/",
-  "pos": "adj.",
-  "meaning": "逐渐的"
+  "meaning": "a. 逐渐的, 渐增的；n. 弥撒升阶圣歌；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'grædʒuәl/",
+  "pos": ""
+ },
+ "gradually": {
+  "meaning": "adv. 逐渐地；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'grædʒuәli/",
+  "pos": ""
+ },
+ "graduate": {
+  "meaning": "n. 毕业生, 量杯；a. 已得学位的, 研究生的, 毕业的；vi. 毕业, 得学位, 逐渐变为；vt. 准予...毕业, 授予...学位, 分等级, 刻刻度；【标签】高频词、四级大纲",
+  "phonetic": "/'grædʒueit/",
+  "pos": ""
+ },
+ "grain": {
+  "meaning": "n. 谷粒, 颗粒, 谷类, 纹理, 本质；v. (使)成谷粒；【标签】牛津核心词、四级大纲",
+  "phonetic": "/grein/",
+  "pos": ""
+ },
+ "grammar": {
+  "meaning": "n. 语法学, 入门书；[计] 语法检查；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'græmә/",
+  "pos": ""
+ },
+ "grammatical": {
+  "meaning": "a. 语法的, 合乎语法的；[法] 语法上的, 符合语法规则的, 文法上的；【标签】四级大纲",
+  "phonetic": "/grә'mætikl/",
+  "pos": ""
+ },
+ "gramme": {
+  "meaning": "n. 克；【标签】四级大纲",
+  "phonetic": "/græm/",
+  "pos": ""
+ },
+ "grand": {
+  "meaning": "a. 庄重的, 壮观的, 显赫的, 重大的, 最高的, 雄伟的, 宏大的, 豪华的, 傲慢的；[法] 重大的, 主要的, 伟大的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/grænd/",
+  "pos": ""
+ },
+ "granddaughter": {
+  "meaning": "n. 孙女, 外孙女；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'^rændɔ:tә(r)/",
+  "pos": ""
+ },
+ "grandfather": {
+  "meaning": "n. 祖父, 始祖；[电] 原始资料组；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'grændfɑ:ðә/",
+  "pos": ""
+ },
+ "grandmother": {
+  "meaning": "n. 祖母, 女祖先；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'grændmʌðә/",
+  "pos": ""
+ },
+ "grandson": {
+  "meaning": "n. 孙子, 外孙；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'grændsʌn/",
+  "pos": ""
+ },
+ "grant": {
+  "meaning": "n. 授予, 授予物, 允许；vt. 允许, 承认, 授与；[计] 授权命令；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/grænt/",
+  "pos": ""
+ },
+ "grape": {
+  "meaning": "n. 葡萄, 葡萄树；【标签】四级大纲",
+  "phonetic": "/greip/",
+  "pos": ""
+ },
+ "graph": {
+  "meaning": "n. 曲线图, 图表, 图形；[计] 图形；【标签】四级大纲",
+  "phonetic": "/græf/",
+  "pos": ""
+ },
+ "grasp": {
+  "meaning": "n. 把握, 抓紧, 理解, 抓, 柄, 控制；vt. 抓住, 紧握, 领会；vi. 抓；【标签】四级大纲",
+  "phonetic": "/græsp/",
+  "pos": ""
+ },
+ "grass": {
+  "meaning": "n. 草, 草原, 牧场；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/græs/",
+  "pos": ""
+ },
+ "grateful": {
+  "meaning": "a. 感谢的, 感激的, 令人快意的, 受欢迎的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'greitful/",
+  "pos": ""
+ },
+ "gratitude": {
+  "meaning": "n. 感激之情；【标签】四级大纲",
+  "phonetic": "/'grætitju:d/",
+  "pos": ""
+ },
+ "grave": {
+  "meaning": "n. 墓穴, 坟墓, 终结, 死亡；a. 庄重的, 严肃的, 重大的, 低沉的；vt. 雕刻；【标签】牛津核心词、四级大纲",
+  "phonetic": "/greiv/",
+  "pos": ""
+ },
+ "gravity": {
+  "meaning": "n. 地心引力, 重力；【标签】四级大纲",
+  "phonetic": "/'græviti/",
+  "pos": ""
+ },
+ "gray": {
+  "meaning": "n. 灰色, 暗淡；a. 灰色的, 灰白的, 面色苍白的, 年老的, 老练的, 阴沉的；v. (使)变灰色；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/grei/",
+  "pos": ""
+ },
+ "great": {
+  "meaning": "a. 大的, 非常的, 主要的, 重大的, 崇高的, 伟大的；adv. 顺利地, 得意地；n. 全部, 大人物, 大师；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/greit/",
+  "pos": ""
+ },
+ "greatly": {
+  "meaning": "adv. 很, 非常；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'greitli/",
+  "pos": ""
+ },
+ "greedy": {
+  "meaning": "a. 贪婪的, 贪得的, 贪吃的；【标签】四级大纲",
+  "phonetic": "/'gri:di/",
+  "pos": ""
+ },
+ "greek": {
+  "meaning": "n. 希腊人, 希腊语；a. 希腊的, 希腊人的；[计] 希腊；【标签】四级大纲",
+  "phonetic": "/gri:k/",
+  "pos": ""
+ },
+ "green": {
+  "meaning": "n. 绿色, 绿色颜料；a. 绿色的, 未成熟的, 新鲜的, 青春的, 无经验的, 脸色发青的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/gri:n/",
+  "pos": ""
+ },
+ "greenhouse": {
+  "meaning": "n. 温室；【标签】四级大纲",
+  "phonetic": "/'gri:nhaus/",
+  "pos": ""
+ },
+ "greet": {
+  "meaning": "vt. 问候, 致敬, 欢迎, 映入眼帘；【标签】四级大纲",
+  "phonetic": "/gri:t/",
+  "pos": ""
+ },
+ "greeting": {
+  "meaning": "n. 祝贺, 问候；【标签】四级大纲",
+  "phonetic": "/'gri:tiŋ/",
+  "pos": ""
+ },
+ "grey": {
+  "meaning": "n. 灰色；a. 灰色的, 阴沉的；v. (使)成灰色；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/grei/",
+  "pos": ""
+ },
+ "grieve": {
+  "meaning": "vt. 使悲伤；vi. 悲痛, 伤心；【标签】四级大纲",
+  "phonetic": "/gri:v/",
+  "pos": ""
+ },
+ "grind": {
+  "meaning": "n. 磨, 碾, 苦差, 摩擦声, 用功的学生；vt. 磨擦, 磨碎, 磨光, 折磨, 压榨；vi. 磨, 磨碎, 苦干；【标签】四级大纲",
+  "phonetic": "/graind/",
+  "pos": ""
+ },
+ "grip": {
+  "meaning": "n. 紧握, 柄, 握力, 握手方式, 手提包, 掌握, 支配, 控制；vt. 抓紧, 抱住, 吸住, 掌握；vi. 握牢, 有吸引力；【标签】四级大纲",
+  "phonetic": "/grip/",
+  "pos": ""
+ },
+ "groan": {
+  "meaning": "n. 呻吟, 叹息；vi. 呻吟, 抱怨, 受压迫；vt. 呻吟地说；【标签】四级大纲",
+  "phonetic": "/grәun/",
+  "pos": ""
+ },
+ "grocer": {
+  "meaning": "n. 食品商；【标签】四级大纲",
+  "phonetic": "/'grәusә/",
+  "pos": ""
+ },
+ "grocery": {
+  "meaning": "n. 食品杂货店, 食品杂货业；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'grәusәri/",
+  "pos": ""
+ },
+ "gross": {
+  "meaning": "n. 总数, 总量；a. 总共的, 未打折扣的, 恶劣的, 粗野的；vt. 总共收入；【标签】四级大纲",
+  "phonetic": "/grәus/",
+  "pos": ""
+ },
+ "ground": {
+  "meaning": "n. 土地, 战场, 场地, 地面, 范围；a. 土地的, 地面上的；vt. 放在地上, 使搁浅, 打基础, 给...以训练；vi. 搁浅, 落地, 根据, 基于；a. 磨过的；grind的过去式和过去分词；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/graund/",
+  "pos": ""
+ },
+ "group": {
+  "meaning": "n. 团体, 组, 团, 群；v. 聚合, 成群；[计] 创建组; 组, 用户组；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/gru:p/",
+  "pos": ""
+ },
+ "groups": {
+  "meaning": "n. 群组, 组；用户组；团体（group的复数形式）",
+  "phonetic": "/gru:p/",
+  "pos": ""
+ },
+ "grow": {
+  "meaning": "vt. 种植, 使长满；vi. 生长, 变成, 发展；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/grәu/",
+  "pos": ""
+ },
+ "growth": {
+  "meaning": "n. 生长, 栽培, 增长；[计] 等比级数；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/grәuθ/",
+  "pos": ""
  },
  "guarantee": {
-  "phonetic": "/ˌɡærənˈtiː/",
-  "pos": "v.",
-  "meaning": "保证"
+  "meaning": "n. 担保, 抵押品, 保证书；vt. 保证, 担保；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/.gærәn'ti:/",
+  "pos": ""
+ },
+ "guard": {
+  "meaning": "n. 守卫者, 警戒, 护卫队, 防护装置；vt. 保卫, 看守, 当心；vi. 防止, 警惕, 警卫, 看守；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/gɑ:d/",
+  "pos": ""
+ },
+ "guess": {
+  "meaning": "n. 猜测, 臆测；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ges/",
+  "pos": ""
+ },
+ "guest": {
+  "meaning": "n. 客人, 来宾, 旅客；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/gest/",
+  "pos": ""
+ },
+ "guidance": {
+  "meaning": "n. 指导, 领导；【标签】高频词、四级大纲",
+  "phonetic": "/'gaidns/",
+  "pos": ""
+ },
+ "guide": {
+  "meaning": "n. 引导者, 导游, 指南, 路标；vt. 指导, 支配, 管理, 带领, 操纵；vi. 任向导；[计] 辅助线；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/gaid/",
+  "pos": ""
+ },
+ "guilty": {
+  "meaning": "a. 犯罪的, 有过失的, 自觉有错的, 心虚的；[法] 有罪的, 犯罪的, 自觉有罪的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'gilti/",
+  "pos": ""
+ },
+ "gulf": {
+  "meaning": "n. 海湾, 深渊, 漩涡, 隔阂；vt. 吞没；【标签】四级大纲",
+  "phonetic": "/gʌlf/",
+  "pos": ""
+ },
+ "gum": {
+  "meaning": "n. 树胶, 橡皮, 橡皮糖, 牙床, 老天；vt. 涂以树胶, 用胶粘, 使有粘性；vi. 分泌树胶, 发粘；【标签】四级大纲",
+  "phonetic": "/gʌm/",
+  "pos": ""
+ },
+ "gun": {
+  "meaning": "n. 枪；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/gʌn/",
+  "pos": ""
+ },
+ "gunpowder": {
+  "meaning": "n. 火药；【标签】四级大纲",
+  "phonetic": "/'gʌnpaudә/",
+  "pos": ""
+ },
+ "gymnasium": {
+  "meaning": "n. 健身房, 体育馆；【标签】四级大纲",
+  "phonetic": "/dʒim'neiziәm/",
+  "pos": ""
  }
 }

@@ -5,21 +5,17 @@ import android.text.TextUtils;
 import android.view.View;
 import android.widget.TextView;
 
-import androidx.appcompat.app.AppCompatActivity;
-
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.ContractException;
-import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.api.StudyFacade;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.DictEntry;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.JudgeResult;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.ReadQuestion;
 
 /** 阅读：一屏一篇，先读后做，可点词查义。 */
-public final class ReadPracticeActivity extends AppCompatActivity {
+public final class ReadPracticeActivity extends BaseActivity {
 
     private final Map<String, JudgeResult> judged = new HashMap<>();
 
@@ -35,6 +31,7 @@ public final class ReadPracticeActivity extends AppCompatActivity {
     private TextView resultTitle;
     private TextView analysis;
     private TextView keySentence;
+    private TextView submitBtn;
     private View resultBox;
     private OptionPicker picker;
 
@@ -43,9 +40,8 @@ public final class ReadPracticeActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.f_activity_read);
 
-        TextView bar = findViewById(R.id.tv_bar_title);
-        bar.setText("阅读理解");
-        findViewById(R.id.btn_back).setOnClickListener(v -> finish());
+        ((TextView) findViewById(R.id.tv_bar_title)).setText("阅读理解");
+        bindBack();
 
         progress = findViewById(R.id.tv_progress);
         source = findViewById(R.id.tv_source);
@@ -57,6 +53,7 @@ public final class ReadPracticeActivity extends AppCompatActivity {
         analysis = findViewById(R.id.tv_analysis);
         keySentence = findViewById(R.id.tv_key_sentence);
         resultBox = findViewById(R.id.result_box);
+        submitBtn = findViewById(R.id.btn_submit);
         picker = OptionPicker.attach(
                 findViewById(R.id.opt_a), findViewById(R.id.opt_b),
                 findViewById(R.id.opt_c), findViewById(R.id.opt_d));
@@ -71,6 +68,8 @@ public final class ReadPracticeActivity extends AppCompatActivity {
             if (index > 0) {
                 index--;
                 render();
+            } else {
+                Ui.toast(this, "已经是第一篇");
             }
         });
         findViewById(R.id.btn_next).setOnClickListener(v -> {
@@ -78,23 +77,17 @@ public final class ReadPracticeActivity extends AppCompatActivity {
                 index++;
                 render();
             } else {
-                Ui.toast(this, "已经是最后一篇了");
+                Ui.toast(this, "已经是最后一篇");
             }
         });
-        findViewById(R.id.btn_submit).setOnClickListener(v -> submit());
+        submitBtn.setOnClickListener(v -> submit());
 
         load();
     }
 
-    private StudyFacade facade() {
-        return FeatureHost.facade();
-    }
-
     private void load() {
         Tasks.run(this, facade()::readQuestions, (List<ReadQuestion> list, Throwable error) -> {
-            if (error != null) {
-                Ui.toast(this, error.getMessage());
-                finish();
+            if (handleError(error)) {
                 return;
             }
             questions = list == null ? new ArrayList<>() : list;
@@ -112,9 +105,9 @@ public final class ReadPracticeActivity extends AppCompatActivity {
         ReadQuestion q = questions.get(index);
         progress.setText("第 " + (index + 1) + " / " + questions.size() + " 篇");
         source.setText(q.source);
+
         articleCn.setVisibility(View.GONE);
         translate.setText(R.string.f_show_cn);
-
         WordSpans.bind(article, q.articleEn, this::lookup);
         articleCn.setText(q.articleCn);
 
@@ -128,30 +121,45 @@ public final class ReadPracticeActivity extends AppCompatActivity {
             picker.select(done.userAnswer);
             picker.reveal(done.userAnswer, done.correctAnswer);
             showResult(done);
+            setSubmitDone();
         } else {
             resultBox.setVisibility(View.GONE);
+            setSubmitIdle();
         }
+    }
+
+    /** 交过之后提交键变成灰色「已提交」，避免用户重复点。 */
+    private void setSubmitDone() {
+        submitBtn.setText(R.string.f_submitted);
+        submitBtn.setEnabled(false);
+        submitBtn.setBackgroundResource(R.drawable.f_btn_primary);
+    }
+
+    private void setSubmitIdle() {
+        submitBtn.setText(R.string.f_submit);
+        submitBtn.setEnabled(true);
+        submitBtn.setBackgroundResource(R.drawable.f_btn_primary);
     }
 
     private void submit() {
         String answer = picker.selected();
         if (TextUtils.isEmpty(answer)) {
-            Ui.toast(this, "先选一个答案");
+            Ui.toast(this, getString(R.string.f_tip_no_pick));
             return;
         }
         ReadQuestion q = questions.get(index);
         if (judged.containsKey(q.qId)) {
-            Ui.toast(this, "这题已经交过了");
+            Ui.toast(this, getString(R.string.f_tip_done));
             return;
         }
         Tasks.run(this, () -> facade().submitRead(q.qId, answer), (JudgeResult r, Throwable error) -> {
-            if (error != null) {
-                Ui.toast(this, readable(error));
+            if (handleError(error)) {
                 return;
             }
             judged.put(q.qId, r);
             picker.reveal(r.userAnswer, r.correctAnswer);
             showResult(r);
+            setSubmitDone();
             if (r.scoreDelta > 0) {
                 Ui.toast(this, "答对了，+" + r.scoreDelta + " 分");
             } else if (r.correct) {
@@ -163,7 +171,7 @@ public final class ReadPracticeActivity extends AppCompatActivity {
     }
 
     private void showResult(JudgeResult r) {
-        resultTitle.setText(r.correct ? "回答正确" : "回答错误");
+        resultTitle.setText(r.correct ? R.string.f_result_right : R.string.f_result_wrong);
         resultTitle.setTextColor(r.correct ? 0xFF2E7D32 : 0xFFC62828);
         analysis.setText(r.analysis);
         boolean hasKey = !TextUtils.isEmpty(r.keySentence);
@@ -176,27 +184,15 @@ public final class ReadPracticeActivity extends AppCompatActivity {
 
     private void lookup(String word) {
         Tasks.run(this, () -> facade().lookupWord(word), (DictEntry entry, Throwable error) -> {
-            if (entry == null) {
-                Ui.alert(this, word, "词库里没有这个词。");
+            if (error != null) {
+                handleError(error);
                 return;
             }
-            StringBuilder sb = new StringBuilder();
-            if (!TextUtils.isEmpty(entry.phonetic)) {
-                sb.append(entry.phonetic).append("\n");
+            if (entry == null) {
+                Ui.alert(this, word, getString(R.string.f_word_missing));
+                return;
             }
-            if (!TextUtils.isEmpty(entry.pos)) {
-                sb.append(entry.pos).append("  ");
-            }
-            sb.append(entry.meaning);
-            Ui.alert(this, entry.word, sb.toString());
+            Ui.alert(this, entry.word, Ui.dictText(entry));
         });
-    }
-
-    private static String readable(Throwable error) {
-        if (error instanceof ContractException) {
-            String m = error.getMessage();
-            return TextUtils.isEmpty(m) ? "提交失败" : m;
-        }
-        return "提交失败，稍后再试";
     }
 }

@@ -1,1 +1,107 @@
-{}
+{
+ "qualify": {
+  "meaning": "vi. 取得资格, 有资格；vt. 使有资格, 使合格, 限定, 限制, 准予；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'kwɒlifai/",
+  "pos": ""
+ },
+ "quality": {
+  "meaning": "n. 品质, 特性, 才能, 质量；a. 优质的；[计] 品质；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'kwɒlәti/",
+  "pos": ""
+ },
+ "quantity": {
+  "meaning": "n. 量, 数量, 总量；[计] 数量; 量；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'kwɒntәti/",
+  "pos": ""
+ },
+ "quarrel": {
+  "meaning": "n. 吵架, 反目, 怨言, 方头凿；vi. 吵架, 争论, 挑剔；【标签】四级大纲",
+  "phonetic": "/'kwɒrәl/",
+  "pos": ""
+ },
+ "quart": {
+  "meaning": "n. 夸脱；【标签】四级大纲",
+  "phonetic": "/kwɒ:t/",
+  "pos": ""
+ },
+ "quarter": {
+  "meaning": "n. 四分之一, 一刻钟, 季度, 地区；vt. 四等分, 肢解；vi. 驻扎, 住宿；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'kwɒ:tә/",
+  "pos": ""
+ },
+ "quarterly": {
+  "meaning": "a. 季度的, 按季度的, 每季的；adv. 按季, 每三个月, 每季一次；n. 季刊；【标签】四级大纲",
+  "phonetic": "/'kwɔ:tәli/",
+  "pos": ""
+ },
+ "queen": {
+  "meaning": "n. 王后, 女王；vt. 立为女王；vi. 做女王；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'kwi:n/",
+  "pos": ""
+ },
+ "queer": {
+  "meaning": "n. 怪人, 同性恋者；a. 奇怪的, 不舒服的, 可疑的；vt. 搞糟；【标签】四级大纲",
+  "phonetic": "/kwiә/",
+  "pos": ""
+ },
+ "question": {
+  "meaning": "n. 问题, 询问；v. 询问, 审问, 怀疑；[计] 询问；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'kwestʃәn/",
+  "pos": ""
+ },
+ "queue": {
+  "meaning": "n. 辫子, 一队人, 队列；vt. 使排队, 将...梳成辫子；vi. 排队；[计] 队列；【标签】四级大纲",
+  "phonetic": "/kju:/",
+  "pos": ""
+ },
+ "quick": {
+  "meaning": "a. 快的, 迅速的, 敏捷的, 灵敏的, 急速的；adv. 快；n. 新长出的肉, 要害, 核心, 感觉敏锐部位；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/kwik/",
+  "pos": ""
+ },
+ "quicken": {
+  "meaning": "vt. 加快, 激发, 使有生气, 鼓舞, 使复活；vi. 加快, 变活跃, 进入胎动期；【标签】四级大纲",
+  "phonetic": "/'kwikәn/",
+  "pos": ""
+ },
+ "quickly": {
+  "meaning": "adv. 很快地；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'kwikli/",
+  "pos": ""
+ },
+ "quiet": {
+  "meaning": "n. 安静, 闲适, 平静；a. 安静的, 静止的, 寂静的, 朴素的, 从容的, 暗中的；vi. 平静下来；vt. 使平静, 使平息, 使安心, 安慰；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'kwaiәt/",
+  "pos": ""
+ },
+ "quilt": {
+  "meaning": "n. 棉被；vt. 加软衬料后缝制, 东拼西凑地编；vi. 缝被子；【标签】四级大纲",
+  "phonetic": "/kwilt/",
+  "pos": ""
+ },
+ "quit": {
+  "meaning": "vi. 离开, 辞职, 停止；vt. 离开, 放弃, 使解除, 停止；n. 离开；[计] 结束, 退出；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/kwit/",
+  "pos": ""
+ },
+ "quite": {
+  "meaning": "adv. 相当, 完全, 十分；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/kwait/",
+  "pos": ""
+ },
+ "quiz": {
+  "meaning": "n. 考查, 课堂测验, 恶作剧, 智力测验；vt. 戏弄, 考查, 恶作剧；【标签】四级大纲",
+  "phonetic": "/kwiz/",
+  "pos": ""
+ },
+ "quotation": {
+  "meaning": "n. 引用语, 语录, 牌价, 报价；【标签】四级大纲",
+  "phonetic": "/kwәu'teiʃәn/",
+  "pos": ""
+ },
+ "quote": {
+  "meaning": "n. 引用；vt. 引述, 举证, 报(价)；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/kwәut/",
+  "pos": ""
+ }
+}

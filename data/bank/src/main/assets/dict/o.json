@@ -1,62 +1,617 @@
 {
+ "oak": {
+  "meaning": "n. 橡树, 橡木；a. 橡木制的；【标签】四级大纲",
+  "phonetic": "/әuk/",
+  "pos": ""
+ },
+ "oar": {
+  "meaning": "n. 桨, 桨手, 搅棒；vi. 划桨；vt. 划动；【标签】四级大纲",
+  "phonetic": "/ɒ:/",
+  "pos": ""
+ },
+ "obey": {
+  "meaning": "vt. 服从, 遵从, 顺从；vi. 服从；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ә'bei/",
+  "pos": ""
+ },
+ "object": {
+  "meaning": "n. 物体, 目标, 目的, 对象, 宾语, 客体；vi. 反对, 抱反感；vt. 提出...来反对；[计] 对象；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ɒbdʒekt/",
+  "pos": ""
+ },
+ "objection": {
+  "meaning": "n. 异议, 反对, 不喜欢, 缺点, 缺陷, 妨碍, 拒绝之理由；[法] 异议, 反对, 抗议；【标签】高频词、四级大纲",
+  "phonetic": "/әb'dʒekʃәn/",
+  "pos": ""
+ },
  "objective": {
-  "phonetic": "/əbˈdʒektɪv/",
-  "pos": "n.",
-  "meaning": "目标"
+  "meaning": "n. 目的, 目标, 宗旨, 宾格, 实物；a. 客观的, 如实的, 无偏见的, 宾格的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/әb'dʒektiv/",
+  "pos": ""
+ },
+ "oblige": {
+  "meaning": "vt. 强制, 施恩惠于, 使感激；vi. 施恩惠, 帮忙；【标签】四级大纲",
+  "phonetic": "/ә'blaidʒ/",
+  "pos": ""
+ },
+ "observation": {
+  "meaning": "n. 观察, 注意, 观测, 观察力；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.ɒbzә:'veiʃәn/",
+  "pos": ""
+ },
+ "observe": {
+  "meaning": "vt. 觉察到, 遵守, 注意到, 庆祝；vi. 注意, 评论；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/әb'zә:v/",
+  "pos": ""
+ },
+ "observer": {
+  "meaning": "n. 观察者, 遵守者, 观察员；[法] 观察者, 观察员, 监场员；【标签】高频词、四级大纲",
+  "phonetic": "/әb'zә:vә/",
+  "pos": ""
+ },
+ "obstacle": {
+  "meaning": "n. 障碍, 妨害物, 阻碍；【标签】四级大纲",
+  "phonetic": "/'ɒbstәkl/",
+  "pos": ""
  },
  "obtain": {
-  "phonetic": "/əbˈteɪn/",
-  "pos": "v.",
-  "meaning": "获得"
+  "meaning": "vt. 获得, 达到；vi. 流行, 得到公认；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/әb'tein/",
+  "pos": ""
  },
  "obvious": {
-  "phonetic": "/ˈɑːbviəs/",
-  "pos": "adj.",
-  "meaning": "明显的"
+  "meaning": "a. 明显的, 明白的, 显然的, 平淡无奇的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ɒbviәs/",
+  "pos": ""
+ },
+ "obviously": {
+  "meaning": "adv. 显而易见地, 明显地；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ɔbviәsli/",
+  "pos": ""
+ },
+ "occasion": {
+  "meaning": "n. 场合, 时机, 机会, 诱因, 理由；vt. 惹起, 引起；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'keiʒәn/",
+  "pos": ""
+ },
+ "occasional": {
+  "meaning": "a. 偶然的, 临时的；[法] 偶然的, 特殊场合的；【标签】高频词、四级大纲",
+  "phonetic": "/ә'keiʒәnl/",
+  "pos": ""
+ },
+ "occasionally": {
+  "meaning": "adv. 有时候, 偶而；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'keiʒәnli/",
+  "pos": ""
+ },
+ "occupation": {
+  "meaning": "n. 职业, 占有, 占有期, 占领, 占领军；[经] 占有, 占用, 职业；【标签】高频词、四级大纲",
+  "phonetic": "/.ɒkju'peiʃәn/",
+  "pos": ""
  },
  "occupy": {
-  "phonetic": "/ˈɑːkjupaɪ/",
-  "pos": "v.",
-  "meaning": "占据"
+  "meaning": "vt. 占领, 占(时间、空间等), 住进, 担任, 使从事, 使全神贯注；[法] 占领, 占据, 占有；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ɒkjupai/",
+  "pos": ""
  },
  "occur": {
-  "phonetic": "/əˈkɜːr/",
-  "pos": "v.",
-  "meaning": "发生"
+  "meaning": "vi. 发生, 被想到, 存在；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'kә:/",
+  "pos": ""
+ },
+ "occurrence": {
+  "meaning": "n. 发生, 事件, 出现；【标签】四级大纲",
+  "phonetic": "/ә'kʌrәns/",
+  "pos": ""
+ },
+ "ocean": {
+  "meaning": "n. 海洋, 广阔, 许多, 一大片；[法] 海洋, 海；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'әuʃәn/",
+  "pos": ""
+ },
+ "oceania": {
+  "meaning": "n. 大洋洲；【标签】四级大纲",
+  "phonetic": "/.әuʃi'æniә/",
+  "pos": ""
+ },
+ "october": {
+  "meaning": "n. 十月；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ɒk'tәubә/",
+  "pos": ""
+ },
+ "odd": {
+  "meaning": "a. 奇数的, 古怪的, 剩余的, 零散的, 各种各样的, 少量的；n. 奇特的事物, 怪人；[计] 奇数, 奇校验, 光数据数字转换器；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ɒd/",
+  "pos": ""
+ },
+ "odour": {
+  "meaning": "n. 气味, 臭气, 香气, 味道, 迹象, 名誉, 声誉；【标签】四级大纲",
+  "phonetic": "/'әudә/",
+  "pos": ""
+ },
+ "of": {
+  "meaning": "prep. 的, 属于；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ɒv/",
+  "pos": ""
+ },
+ "off": {
+  "meaning": "a. 关着的, 不再生效的, 处于...境况的, 休假的, 空闲的；adv. 走开, ...掉, ...下, 休息, 出发, 隔断；prep. 离开, 脱落, 不在从事......, 在...之外；vi. 离开, 滚开；vt. 杀死；n. 关闭状态；[计] 关闭, 清屏命令；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ɒf/",
+  "pos": ""
+ },
+ "offend": {
+  "meaning": "v. 犯罪, 冒犯, 违反, 进攻；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ә'fend/",
+  "pos": ""
  },
  "offer": {
-  "phonetic": "/ˈɔːfər/",
-  "pos": "v.",
-  "meaning": "提供"
+  "meaning": "n. 给予(物), 出价, 提议, 意图, 报价；vt. 提供, 出价, 奉献, 试图, 使出现, 演出；vi. 出现, 献祭, 提议, 求婚；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ɒfә/",
+  "pos": ""
+ },
+ "office": {
+  "meaning": "n. 办公室, 部, 公职, 职责；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ɒfis/",
+  "pos": ""
+ },
+ "officer": {
+  "meaning": "n. 军官, 主管, 官员, 公务员；vt. 指挥；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ɒfisә/",
+  "pos": ""
+ },
+ "official": {
+  "meaning": "n. 官员, 公务员, 职员；a. 公务的, 官方的, 正式的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ә'fiʃәl/",
+  "pos": ""
+ },
+ "often": {
+  "meaning": "adv. 时常, 常常；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ɒ:fn/",
+  "pos": ""
+ },
+ "oh": {
+  "meaning": "interj. (表示惊讶、恐怖、赞叹)哦；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/әu/",
+  "pos": ""
+ },
+ "oil": {
+  "meaning": "n. 油, 石油, 油画颜料；vt. 涂油于, 使融化成油状, 加油于；vi. 加燃油, 融化；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ɒil/",
+  "pos": ""
+ },
+ "okay": {
+  "meaning": "a. 好, 可以, 行, 对, 好吗, 很好；n. 同意, 签认, 批准, 认可；【标签】柯林斯4星、高频词、四级大纲",
+  "phonetic": "/әj'kei/",
+  "pos": ""
+ },
+ "old": {
+  "meaning": "n. 以前, 往昔；a. 老的, 旧的, 古老的, 年长的, 老练的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/әuld/",
+  "pos": ""
+ },
+ "omit": {
+  "meaning": "vt. 省略, 删除, 疏忽, 遗漏；【标签】四级大纲",
+  "phonetic": "/әu'mit/",
+  "pos": ""
+ },
+ "on": {
+  "meaning": "prep. 在...之上；adv. ...上去；a. 正起作用的；[计] 打开；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ɒn/",
+  "pos": ""
+ },
+ "once": {
+  "meaning": "adv. 一次, 曾经, 一旦；conj. 一旦, 一经；n. 一次；a. 从前的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/wʌns/",
+  "pos": ""
+ },
+ "one": {
+  "meaning": "n. 一(个)；pron. 一, 任何人；num. 一, 一个；a. 一致的, 完整的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/wʌn/",
+  "pos": ""
+ },
+ "ones": {
+  "meaning": "n. 刻录软件",
+  "phonetic": "/wʌn/",
+  "pos": ""
+ },
+ "oneself": {
+  "meaning": "pron. 自己, 亲自；【标签】四级大纲",
+  "phonetic": "/wʌn'self/",
+  "pos": ""
+ },
+ "onion": {
+  "meaning": "n. 洋葱；vt. 因洋葱使掉泪；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ʌnjәn/",
+  "pos": ""
+ },
+ "online": {
+  "meaning": "adj./adv. 在线的（地），联网的（地）",
+  "phonetic": "/ˌɒnˈlaɪn/",
+  "pos": "adj./adv."
+ },
+ "only": {
+  "meaning": "a. 唯一的, 仅有的, 最佳的；adv. 只有, 仅仅, 只能；conj. 但是, 不过；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'әunli/",
+  "pos": ""
+ },
+ "onto": {
+  "meaning": "prep. 在...之上；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ɒntu:/",
+  "pos": ""
+ },
+ "open": {
+  "meaning": "n. 公开, 户外, 空旷；a. 开着的, 开放的, 开阔的, 营业着的, 公开的, 悬而未决的；vt. 打开, 公开, 开放；vi. 展开, 开始, 展现；[计] 打开指令; 打开语句；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'әupәn/",
+  "pos": ""
+ },
+ "opening": {
+  "meaning": "n. 开始, 口子, 穴, 揭幕；a. 开始的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'әupәniŋ/",
+  "pos": ""
+ },
+ "opera": {
+  "meaning": "n. 歌剧；【标签】高频词、四级大纲",
+  "phonetic": "/'ɒpәrә/",
+  "pos": ""
  },
  "operate": {
-  "phonetic": "/ˈɑːpəreɪt/",
-  "pos": "v.",
-  "meaning": "操作；运营"
+  "meaning": "v. 操作, 运转, 动手术, 活动；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ɒpәreit/",
+  "pos": ""
+ },
+ "operation": {
+  "meaning": "n. 操作, 动作, 手术, 运算, 作用, 业务；[计] 运算；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/.ɒpә'reiʃәn/",
+  "pos": ""
+ },
+ "operational": {
+  "meaning": "a. 操作的, 运作的；[法] 操作上的, 业务上的, 可起作用的；【标签】四级大纲",
+  "phonetic": "/.ɒpә'reiʃәnl/",
+  "pos": ""
+ },
+ "operator": {
+  "meaning": "n. 操作员, 行家, 经纪人, 算子, 运算符；[计] 运算符；【标签】高频词、四级大纲",
+  "phonetic": "/'ɒpәreitә/",
+  "pos": ""
+ },
+ "opinion": {
+  "meaning": "n. 意见, 评价, 主张；[经] 意见；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'pinjәn/",
+  "pos": ""
+ },
+ "opponent": {
+  "meaning": "n. 对手, 敌手, 反对者；a. 敌对的, 反对的, 对面的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'pәunәnt/",
+  "pos": ""
  },
  "opportunity": {
-  "phonetic": "/ˌɑːpərˈtuːnəti/",
-  "pos": "n.",
-  "meaning": "机会"
+  "meaning": "n. 机会, 时机；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/.ɒpә'tju:niti/",
+  "pos": ""
  },
  "oppose": {
-  "phonetic": "/əˈpoʊz/",
-  "pos": "v.",
-  "meaning": "反对"
+  "meaning": "vt. 反对, 以...对抗, 抗争；vi. 反对；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'pәuz/",
+  "pos": ""
+ },
+ "opposite": {
+  "meaning": "a. 相对的, 相反的, 对面的；prep. 对面；n. 对立面；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ɒpәzit/",
+  "pos": ""
+ },
+ "oppress": {
+  "meaning": "vt. 压迫, 压抑, 使烦恼；【标签】四级大纲",
+  "phonetic": "/ә'pres/",
+  "pos": ""
+ },
+ "optical": {
+  "meaning": "a. 眼睛的, 视觉的, 光学的；[机] 光学上的, 光学的；【标签】四级大纲",
+  "phonetic": "/'ɒptikl/",
+  "pos": ""
+ },
+ "optimistic": {
+  "meaning": "a. 乐观的, 乐观主义的, 乐天的；【标签】四级大纲",
+  "phonetic": "/.ɒpti'mistik/",
+  "pos": ""
  },
  "option": {
-  "phonetic": "/ˈɑːpʃn/",
-  "pos": "n.",
-  "meaning": "选项"
+  "meaning": "n. 选择权, 挑选, 选项；[计] 选项；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ɒpʃәn/",
+  "pos": ""
+ },
+ "optional": {
+  "meaning": "a. 可选择的, 随意的；【标签】四级大纲",
+  "phonetic": "/'ɒpʃәnl/",
+  "pos": ""
+ },
+ "or": {
+  "meaning": "conj. 或, 或者；[计] 或；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ɒ:/",
+  "pos": ""
+ },
+ "oral": {
+  "meaning": "n. 口试；a. 口头的, 口述的, 口部的；【标签】四级大纲",
+  "phonetic": "/'ɒ:rәl/",
+  "pos": ""
+ },
+ "orange": {
+  "meaning": "n. 柑橘, 桔子, 橘色；a. 橘色的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'ɒ:rindʒ/",
+  "pos": ""
+ },
+ "orbit": {
+  "meaning": "n. 轨道, 常轨, 眼眶；vt. 绕...轨道而行；vi. 进入轨道, 盘旋；【标签】四级大纲",
+  "phonetic": "/'ɒ:bit/",
+  "pos": ""
+ },
+ "orchestra": {
+  "meaning": "n. 管弦乐队, 乐队演奏处；【标签】四级大纲",
+  "phonetic": "/'ɒ:kistrә/",
+  "pos": ""
+ },
+ "order": {
+  "meaning": "n. 次序, 规则, 命令；vi. 命令, 定货；vt. 整理, 命令, 定购；n. 顺序, 阶数；[计] 顺序, 阶数；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ɒ:dә/",
+  "pos": ""
+ },
+ "orderly": {
+  "meaning": "a. 有秩序的, 整齐的, 值班的；n. 护理员, 清道夫, 传令兵, 勤务兵；adv. 依次地, 顺序地；【标签】四级大纲",
+  "phonetic": "/'ɒ:dәli/",
+  "pos": ""
+ },
+ "ordinary": {
+  "meaning": "a. 平常的, 普通的, 平凡的；n. 平常的人(或事)；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ɒ:dinәri/",
+  "pos": ""
+ },
+ "ore": {
+  "meaning": "n. 矿石；[经] 矿；【标签】四级大纲",
+  "phonetic": "/ɒ:/",
+  "pos": ""
+ },
+ "organ": {
+  "meaning": "n. 风琴, 器官, 元件, 机构, 机关；[电] 风琴；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'ɒ:gәn/",
+  "pos": ""
+ },
+ "organic": {
+  "meaning": "a. 器官的, 有机的, 组织的, 根本的；【标签】四级大纲",
+  "phonetic": "/ɒ:'gænik/",
+  "pos": ""
+ },
+ "organism": {
+  "meaning": "n. 生物, 有机体, 社会组织；【标签】四级大纲",
+  "phonetic": "/'ɒ:gәnizm/",
+  "pos": ""
+ },
+ "organization": {
+  "meaning": "n. 组织, 结构, 团体, 体制；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/.ɒ:gәnai'zeiʃәn/",
+  "pos": ""
  },
  "organize": {
-  "phonetic": "/ˈɔːrɡənaɪz/",
-  "pos": "v.",
-  "meaning": "组织"
+  "meaning": "vt. 组织, 有机化, 给予生机；vi. 组织起来；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ɒ:gәnaiz/",
+  "pos": ""
+ },
+ "oriental": {
+  "meaning": "n. 东方人, 亚洲人；a. 东方诸国的, 亚洲的, 东方的；【标签】四级大纲",
+  "phonetic": "/.ɒ:ri'entl/",
+  "pos": ""
  },
  "origin": {
-  "phonetic": "/ˈɔːrɪdʒɪn/",
-  "pos": "n.",
-  "meaning": "起源"
+  "meaning": "n. 起源, 起因, 出身, 开端；[计] 原点; 起始地址; 信件来源的相关数据；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ɒridʒin/",
+  "pos": ""
+ },
+ "original": {
+  "meaning": "a. 最初的, 原始的, 有创意的；n. 原物, 原作；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'ridʒәnl/",
+  "pos": ""
+ },
+ "ornament": {
+  "meaning": "n. 装饰, 点缀品, 教堂用品；vt. 装饰, 修饰；【标签】四级大纲",
+  "phonetic": "/'ɒ:nәmәnt/",
+  "pos": ""
+ },
+ "orphan": {
+  "meaning": "n. 孤儿；a. 无双亲的, 孤儿的；vt. 使成孤儿；[计] 弧体；【标签】四级大纲",
+  "phonetic": "/'ɒ:fәn/",
+  "pos": ""
+ },
+ "other": {
+  "meaning": "a. 其他的, 另外的, 从前的；pron. 其他的, 他人, 另外一个；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ʌðә/",
+  "pos": ""
+ },
+ "otherwise": {
+  "meaning": "adv. 否则, 不同地, 别的方式；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ʌðәwaiz/",
+  "pos": ""
+ },
+ "ought": {
+  "meaning": "aux. 应该, 大概；n. 责任；【标签】高频词、四级大纲",
+  "phonetic": "/ɒ:t/",
+  "pos": ""
+ },
+ "ounce": {
+  "meaning": "n. 盎司, 少量, 雪豹；【标签】四级大纲",
+  "phonetic": "/auns/",
+  "pos": ""
+ },
+ "our": {
+  "meaning": "pron. 我们的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'auә/",
+  "pos": ""
+ },
+ "ours": {
+  "meaning": "pron. 我们的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'auәz/",
+  "pos": ""
+ },
+ "ourselves": {
+  "meaning": "pron. 我们自己；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.auә'selvz/",
+  "pos": ""
+ },
+ "out": {
+  "meaning": "a. 外面的, 熄灭的, 结束的；adv. 在外, 熄灭, 出现；prep. 出自, 离去, 向；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/aut/",
+  "pos": ""
+ },
+ "outcome": {
+  "meaning": "n. 结果, 出口；【标签】高频词、四级大纲",
+  "phonetic": "/'autkʌm/",
+  "pos": ""
+ },
+ "outdoor": {
+  "meaning": "a. 户外的, 屋外的, 露天的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'autdɒ:/",
+  "pos": ""
+ },
+ "outdoors": {
+  "meaning": "n. 户外, 野外活动；adv. 在户外, 在野外；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'aut'dɒ:z/",
+  "pos": ""
+ },
+ "outer": {
+  "meaning": "a. 外部的, 外面的, 在外的, 远离中心的；[机] 外部的, 外面的, 外侧的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'autә/",
+  "pos": ""
+ },
+ "outlet": {
+  "meaning": "n. 出口, 发泄方法, 市场；【标签】四级大纲",
+  "phonetic": "/'autlet/",
+  "pos": ""
+ },
+ "outline": {
+  "meaning": "n. 大纲, 轮廓, 概要；vt. 描画轮廓, 描述要点；n. 大纲, 分级, 轮廓；[计] 大纲, 分级, 轮廓；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'autlain/",
+  "pos": ""
+ },
+ "outlook": {
+  "meaning": "n. 观点, 景色, 前途, 了望；[经] 展望；【标签】四级大纲",
+  "phonetic": "/'autluk/",
+  "pos": ""
+ },
+ "output": {
+  "meaning": "n. 输出, 产品, 产量；[计] 输出；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'autput/",
+  "pos": ""
+ },
+ "outset": {
+  "meaning": "n. 着手, 开头, 最初；【标签】四级大纲",
+  "phonetic": "/'autset/",
+  "pos": ""
+ },
+ "outside": {
+  "meaning": "n. 外面, 外表, 外界；a. 外面的, 外表的, 外界的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'aut'said/",
+  "pos": ""
+ },
+ "outskirt": {
+  "meaning": "n. 边缘, 郊外, 外围；【标签】四级大纲",
+  "phonetic": "/'autskә:t/",
+  "pos": ""
+ },
+ "outstanding": {
+  "meaning": "a. 杰出的, 突出的, 未偿付的, 未决定的；[经] 未解决的, 未偿付；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.aut'stændiŋ/",
+  "pos": ""
+ },
+ "outward": {
+  "meaning": "a. 向外的, 表面的, 外服的；adv. 向外, 在外, 表面；【标签】四级大纲",
+  "phonetic": "/'autwәd/",
+  "pos": ""
+ },
+ "outwards": {
+  "meaning": "adv. 向外地；【标签】四级大纲",
+  "phonetic": "/'autwәdz/",
+  "pos": ""
+ },
+ "oven": {
+  "meaning": "n. 烤箱, 灶, 子宫；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ʌvәn/",
+  "pos": ""
+ },
+ "over": {
+  "meaning": "adv. 结束, 越过, 从头到尾；prep. 在...之上, 遍于...之上, 越过；a. 上面的；vt. 越过；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'әuvә/",
+  "pos": ""
+ },
+ "overall": {
+  "meaning": "a. 全部的, 全体的, 从头至尾的, 一切在内的；adv. 从头到尾, 总的说来；n. 罩衫, 工作服；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'әuvәrɒ:l/",
+  "pos": ""
+ },
+ "overcoat": {
+  "meaning": "n. 外套大衣；【标签】四级大纲",
+  "phonetic": "/'әuvәkәut/",
+  "pos": ""
+ },
+ "overcome": {
+  "meaning": "vt. 战胜, 克服, 胜过；vi. 得胜；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.әuvә'kʌm/",
+  "pos": ""
+ },
+ "overhead": {
+  "meaning": "n. 经常开支, 普通用费, 天花板；a. 在头上的, 高架的；adv. 在头顶上, 在空中, 在高处, 从头到脚全部没入地；[计] 总开销; 额外开销；【标签】四级大纲",
+  "phonetic": "/'әuvәhed/",
+  "pos": ""
+ },
+ "overlook": {
+  "meaning": "vt. 俯瞰, 远眺, 没注意到；n. 眺望, 俯瞰到的景色；【标签】四级大纲",
+  "phonetic": "/.әuvә'luk/",
+  "pos": ""
+ },
+ "overnight": {
+  "meaning": "n. 前一天晚上, 一夜的逗留；a. 通宵的, 晚上的, 前夜的；adv. 在前一夜, 整夜, 昨晚一晚上；【标签】四级大纲",
+  "phonetic": "/'әuvәnait/",
+  "pos": ""
+ },
+ "overseas": {
+  "meaning": "a. 海外的, 国外的；adv. 在海外, 在国外；【标签】高频词、四级大纲",
+  "phonetic": "/'әuvә'si:z/",
+  "pos": ""
+ },
+ "overtake": {
+  "meaning": "vt. 赶上, 突然降临于, 压倒, 代替；【标签】四级大纲",
+  "phonetic": "/.әuvә'teik/",
+  "pos": ""
+ },
+ "overtime": {
+  "meaning": "n. 超时, 加班, 延长时间；a. 超时的, 加班的；adv. 加班地；vt. 使超过时间；【标签】四级大纲",
+  "phonetic": "/'әuvәtaim/",
+  "pos": ""
+ },
+ "owe": {
+  "meaning": "vt. 亏欠, 负...债, 归功于, 怀有, 应给予, 感恩；vi. 欠钱；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/әu/",
+  "pos": ""
+ },
+ "owl": {
+  "meaning": "n. 猫头鹰；[法] 走私；【标签】四级大纲",
+  "phonetic": "/aul/",
+  "pos": ""
+ },
+ "own": {
+  "meaning": "n. 自己的；a. 自己的, 嫡亲的, 同胞的；vt. 拥有, 支配, 自认, 承认, 顺从于；vi. 承认, 供认；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/әun/",
+  "pos": ""
+ },
+ "owner": {
+  "meaning": "n. 拥有者, 物主, 所有人；[经] 所有者, 物主, 业主；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'әunә/",
+  "pos": ""
+ },
+ "ownership": {
+  "meaning": "n. 所有权, 物主身份；[经] 所有权, 所有制；【标签】高频词、四级大纲",
+  "phonetic": "/'әunәʃip/",
+  "pos": ""
+ },
+ "ox": {
+  "meaning": "n. 牛；【标签】四级大纲",
+  "phonetic": "/ɒks/",
+  "pos": ""
  }
 }

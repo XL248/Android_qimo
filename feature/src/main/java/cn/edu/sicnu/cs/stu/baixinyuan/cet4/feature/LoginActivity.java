@@ -8,14 +8,12 @@ import android.widget.CheckBox;
 import android.widget.EditText;
 import android.widget.TextView;
 
-import androidx.appcompat.app.AppCompatActivity;
 
-import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.ContractException;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.api.StudyFacade;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.UserProfile;
 
 /** 登录 / 注册。登录成功或自动登录成功都直接进首页。 */
-public final class LoginActivity extends AppCompatActivity {
+public final class LoginActivity extends BaseActivity {
 
     private EditText account;
     private EditText password;
@@ -76,15 +74,6 @@ public final class LoginActivity extends AppCompatActivity {
             }
             enterHome();
         });
-    }
-
-    private static String readable(Throwable error) {
-        if (error instanceof ContractException) {
-            String m = error.getMessage();
-            return TextUtils.isEmpty(m) ? "操作失败" : m;
-        }
-        String m = error.getMessage();
-        return TextUtils.isEmpty(m) ? "操作失败，稍后再试" : m;
     }
 
     private void setBusy(boolean busy, String hint) {

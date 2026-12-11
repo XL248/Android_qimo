@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 深色模式补一份，避免打开系统的夜间模式后状态栏变成浅色、白字看不见 -->
+    <style name="Theme.Cet4.Page" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/f_primary_dark</item>
+        <item name="android:navigationBarColor">@color/f_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+        <item name="android:windowBackground">@color/f_bg</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+    </style>
+
+</resources>

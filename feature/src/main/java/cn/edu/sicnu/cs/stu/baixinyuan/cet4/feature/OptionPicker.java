@@ -8,10 +8,13 @@ import android.widget.TextView;
  * 四个选项的选中/判分着色。四个 TextView 由页面自己 inflate，这里只管状态。
  *
  * <p>选中态只改颜色，不改布局——避免点击时列表跳动。
+ * 底色用 selector（f_opt_normal），按下有反馈；判分后换成实心色块并锁住点击。
  */
 public final class OptionPicker {
 
     public static final String[] LABELS = {"A", "B", "C", "D"};
+
+    private static final int COLOR_TEXT = Color.parseColor("#1F2933");
 
     private final TextView[] views = new TextView[4];
     private String selected;
@@ -95,8 +98,8 @@ public final class OptionPicker {
                 v.setEnabled(true);
                 v.setClickable(true);
                 v.setVisibility(View.VISIBLE);
-                v.setBackgroundResource(R.drawable.f_bg_option);
-                v.setTextColor(Color.parseColor("#1F2933"));
+                v.setBackgroundResource(R.drawable.f_opt_normal);
+                v.setTextColor(COLOR_TEXT);
                 v.setSelected(false);
             }
         }
@@ -121,7 +124,7 @@ public final class OptionPicker {
                 v.setTextColor(Color.WHITE);
             } else {
                 v.setBackgroundResource(R.drawable.f_bg_option);
-                v.setTextColor(Color.parseColor("#1F2933"));
+                v.setTextColor(COLOR_TEXT);
             }
         }
     }
@@ -138,8 +141,8 @@ public final class OptionPicker {
                 v.setBackgroundResource(R.drawable.f_bg_option_selected);
                 v.setTextColor(Color.WHITE);
             } else {
-                v.setBackgroundResource(R.drawable.f_bg_option);
-                v.setTextColor(Color.parseColor("#1F2933"));
+                v.setBackgroundResource(R.drawable.f_opt_normal);
+                v.setTextColor(COLOR_TEXT);
             }
         }
     }
@@ -148,5 +151,4 @@ public final class OptionPicker {
     public TextView at(int index) {
         return index >= 0 && index < views.length ? views[index] : null;
     }
-
 }

@@ -7,8 +7,6 @@ import android.widget.LinearLayout;
 import android.widget.SeekBar;
 import android.widget.TextView;
 
-import androidx.appcompat.app.AppCompatActivity;
-
 import java.io.File;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -16,9 +14,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
-import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.ContractException;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.ModuleType;
-import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.api.StudyFacade;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.JudgeResult;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.ListenGroup;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.ListenQuestion;
@@ -26,7 +22,7 @@ import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.ProgressRecord;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.SubmitOutcome;
 
 /** 整体听力：整段音频 + 多题，一次提交整组。 */
-public final class ListenPracticeActivity extends AppCompatActivity {
+public final class ListenPracticeActivity extends BaseActivity {
 
     public static final String EXTRA_GROUP_ID = "group_id";
 
@@ -49,6 +45,7 @@ public final class ListenPracticeActivity extends AppCompatActivity {
     private TextView scriptView;
     private TextView speedView;
     private TextView stateView;
+    private TextView submitBtn;
     private SeekBar seekBar;
 
     @Override
@@ -58,13 +55,14 @@ public final class ListenPracticeActivity extends AppCompatActivity {
 
         groupId = getIntent().getStringExtra(EXTRA_GROUP_ID);
         ((TextView) findViewById(R.id.tv_bar_title)).setText("听力");
-        findViewById(R.id.btn_back).setOnClickListener(v -> finish());
+        bindBack();
 
         playBtn = findViewById(R.id.btn_play);
         timeView = findViewById(R.id.tv_time);
         scriptView = findViewById(R.id.tv_script);
         speedView = findViewById(R.id.tv_speed);
         stateView = findViewById(R.id.tv_answer_state);
+        submitBtn = findViewById(R.id.btn_submit_all);
         seekBar = findViewById(R.id.seek);
 
         playBtn.setOnClickListener(v -> {
@@ -77,18 +75,21 @@ public final class ListenPracticeActivity extends AppCompatActivity {
                 if (!player.isPlaying()) {
                     player.resume();
                 }
+            } else {
+                Ui.toast(this, "音频还在准备");
             }
         });
         findViewById(R.id.btn_script).setOnClickListener(v -> {
             boolean show = scriptView.getVisibility() != View.VISIBLE;
             scriptView.setVisibility(show ? View.VISIBLE : View.GONE);
+            ((TextView) v).setText(show ? "原文 收起" : "原文");
         });
         speedView.setOnClickListener(v -> {
             speedIndex = (speedIndex + 1) % SPEEDS.length;
             player.setSpeed(SPEEDS[speedIndex]);
             speedView.setText(String.format(java.util.Locale.US, "%.2fx", SPEEDS[speedIndex]));
         });
-        findViewById(R.id.btn_submit_all).setOnClickListener(v -> submit());
+        submitBtn.setOnClickListener(v -> submit());
 
         seekBar.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
             @Override
@@ -141,10 +142,6 @@ public final class ListenPracticeActivity extends AppCompatActivity {
         load();
     }
 
-    private StudyFacade facade() {
-        return FeatureHost.facade();
-    }
-
     private void load() {
         Tasks.run(this, () -> {
             ListenGroup g = facade().listenGroup(groupId);
@@ -152,8 +149,9 @@ public final class ListenPracticeActivity extends AppCompatActivity {
             return new Object[]{g, qs};
         }, (Object[] pack, Throwable error) -> {
             if (error != null) {
-                Ui.toast(this, error.getMessage());
-                finish();
+                if (!handleError(error)) {
+                    finish();
+                }
                 return;
             }
             group = (ListenGroup) pack[0];
@@ -193,7 +191,9 @@ public final class ListenPracticeActivity extends AppCompatActivity {
                         filled++;
                     }
                 }
-                stateView.setText(filled + " / " + questions.size() + " 已选");
+                if (!submitted) {
+                    stateView.setText(filled + " / " + questions.size() + " 已选");
+                }
             });
             LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
                     LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
@@ -211,10 +211,12 @@ public final class ListenPracticeActivity extends AppCompatActivity {
 
     private void prepareAudio() {
         playBtn.setEnabled(false);
+        playBtn.setAlpha(0.5f);
         Tasks.run(this, () -> AudioAssets.get(this, facade(), group.audioPath), (File file, Throwable error) -> {
             if (error != null) {
-                Ui.toast(this, "音频没能准备好：" + error.getMessage());
                 playBtn.setEnabled(true);
+                playBtn.setAlpha(1f);
+                Ui.toast(this, "音频没能准备好：" + error.getMessage());
                 return;
             }
             audio = file;
@@ -222,6 +224,7 @@ public final class ListenPracticeActivity extends AppCompatActivity {
                 int startMs = (record != null && record.playedMs > 0) ? (int) record.playedMs : 0;
                 player.load(audio, startMs);
                 playBtn.setEnabled(true);
+                playBtn.setAlpha(1f);
             });
         });
     }
@@ -236,7 +239,9 @@ public final class ListenPracticeActivity extends AppCompatActivity {
             return;
         }
         if (answers.size() < questions.size()) {
-            Ui.confirm(this, "还有题没答", "提交后这一组就不能再改了，确定交吗？", this::doSubmit);
+            Ui.confirm(this, "还有题没答",
+                    "还有 " + (questions.size() - answers.size()) + " 题没选，确定提交这一组吗？",
+                    this::doSubmit);
         } else {
             doSubmit();
         }
@@ -244,18 +249,28 @@ public final class ListenPracticeActivity extends AppCompatActivity {
 
     private void doSubmit() {
         submitted = true;
+        submitBtn.setEnabled(false);
+        submitBtn.setAlpha(0.5f);
+        submitBtn.setText("提交中…");
         Map<String, String> payload = new LinkedHashMap<>(answers);
         Tasks.run(this, () -> facade().submitListen(groupId, payload), (SubmitOutcome outcome, Throwable error) -> {
+            submitBtn.setEnabled(true);
+            submitBtn.setAlpha(1f);
             if (error != null) {
                 submitted = false;
-                Ui.toast(this, readable(error));
+                submitBtn.setText("提交本组");
+                if (!handleError(error)) {
+                    return;
+                }
                 return;
             }
+            submitBtn.setText("已提交");
             for (QuestionBlock b : blocks) {
                 JudgeResult r = outcome.resultOf(b.question().qId);
                 if (r != null) {
                     b.reveal(r.correctAnswer);
                 }
+                b.lock();
             }
             stateView.setText("正确 " + outcome.correctCount() + " / " + outcome.total()
                     + " · +" + outcome.totalDelta + " 分 · 总分 " + outcome.totalScoreAfter);
@@ -270,6 +285,7 @@ public final class ListenPracticeActivity extends AppCompatActivity {
     protected void onPause() {
         super.onPause();
         player.pause();
+        syncPlayButton();
         int position = player.positionMs();
         if (position > 0) {
             Tasks.run(() -> {
@@ -284,13 +300,5 @@ public final class ListenPracticeActivity extends AppCompatActivity {
     protected void onDestroy() {
         player.release();
         super.onDestroy();
-    }
-
-    private static String readable(Throwable error) {
-        if (error instanceof ContractException) {
-            String m = error.getMessage();
-            return TextUtils.isEmpty(m) ? "提交失败" : m;
-        }
-        return "提交失败，稍后再试";
     }
 }

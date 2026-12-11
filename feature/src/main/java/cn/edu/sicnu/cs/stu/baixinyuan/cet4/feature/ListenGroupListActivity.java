@@ -6,7 +6,6 @@ import android.view.View;
 import android.widget.ListView;
 import android.widget.TextView;
 
-import androidx.appcompat.app.AppCompatActivity;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -15,7 +14,7 @@ import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.api.StudyFacade;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.ListenGroup;
 
 /** 听力 / 精听共用的题组列表。 */
-public final class ListenGroupListActivity extends AppCompatActivity {
+public final class ListenGroupListActivity extends BaseActivity {
 
     public static final String EXTRA_MODE = "mode";
     public static final int MODE_LISTEN = 1;
@@ -34,7 +33,7 @@ public final class ListenGroupListActivity extends AppCompatActivity {
 
         TextView bar = findViewById(R.id.tv_bar_title);
         bar.setText(fine ? "精听" : "听力");
-        findViewById(R.id.btn_back).setOnClickListener(v -> finish());
+        bindBack();
         ((TextView) findViewById(R.id.tv_hint)).setText(fine
                 ? "逐句听写，每句可循环，带题目的句子要作答。"
                 : "整段听，听完再答，一次提交整组。");
@@ -81,7 +80,7 @@ public final class ListenGroupListActivity extends AppCompatActivity {
             return keep;
         }, (List<ListenGroup> groups, Throwable error) -> {
             if (error != null) {
-                Ui.toast(this, error.getMessage());
+                handleError(error);
                 return;
             }
             adapter.submit(groups);

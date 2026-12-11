@@ -1,247 +1,1497 @@
 {
+ "a": {
+  "meaning": "第一个字母 A; 一个; 第一的\\r；art. [计] 累加器, 加法器, 地址, 振幅, 模拟, 区域, 面积, 汇编, 组件, 异步；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ei/",
+  "pos": ""
+ },
  "abandon": {
-  "phonetic": "/əˈbændən/",
-  "pos": "v.",
-  "meaning": "放弃；抛弃"
+  "meaning": "vt. 放弃, 抛弃, 遗弃, 使屈从, 沉溺, 放纵；n. 放任, 无拘束, 狂热；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'bændәn/",
+  "pos": ""
  },
  "ability": {
-  "phonetic": "/əˈbɪləti/",
-  "pos": "n.",
-  "meaning": "能力；才能"
+  "meaning": "n. 能力, 才干；[经] 能力, 才能；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'biliti/",
+  "pos": ""
  },
- "absorb": {
-  "phonetic": "/əbˈzɔːrb/",
-  "pos": "v.",
-  "meaning": "吸收；吸引"
+ "able": {
+  "meaning": "a. 能干的, 能够的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'eibl/",
+  "pos": ""
  },
- "academic": {
-  "phonetic": "/ˌækəˈdemɪk/",
-  "pos": "adj.",
-  "meaning": "学术的；学业的"
+ "abnormal": {
+  "meaning": "a. 反常的, 不规则的, 变态的, 畸形的；n. 畸形的人；【标签】四级大纲",
+  "phonetic": "/æb'nɒ:mәl/",
+  "pos": ""
  },
- "access": {
-  "phonetic": "/ˈækses/",
-  "pos": "n.",
-  "meaning": "使用权；通道"
+ "aboard": {
+  "meaning": "adv. 在船上, 在火车上, 在飞机上；prep. 在...之上；【标签】四级大纲",
+  "phonetic": "/ә'bɒ:d/",
+  "pos": ""
  },
- "accompany": {
-  "phonetic": "/əˈkʌmpəni/",
-  "pos": "v.",
-  "meaning": "陪伴；伴随"
+ "about": {
+  "meaning": "prep. 在...周围, 大约, 有关, 关于；adv. 大约, 四处, 在附近, 周围；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ә'baut/",
+  "pos": ""
  },
- "accurate": {
-  "phonetic": "/ˈækjərət/",
-  "pos": "adj.",
-  "meaning": "准确的"
- },
- "achieve": {
-  "phonetic": "/əˈtʃiːv/",
-  "pos": "v.",
-  "meaning": "实现；取得"
- },
- "acquire": {
-  "phonetic": "/əˈkwaɪər/",
-  "pos": "v.",
-  "meaning": "获得；学到"
- },
- "adapt": {
-  "phonetic": "/əˈdæpt/",
-  "pos": "v.",
-  "meaning": "适应；改编"
- },
- "adequate": {
-  "phonetic": "/ˈædɪkwət/",
-  "pos": "adj.",
-  "meaning": "足够的"
- },
- "adjust": {
-  "phonetic": "/əˈdʒʌst/",
-  "pos": "v.",
-  "meaning": "调整"
- },
- "adopt": {
-  "phonetic": "/əˈdɑːpt/",
-  "pos": "v.",
-  "meaning": "采纳；收养"
- },
- "advocate": {
-  "phonetic": "/ˈædvəkeɪt/",
-  "pos": "v.",
-  "meaning": "提倡；主张"
- },
- "affect": {
-  "phonetic": "/əˈfekt/",
-  "pos": "v.",
-  "meaning": "影响"
- },
- "alternative": {
-  "phonetic": "/ɔːlˈtɜːrnətɪv/",
-  "pos": "n.",
-  "meaning": "替代方案"
- },
- "analyze": {
-  "phonetic": "/ˈænəlaɪz/",
-  "pos": "v.",
-  "meaning": "分析"
- },
- "anxiety": {
-  "phonetic": "/æŋˈzaɪəti/",
-  "pos": "n.",
-  "meaning": "焦虑"
- },
- "appreciate": {
-  "phonetic": "/əˈpriːʃieɪt/",
-  "pos": "v.",
-  "meaning": "感激；欣赏"
- },
- "approach": {
-  "phonetic": "/əˈproʊtʃ/",
-  "pos": "n.",
-  "meaning": "方法；途径"
- },
- "appropriate": {
-  "phonetic": "/əˈproʊpriət/",
-  "pos": "adj.",
-  "meaning": "恰当的"
- },
- "assess": {
-  "phonetic": "/əˈses/",
-  "pos": "v.",
-  "meaning": "评估"
- },
- "assume": {
-  "phonetic": "/əˈsuːm/",
-  "pos": "v.",
-  "meaning": "假定；承担"
- },
- "attach": {
-  "phonetic": "/əˈtætʃ/",
-  "pos": "v.",
-  "meaning": "附上；系上"
- },
- "attitude": {
-  "phonetic": "/ˈætɪtuːd/",
-  "pos": "n.",
-  "meaning": "态度"
- },
- "available": {
-  "phonetic": "/əˈveɪləbl/",
-  "pos": "adj.",
-  "meaning": "可获得的；有空的"
+ "above": {
+  "meaning": "prep. 在上方, 超出；adv. 在上面；a. 上述的, 上面的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'bʌv/",
+  "pos": ""
  },
  "abroad": {
-  "phonetic": "/əˈbrɔːd/",
-  "pos": "adv.",
-  "meaning": "在国外"
+  "meaning": "adv. 往国外, 到室外, 到处；a. 往国外的, 在室外的, 广泛四散的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'brɒ:d/",
+  "pos": ""
+ },
+ "absence": {
+  "meaning": "n. 缺席, 缺乏, 没有；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'æbsәns/",
+  "pos": ""
+ },
+ "absent": {
+  "meaning": "a. 缺席的, 不在的, 缺乏的, 漫不经心的；vt. 使缺席；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'æbsәnt/",
+  "pos": ""
+ },
+ "absolute": {
+  "meaning": "a. 绝对的, 专制的, 完全的, 独立的；n. 绝对事物；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'æbsәlu:t/",
+  "pos": ""
+ },
+ "absolutely": {
+  "meaning": "adv. 完全地, 绝对地, 确确实实地；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'æbsәlu:tli/",
+  "pos": ""
+ },
+ "absorb": {
+  "meaning": "vt. 吸收, 使全神贯注, 同化, 买进, 理解, 承受, 忍受, 承担；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/әb'sɒ:b/",
+  "pos": ""
+ },
+ "abstract": {
+  "meaning": "a. 抽象的, 深奥的；n. 摘要, 抽象概念；vt. 摘要, 提炼, 使抽象化；[计] 摘录; 摘要; 抽象；【标签】四级大纲",
+  "phonetic": "/'æbstrækt/",
+  "pos": ""
+ },
+ "abundant": {
+  "meaning": "a. 丰富的, 充分的, 大量的；【标签】四级大纲",
+  "phonetic": "/ә'bʌndәnt/",
+  "pos": ""
+ },
+ "abuse": {
+  "meaning": "n. 滥用, 虐待, 恶习, 辱骂；vt. 滥用, 辱骂, 虐待；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'bju:s.ә'bju:z/",
+  "pos": ""
+ },
+ "academic": {
+  "meaning": "a. 学院的, 学术的, 不切实际的；n. 大学生, 大学教师, 学者, 学会会员；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.ækә'demik/",
+  "pos": ""
+ },
+ "academy": {
+  "meaning": "n. 学院, 院校, 学会；【标签】四级大纲",
+  "phonetic": "/ә'kædәmi/",
+  "pos": ""
+ },
+ "accelerate": {
+  "meaning": "v. 加速, 促进；【标签】四级大纲",
+  "phonetic": "/әk'selәreit/",
+  "pos": ""
+ },
+ "acceleration": {
+  "meaning": "n. 加速, 促进, 加速度；【标签】四级大纲",
+  "phonetic": "/әk.selә'reiʃәn/",
+  "pos": ""
+ },
+ "accent": {
+  "meaning": "n. 重音, 口音, 特点, 注重点；vt. 重读, 加重音号于, 强调；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'æksәnt/",
+  "pos": ""
+ },
+ "accept": {
+  "meaning": "vt. 接受, 承认, 同意, 相信, 赞成, 承担, 承兑, 采纳, 接纳, 容忍；vi. 同意；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/әk'sept/",
+  "pos": ""
+ },
+ "acceptable": {
+  "meaning": "a. 可接受的, 合意的, 可忍受的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/әk'septәbl/",
+  "pos": ""
+ },
+ "acceptance": {
+  "meaning": "n. 接受, 接纳, 承认, 同意, 赞同, 容忍, 相信；[经] 承兑, 认付, (工程)验收；【标签】高频词、四级大纲",
+  "phonetic": "/әk'septәns/",
+  "pos": ""
+ },
+ "access": {
+  "meaning": "n. 通路, 入口, 接近, 进入, 使用权, 发作；vt. 访问, 存取, 接近, 使用；[计] 访问, 存取；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ækses/",
+  "pos": ""
+ },
+ "accessory": {
+  "meaning": "n. 附件, 零件, 附加物, 从犯, 同谋；a. 附属的, 补充的, 同谋的, 帮凶的, 非主要的, 副的；[计] 附件；【标签】四级大纲",
+  "phonetic": "/әk'sesәri/",
+  "pos": ""
+ },
+ "accident": {
+  "meaning": "n. 意外事件, 机遇, 事故, 次要方面；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'æksidәnt/",
+  "pos": ""
+ },
+ "accidental": {
+  "meaning": "a. 意外的, 偶然的, 非主要的, 附属的；n. 临时记号, 次要方面；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.æksi'dentl/",
+  "pos": ""
  },
  "accommodate": {
-  "phonetic": "/əˈkɑːmədeɪt/",
-  "pos": "v.",
-  "meaning": "容纳；适应"
+  "meaning": "vt. 使适应, 调和, 通融, 容纳, 向...提供；vi. 适应；【标签】四级大纲",
+  "phonetic": "/ә'kɒmәdeit/",
+  "pos": ""
+ },
+ "accommodation": {
+  "meaning": "n. 膳宿, 预订铺位, 适应性调节, 调和, 贷款；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә.kɒmә'deiʃәn/",
+  "pos": ""
+ },
+ "accompany": {
+  "meaning": "vt. 陪伴, 伴随, 补充, 为...伴奏；vi. 伴奏, 伴唱；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'kʌmpәni/",
+  "pos": ""
+ },
+ "accomplish": {
+  "meaning": "vt. 完成, 达到, 实现, 使完美；【标签】高频词、四级大纲",
+  "phonetic": "/ә'kʌmpliʃ/",
+  "pos": ""
+ },
+ "accord": {
+  "meaning": "n. 一致, 调和, 协定；vt. 给与, 使一致；vi. 相符合；【标签】柯林斯5星、四级大纲",
+  "phonetic": "/ә'kɒ:d/",
+  "pos": ""
+ },
+ "accordance": {
+  "meaning": "n. 一致, 和谐；【标签】四级大纲",
+  "phonetic": "/ә'kɒ:dәns/",
+  "pos": ""
+ },
+ "according": {
+  "meaning": "a. 相符的, 根据...而定的；adv. 相应地；【标签】高频词",
+  "phonetic": "/ә'kɒ:diŋ/",
+  "pos": ""
+ },
+ "accordingly": {
+  "meaning": "adv. 相应地, 因此, 于是；【标签】四级大纲",
+  "phonetic": "/ә'kɒ:diŋli/",
+  "pos": ""
  },
  "account": {
-  "phonetic": "/əˈkaʊnt/",
-  "pos": "n.",
-  "meaning": "账户；解释"
+  "meaning": "n. 报告, 解释, 估价, 理由, 利润, 算账, 帐目；vi. 报帐, 解释, 导致, 报偿, 占, 杀死；vt. 认为；[计] 帐户, 帐号；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ә'kaunt/",
+  "pos": ""
  },
- "acknowledge": {
-  "phonetic": "/əkˈnɑːlɪdʒ/",
-  "pos": "v.",
-  "meaning": "承认"
+ "accumulate": {
+  "meaning": "v. 积聚, 堆积；【标签】四级大纲",
+  "phonetic": "/ә'kju:mjuleit/",
+  "pos": ""
+ },
+ "accuracy": {
+  "meaning": "n. 精确, 正确；[计] 准确度；【标签】四级大纲",
+  "phonetic": "/'ækjurәsi/",
+  "pos": ""
+ },
+ "accurate": {
+  "meaning": "a. 正确的, 精确的；[经] 准确的, 精确的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ækjurәt/",
+  "pos": ""
+ },
+ "accuse": {
+  "meaning": "vt. 指责, 控告, 归咎于；vi. 指责, 控告；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'kju:z/",
+  "pos": ""
+ },
+ "accustom": {
+  "meaning": "vt. 使习惯于；【标签】四级大纲",
+  "phonetic": "/ә'kʌstәm/",
+  "pos": ""
+ },
+ "accustomed": {
+  "meaning": "a. 惯常的, 习惯了的；【标签】四级大纲",
+  "phonetic": "/ә'kʌstәmd/",
+  "pos": ""
+ },
+ "ache": {
+  "meaning": "n. 疼痛；vi. 痛, 哀怜, 渴望；【标签】四级大纲",
+  "phonetic": "/eik/",
+  "pos": ""
+ },
+ "achieve": {
+  "meaning": "vt. 完成, 达到；vi. 如愿以偿；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'tʃi:v/",
+  "pos": ""
+ },
+ "achievement": {
+  "meaning": "n. 完成, 成就, 功业；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'tʃi:vmәnt/",
+  "pos": ""
+ },
+ "acid": {
+  "meaning": "n. 酸, 酸类物质, 尖刻, 迷幻药；a. 酸的, 酸性的, 尖刻的, 敏锐的；[计] 自动文档互参与索引生成程序；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'æsid/",
+  "pos": ""
+ },
+ "acquaintance": {
+  "meaning": "n. 认识, 相识者；【标签】四级大纲",
+  "phonetic": "/ә'kweintәns/",
+  "pos": ""
+ },
+ "acquire": {
+  "meaning": "vt. 获得, 学到；[电] 目标锁定；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'kwaiә/",
+  "pos": ""
+ },
+ "acre": {
+  "meaning": "n. 英亩；【标签】四级大纲",
+  "phonetic": "/'eikә/",
+  "pos": ""
+ },
+ "across": {
+  "meaning": "prep. 越过, 穿过, 与...相交叉, 在...的对面；adv. 交叉, 到另一边, 在对面, 成十字；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ә'krɒs/",
+  "pos": ""
+ },
+ "act": {
+  "meaning": "n. 行动, 行为, 幕, 法案；vi. 行动, 表演, 假装, 见效, 表现, 担当；vt. 扮演, 装作；[计] 先进通信技术, 先进计算机工艺, 自动代码翻译技术；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ækt/",
+  "pos": ""
+ },
+ "action": {
+  "meaning": "n. 行动, 活动, 动作, 作用, 战斗, 行为, 诉讼；vt. 对...起诉；[计] 方式；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ækʃәn/",
+  "pos": ""
+ },
+ "active": {
+  "meaning": "a. 活跃的, 起作用的, 积极的, 有效的, 主动的, 活性的, 现行的, 现役的；n. 主动语态, 积极分子；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'æktiv/",
+  "pos": ""
+ },
+ "activity": {
+  "meaning": "n. 活动, 行动, 活跃, 活力；[计] 活动；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/æk'tiviti/",
+  "pos": ""
+ },
+ "actor": {
+  "meaning": "n. 男演员, 行动者；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'æktә/",
+  "pos": ""
+ },
+ "actress": {
+  "meaning": "n. 女演员；【标签】四级大纲",
+  "phonetic": "/'æktris/",
+  "pos": ""
+ },
+ "actual": {
+  "meaning": "a. 真实的, 实际的, 现行的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'æktʃuәl/",
+  "pos": ""
+ },
+ "actually": {
+  "meaning": "adv. 事实上, 竟然, 如今, 现在；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'æktʃuәli/",
+  "pos": ""
+ },
+ "acute": {
+  "meaning": "a. 尖锐的, 敏锐的, 激烈的, 严重的, 急性的；【标签】四级大纲",
+  "phonetic": "/ә'kju:t/",
+  "pos": ""
+ },
+ "ad": {
+  "meaning": "n. 广告；[计] 地址, 模拟-数字；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/æd/",
+  "pos": ""
+ },
+ "adapt": {
+  "meaning": "vt. 使适应, 改编；vi. 适应；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'dæpt/",
+  "pos": ""
+ },
+ "add": {
+  "meaning": "vt. 增加, 添加, 附带说明, 计算...总和；vi. 做加法, 积累而成, 增添；[计] 加法；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/æd/",
+  "pos": ""
+ },
+ "addition": {
+  "meaning": "n. 加法, 增加的人(或物)；[计] 加法；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'diʃәn/",
+  "pos": ""
+ },
+ "additional": {
+  "meaning": "a. 附加的, 另外的, 额外的；[机] 加添的, 附加的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'diʃәnәl/",
+  "pos": ""
+ },
+ "address": {
+  "meaning": "n. 住址, 演说, 举止, 灵巧, 求爱；vt. 发表(演说或讲话), 对付, 写地址；[计] 地址, 寻址；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'dres/",
+  "pos": ""
+ },
+ "adequate": {
+  "meaning": "a. 适当的, 足够的；[法] 胜任的, 适当的, 充分的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ædikwәt/",
+  "pos": ""
+ },
+ "adjective": {
+  "meaning": "n. 形容词；a. 形容词的, 从属的；【标签】四级大纲",
+  "phonetic": "/'ædʒiktiv/",
+  "pos": ""
+ },
+ "adjust": {
+  "meaning": "vt. 调整, 使适应于, 校准；vi. 适应于, 被调节, 相互熟悉而适应；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'dʒʌst/",
+  "pos": ""
+ },
+ "administration": {
+  "meaning": "n. 行政, 管理, 政府机关；【标签】柯林斯4星、高频词、四级大纲",
+  "phonetic": "/әd.mini'streiʃәn/",
+  "pos": ""
+ },
+ "admire": {
+  "meaning": "vt. 赞美, 钦佩, 爱慕；vi. 称赞, 惊奇；【标签】牛津核心词、四级大纲",
+  "phonetic": "/әd'maiә/",
+  "pos": ""
+ },
+ "admission": {
+  "meaning": "n. 准许进入, 入场费, 录用, 承认；[经] 加入, 入股；【标签】高频词、四级大纲",
+  "phonetic": "/әd'miʃәn/",
+  "pos": ""
  },
  "admit": {
-  "phonetic": "/ədˈmɪt/",
-  "pos": "v.",
-  "meaning": "承认；准许进入"
+  "meaning": "vt. 承认, 接受, 允许进入, 容许；vi. 开向, 容许, 承认；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/әd'mit/",
+  "pos": ""
+ },
+ "adopt": {
+  "meaning": "vt. 采用, 正式通过, 收养, 接受；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'dɒpt/",
+  "pos": ""
+ },
+ "adult": {
+  "meaning": "n. 成人, 成虫；a. 成年的, 成熟的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ædʌlt/",
+  "pos": ""
+ },
+ "advance": {
+  "meaning": "n. 前进, 进展, 行过的路程；vi. 前进, 进展, 提高, 上涨；vt. 使前进, 促进, 提出, 提高, 使提前, 预付；a. 前面的, 预先的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/әd'vɑ:ns/",
+  "pos": ""
+ },
+ "advanced": {
+  "meaning": "a. 在前的, 高级的, 先进的, 年老的；[法] 预付的, 预支的, 垫付的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/әd'vɑ:nst/",
+  "pos": ""
  },
  "advantage": {
-  "phonetic": "/ədˈvæntɪdʒ/",
-  "pos": "n.",
-  "meaning": "优势"
+  "meaning": "n. 优点, 便利, 好处, 优势；vt. 有助于；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/әd'vɑ:ntidʒ/",
+  "pos": ""
  },
- "advertise": {
-  "phonetic": "/ˈædvərtaɪz/",
-  "pos": "v.",
-  "meaning": "做广告"
+ "adventure": {
+  "meaning": "n. 冒险, 冒险经历；v. 冒险；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/әd'ventʃә/",
+  "pos": ""
  },
- "agenda": {
-  "phonetic": "/əˈdʒendə/",
-  "pos": "n.",
-  "meaning": "议程"
+ "adverb": {
+  "meaning": "n. 副词；【标签】四级大纲",
+  "phonetic": "/'ædvә:b/",
+  "pos": ""
+ },
+ "advertisement": {
+  "meaning": "n. 广告, 启事, 广告宣传；[法] 广告, 公告, 告示；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.ædvә'taizmәnt/",
+  "pos": ""
+ },
+ "advice": {
+  "meaning": "n. 忠告, 劝告, 意见, 报道, 通知；[经] 通知书, 通知, 建议；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/әd'vais/",
+  "pos": ""
+ },
+ "advisable": {
+  "meaning": "a. 适当的, 明智的；【标签】四级大纲",
+  "phonetic": "/әd'vaizәbl/",
+  "pos": ""
+ },
+ "advise": {
+  "meaning": "vt. 劝告, 给...出主意, 通知, 建议；vi. 提意见, 商量；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/әd'vaiz/",
+  "pos": ""
+ },
+ "aeroplane": {
+  "meaning": "n. 飞机；[机] 飞机；【标签】四级大纲",
+  "phonetic": "/'єәrәplein/",
+  "pos": ""
+ },
+ "affair": {
+  "meaning": "n. 事件, 事务, 恋爱事件；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'fєә/",
+  "pos": ""
+ },
+ "affect": {
+  "meaning": "vt. 影响, 感动, 假装, 模仿, 爱好, 倾向于；n. 自觉感情；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'fekt/",
+  "pos": ""
+ },
+ "affection": {
+  "meaning": "n. 影响, 病, 喜爱, 情感, 倾向；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ә'fekʃәn/",
+  "pos": ""
+ },
+ "afford": {
+  "meaning": "vt. 买得起, 足以, 给予；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'fɒ:d/",
+  "pos": ""
+ },
+ "afraid": {
+  "meaning": "a. 害怕的, 恐怕的, 遗憾的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'freid/",
+  "pos": ""
+ },
+ "africa": {
+  "meaning": "n. 非洲；【标签】高频词、四级大纲",
+  "phonetic": "/'æfrikә/",
+  "pos": ""
+ },
+ "african": {
+  "meaning": "n. 非洲人；a. 非洲的, 非洲人的；【标签】高频词、四级大纲",
+  "phonetic": "/'æfrikәn/",
+  "pos": ""
+ },
+ "after": {
+  "meaning": "prep. 在...之后, 由于；conj. 在...之后；adv. 后来；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ɑ:ftә/",
+  "pos": ""
+ },
+ "afternoon": {
+  "meaning": "n. 午后, 下午；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ɑ:ftә'nu:n/",
+  "pos": ""
+ },
+ "afternoons": {
+  "meaning": "adv. 每天下午, (在)任何下午",
+  "phonetic": "/,ɑ:ftә'nu:nz/",
+  "pos": ""
+ },
+ "afterward": {
+  "meaning": "adv. 然后, 后来；【标签】四级大纲",
+  "phonetic": "/'ɑ:ftәwәd/",
+  "pos": ""
+ },
+ "again": {
+  "meaning": "adv. 再一次, 又, 到原处；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ә'gein/",
+  "pos": ""
+ },
+ "against": {
+  "meaning": "prep. 反对, 对着, 倚靠；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ә'geinst/",
+  "pos": ""
+ },
+ "age": {
+  "meaning": "n. 年龄, 老年, 成年, 寿命, 时代, 时期；v. 变老, 成熟；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/eidʒ/",
+  "pos": ""
+ },
+ "agency": {
+  "meaning": "n. 代理机构, 经销商, 中介；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'eidʒәnsi/",
+  "pos": ""
+ },
+ "agent": {
+  "meaning": "n. 代理商, 政府代表, 动原, 媒介；[计] 代理程序；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'eidʒәnt/",
+  "pos": ""
  },
  "aggressive": {
-  "phonetic": "/əˈɡresɪv/",
-  "pos": "adj.",
-  "meaning": "好斗的；积极进取的"
+  "meaning": "a. 侵略的, 挑畔的, 进取的；[法] 侵略的, 爱挑衅的, 行为过火的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'gresiv/",
+  "pos": ""
+ },
+ "ago": {
+  "meaning": "adv. 以前；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ә'gәu/",
+  "pos": ""
+ },
+ "agony": {
+  "meaning": "n. 极大的痛苦, 挣扎；【标签】四级大纲",
+  "phonetic": "/'ægәni/",
+  "pos": ""
+ },
+ "agree": {
+  "meaning": "vi. 同意, 赞成, 应允, 适合；vt. 承认, 认定, 同意；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ә'gri:/",
+  "pos": ""
+ },
+ "agreement": {
+  "meaning": "n. 同意, 合约, 协议；[经] 契约, 协议, 协定；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'gri:mәnt/",
+  "pos": ""
+ },
+ "agriculture": {
+  "meaning": "n. 农业；[机] 农业, 农学；【标签】高频词、四级大纲",
+  "phonetic": "/'ægrikʌltʃә/",
+  "pos": ""
+ },
+ "ahead": {
+  "meaning": "a. 领先的, 预先的, 向前的；adv. 领先, 预先, 向前, 胜于, 在前面, 在将来；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'hed/",
+  "pos": ""
+ },
+ "aid": {
+  "meaning": "n. 帮助, 外援, 助手；vt. 援助, 帮助, 有助于；vi. 帮助；[计] 自动内部诊断；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/eid/",
+  "pos": ""
+ },
+ "aim": {
+  "meaning": "n. 目标, 瞄准, 击中目标的能力；vi. 对准目标, 致力, 打算；vt. 瞄准；[计] 医学文摘索引, 存取隔离机构, 高级信息管理程序, 先进接口模块；应用接口模块, 医学人工智能, 相联索引法, 异步接口模块；自动化信息管理, 自动化综合制造, 自动化库存管理；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/eim/",
+  "pos": ""
+ },
+ "aimed": {
+  "meaning": "目标；目的",
+  "phonetic": "/eim/",
+  "pos": ""
+ },
+ "air": {
+  "meaning": "n. 空气, 旋律, 态度；vt. 晾, 使通风, 夸耀；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/єә/",
+  "pos": ""
+ },
+ "aircraft": {
+  "meaning": "n. 航空器, 飞机；[机] 航空器；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'єәkræft/",
+  "pos": ""
+ },
+ "airline": {
+  "meaning": "n. 航线, 航线的设备, 航空公司；【标签】柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'єәlain/",
+  "pos": ""
+ },
+ "airplane": {
+  "meaning": "n. 飞机；[机] 飞机；【标签】四级大纲",
+  "phonetic": "/'єәplein/",
+  "pos": ""
+ },
+ "airport": {
+  "meaning": "n. 飞机场；[机] 航空站, 机场；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'єәpɒ:t/",
+  "pos": ""
  },
  "alarm": {
-  "phonetic": "/əˈlɑːrm/",
-  "pos": "n.",
-  "meaning": "警报"
+  "meaning": "n. 惊恐, 警报, 警钟；vt. 使惊恐, 警告；[计] 报警信号；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ә'lɑ:m/",
+  "pos": ""
  },
- "allocate": {
-  "phonetic": "/ˈæləkeɪt/",
-  "pos": "v.",
-  "meaning": "分配"
+ "alcohol": {
+  "meaning": "n. 酒精, 酒；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ælkәhɒl/",
+  "pos": ""
+ },
+ "alike": {
+  "meaning": "a. 相似的, 同样的；adv. 一样, 以同样的方式；【标签】四级大纲",
+  "phonetic": "/ә'laik/",
+  "pos": ""
+ },
+ "alive": {
+  "meaning": "a. 活着的, 活泼的, 敏感的, 热闹的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'laiv/",
+  "pos": ""
+ },
+ "all": {
+  "meaning": "a. 所有的, 全部的, 一切的；adv. 全部, 全然；pron. 全部；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ɒ:l/",
+  "pos": ""
+ },
+ "allow": {
+  "meaning": "vt. 允许, 同意给予, 承认；vi. 容许, 猜想；[计] 允许命令；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ә'lau/",
+  "pos": ""
+ },
+ "alloy": {
+  "meaning": "n. 合金；vt. 将...铸成合金, 减低成色；vi. 合铸；【标签】四级大纲",
+  "phonetic": "/'ælɒi. ә'lɒi/",
+  "pos": ""
+ },
+ "almost": {
+  "meaning": "adv. 几乎, 差不多；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ɒ:lmәust/",
+  "pos": ""
+ },
+ "alone": {
+  "meaning": "a. 孤独的, 单独的, 独自的；adv. 独自地；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'lәun/",
+  "pos": ""
+ },
+ "along": {
+  "meaning": "adv. 平行地, 向前；prep. 沿着；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ә'lɒŋ/",
+  "pos": ""
+ },
+ "aloud": {
+  "meaning": "adv. 出声地, 大声地；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ә'laud/",
+  "pos": ""
+ },
+ "alphabet": {
+  "meaning": "n. 字母；[计] 字母表；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'ælfәbit/",
+  "pos": ""
+ },
+ "already": {
+  "meaning": "adv. 已经, 早已；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ɒ:l'redi/",
+  "pos": ""
+ },
+ "also": {
+  "meaning": "adv. 也, 并且, 同样地；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ɒ:lsәu/",
+  "pos": ""
+ },
+ "alter": {
+  "meaning": "v. 改变；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ɒ:ltә/",
+  "pos": ""
+ },
+ "alternative": {
+  "meaning": "n. 两者择一, 供替代的选择；a. 两者择一的, 供选择的；[计] 选择对象；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ɒ:l'tә:nәtiv/",
+  "pos": ""
+ },
+ "although": {
+  "meaning": "conj. 虽然, 尽管；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ɒ:l'ðou/",
+  "pos": ""
+ },
+ "altitude": {
+  "meaning": "n. 高度, 海拔, 高处；[电] 高度；【标签】四级大纲",
+  "phonetic": "/'æltitju:d/",
+  "pos": ""
+ },
+ "altogether": {
+  "meaning": "adv. 完全地, 总而言之；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.ɒ:ltә'geðә/",
+  "pos": ""
+ },
+ "aluminium": {
+  "meaning": "n. 铝；a. 铝的；【标签】四级大纲",
+  "phonetic": "/.ælju'miniәm/",
+  "pos": ""
+ },
+ "always": {
+  "meaning": "adv. 总是, 始终；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ɒ:lweiz/",
+  "pos": ""
+ },
+ "amaze": {
+  "meaning": "vt. 使吃惊；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ә'meiz/",
+  "pos": ""
  },
  "ambition": {
-  "phonetic": "/æmˈbɪʃn/",
-  "pos": "n.",
-  "meaning": "雄心"
+  "meaning": "n. 野心, 志向；【标签】牛津核心词、四级大纲",
+  "phonetic": "/æm'biʃәn/",
+  "pos": ""
+ },
+ "ambulance": {
+  "meaning": "n. 救护车；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'æmbjulәns/",
+  "pos": ""
+ },
+ "america": {
+  "meaning": "n. 美洲, 美国；【标签】高频词、四级大纲",
+  "phonetic": "/ә'merikә/",
+  "pos": ""
+ },
+ "american": {
+  "meaning": "n. 美国人；a. 美国的, 美洲的；【标签】高频词、四级大纲",
+  "phonetic": "/ә'merikәn/",
+  "pos": ""
+ },
+ "among": {
+  "meaning": "prep. 在...之中；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ә'mʌŋ/",
+  "pos": ""
+ },
+ "amongst": {
+  "meaning": "prep. 在...当中, 在...之间, 在...之中；【标签】高频词、四级大纲",
+  "phonetic": "/ә'mʌŋst/",
+  "pos": ""
  },
  "amount": {
-  "phonetic": "/əˈmaʊnt/",
-  "pos": "n.",
-  "meaning": "数量"
+  "meaning": "n. 总数, 总额；vi. 总计, 等同；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'maunt/",
+  "pos": ""
+ },
+ "ampere": {
+  "meaning": "n. 安培；【标签】四级大纲",
+  "phonetic": "/'æmpєә/",
+  "pos": ""
+ },
+ "amplify": {
+  "meaning": "vt. 增强, 放大, 扩大, 详述；vi. 引伸；【标签】四级大纲",
+  "phonetic": "/'æmplifai/",
+  "pos": ""
+ },
+ "amuse": {
+  "meaning": "vt. 消遣, 娱乐, 使发笑；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ә'mju:z/",
+  "pos": ""
+ },
+ "an": {
+  "meaning": "art. 一；【标签】高频词",
+  "phonetic": "/æn/",
+  "pos": ""
+ },
+ "analyse": {
+  "meaning": "vt. 分析, 细察, 分解；[经] 分析；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ænәlaiz/",
+  "pos": ""
+ },
+ "analysis": {
+  "meaning": "n. 分析；[计] 分析机; 分析员; 分析; 分析程序；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'nælәsis/",
+  "pos": ""
+ },
+ "ancestor": {
+  "meaning": "n. 祖先, 祖宗；【标签】四级大纲",
+  "phonetic": "/'ænsestә/",
+  "pos": ""
+ },
+ "anchor": {
+  "meaning": "n. 锚；vt. 抛锚停泊, 使固定；[计] 锚；【标签】四级大纲",
+  "phonetic": "/'æŋkә/",
+  "pos": ""
+ },
+ "ancient": {
+  "meaning": "a. 古代的, 古老的, 年老的, 旧的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'einʃәnt/",
+  "pos": ""
+ },
+ "and": {
+  "meaning": "conj. 和, 与；[计] 与；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ænd/",
+  "pos": ""
+ },
+ "angel": {
+  "meaning": "n. 天使, 守护神, 善人；【标签】四级大纲",
+  "phonetic": "/'eindʒәl/",
+  "pos": ""
+ },
+ "anger": {
+  "meaning": "n. 忿怒；vt. 激怒, 使发怒；vi. 发怒；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'æŋgә/",
+  "pos": ""
+ },
+ "angle": {
+  "meaning": "n. 角, 角度, 角落；vi. 钓鱼, 谋取, 博取, 斜向移动, 转变角度；vt. 使转动角度, 在...钓鱼, 获取；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'æŋgl/",
+  "pos": ""
+ },
+ "angry": {
+  "meaning": "a. 生气的, 愤怒的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'æŋgri/",
+  "pos": ""
+ },
+ "animal": {
+  "meaning": "n. 动物；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ænimәl/",
+  "pos": ""
+ },
+ "ankle": {
+  "meaning": "n. 踝；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'æŋkl/",
+  "pos": ""
+ },
+ "announce": {
+  "meaning": "vt. 宣布, 声称, 显示, 预告；vi. 当报幕员, 宣布参加竞选；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ә'nauns/",
+  "pos": ""
+ },
+ "announcer": {
+  "meaning": "n. 节目报告员, 宣告者；【标签】四级大纲",
+  "phonetic": "/ә'naunsә/",
+  "pos": ""
+ },
+ "annoy": {
+  "meaning": "vt. 使恼怒, 骚扰；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ә'nɒi/",
+  "pos": ""
  },
  "annual": {
-  "phonetic": "/ˈænjuəl/",
-  "pos": "adj.",
-  "meaning": "每年的"
+  "meaning": "n. 年刊, 年报；a. 每年的, 一年一次的, 全年的, 一年生的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ænjuәl/",
+  "pos": ""
+ },
+ "another": {
+  "meaning": "a. 另外的, 再一的, 不同的；pron. 又一个, 另一个, 类似的另一个；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ә'nʌðә/",
+  "pos": ""
+ },
+ "answer": {
+  "meaning": "n. 答案, 回答, 回报, 答辩；vt. 回答, 反驳, 适应, 响应, 符合；vi. 回答, 答应, 负责, 符合, 成功；[计] 用户问题及答案新闻组；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ɑ:nsә/",
+  "pos": ""
+ },
+ "ant": {
+  "meaning": "n. 蚂蚁；【标签】四级大纲",
+  "phonetic": "/ænt/",
+  "pos": ""
+ },
+ "anticipate": {
+  "meaning": "vt. 预期, 占先, 加速, 提前使用；【标签】牛津核心词、四级大纲",
+  "phonetic": "/æn'tisipeit/",
+  "pos": ""
+ },
+ "anxiety": {
+  "meaning": "n. 焦虑, 忧虑, 令人焦虑的事；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/æŋ'zaiәti/",
+  "pos": ""
+ },
+ "anxious": {
+  "meaning": "a. 忧虑的, 发愁的, 渴望的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'æŋʃәs/",
+  "pos": ""
+ },
+ "any": {
+  "meaning": "a. 任何的；pron. 任何；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'eni/",
+  "pos": ""
+ },
+ "anybody": {
+  "meaning": "pron. 任何人；n. 重要人物；【标签】高频词、四级大纲",
+  "phonetic": "/'enibɒdi/",
+  "pos": ""
+ },
+ "anyhow": {
+  "meaning": "adv. 无论如何, 至少；【标签】四级大纲",
+  "phonetic": "/'enihau/",
+  "pos": ""
+ },
+ "anyone": {
+  "meaning": "pron. 任何人；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'eniwʌn/",
+  "pos": ""
+ },
+ "anything": {
+  "meaning": "pron. 任何事；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'eniθiŋ/",
+  "pos": ""
+ },
+ "anyway": {
+  "meaning": "adv. 无论如何, 至少；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'eniwei/",
+  "pos": ""
+ },
+ "anywhere": {
+  "meaning": "adv. 无论何处；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'enihwєә/",
+  "pos": ""
+ },
+ "apart": {
+  "meaning": "adv. 成零碎, 成距离, 分别地, 分离着；a. 分离的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'pɑ:t/",
+  "pos": ""
+ },
+ "apartment": {
+  "meaning": "n. 房间, 公寓；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'pɑ:tmәnt/",
+  "pos": ""
+ },
+ "apologize": {
+  "meaning": "vi. 道歉, 辩解；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ә'pɒlәdʒaiz/",
+  "pos": ""
+ },
+ "apology": {
+  "meaning": "n. 道歉, 辩护；[法] 道歉, 谢罪, 辩解者；【标签】四级大纲",
+  "phonetic": "/ә'pɒlәdʒi/",
+  "pos": ""
+ },
+ "apparatus": {
+  "meaning": "n. 装置, 器具, 器官；【标签】四级大纲",
+  "phonetic": "/.æpә'reitәs/",
+  "pos": ""
+ },
+ "apparent": {
+  "meaning": "a. 清晰可见的, 显然的, 表面上的；[电] 外在的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'pærәnt/",
+  "pos": ""
  },
  "appeal": {
-  "phonetic": "/əˈpiːl/",
-  "pos": "v.",
-  "meaning": "呼吁；吸引"
+  "meaning": "n. 恳求, 诉请, 上诉, 吸引力；vi. 呼吁, 诉请, 要求, 上诉, 有吸引力；vt. 将...上诉；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'pi:l/",
+  "pos": ""
+ },
+ "appear": {
+  "meaning": "vi. 出现, 显得, 来到；[法] 出庭, 到案, 出现；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ә'piә/",
+  "pos": ""
+ },
+ "appearance": {
+  "meaning": "n. 出现, 露面, 外观, 外表, 出版；[计] 外观, 版面；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'piәrәns/",
+  "pos": ""
+ },
+ "appetite": {
+  "meaning": "n. 食欲, 欲望, 爱好；【标签】四级大纲",
+  "phonetic": "/'æpitait/",
+  "pos": ""
+ },
+ "apple": {
+  "meaning": "n. 苹果, 家伙；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'æpl/",
+  "pos": ""
+ },
+ "appliance": {
+  "meaning": "n. 器械, 用具, 应用；【标签】四级大纲",
+  "phonetic": "/ә'plaiәns/",
+  "pos": ""
+ },
+ "applicable": {
+  "meaning": "a. 合适的, 可应用的；[法] 适用的, 适应的；【标签】四级大纲",
+  "phonetic": "/'æplikәbl/",
+  "pos": ""
+ },
+ "application": {
+  "meaning": "n. 应用, 申请, 志愿书, 应用程序；[计] 应用, 应用程序；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.æpli'keiʃәn/",
+  "pos": ""
+ },
+ "apply": {
+  "meaning": "vt. 涂, 应用；vi. 申请, 适用；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'plai/",
+  "pos": ""
  },
  "appoint": {
-  "phonetic": "/əˈpɔɪnt/",
-  "pos": "v.",
-  "meaning": "任命"
+  "meaning": "vt. 任命, 指定, 下令；[法] 派, 派任, 任命；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'pɒint/",
+  "pos": ""
+ },
+ "appointment": {
+  "meaning": "n. 约会, 委任的职位, 委派；[经] 任命, 派, 指定；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'pɒintmәnt/",
+  "pos": ""
+ },
+ "appreciate": {
+  "meaning": "vt. 赏识, 鉴别, 为...而感激, 领会, 欣赏；vi. 增值, 涨价；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'pri:ʃieit/",
+  "pos": ""
+ },
+ "approach": {
+  "meaning": "n. 接近, 入门；vt. 接近, 近似, 找...商量；vi. 靠近；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'prәutʃ/",
+  "pos": ""
+ },
+ "appropriate": {
+  "meaning": "a. 适当的；[经] 适当的, 拨出, 占用；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'prәupriәt/",
+  "pos": ""
+ },
+ "approval": {
+  "meaning": "n. 赞成, 批准；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'pru:vl/",
+  "pos": ""
+ },
+ "approve": {
+  "meaning": "vt. 赞同, 核准, 为...提供证据；vi. 赞许；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'pru:v/",
+  "pos": ""
+ },
+ "approximate": {
+  "meaning": "a. 大约的, 接近的, 近似的；vt. 接近, 使接近, 粗略估计；vi. 接近于；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ә'prɒksimәt/",
+  "pos": ""
+ },
+ "approximately": {
+  "meaning": "adv. 大约, 大致, 近于；[经] 大约, 近似；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'prɒksimәtli/",
+  "pos": ""
+ },
+ "april": {
+  "meaning": "n. 四月；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'eiprәl/",
+  "pos": ""
+ },
+ "arabian": {
+  "meaning": "a. 阿拉伯的, 阿拉伯人的；【标签】四级大纲",
+  "phonetic": "/ә'reibiәn/",
+  "pos": ""
+ },
+ "arbitrary": {
+  "meaning": "a. 任意的, 武断的, 专治的, 霸道的；【标签】四级大纲",
+  "phonetic": "/'ɑ:bitrәri/",
+  "pos": ""
+ },
+ "architecture": {
+  "meaning": "n. 建筑学, 建筑式样；[计] 体系结构；【标签】高频词、四级大纲",
+  "phonetic": "/'ɑ:kitektʃә/",
+  "pos": ""
+ },
+ "are": {
+  "meaning": "be的现在时复数或第二人称单数",
+  "phonetic": "/ɑ:/",
+  "pos": ""
+ },
+ "area": {
+  "meaning": "n. 区域, 面积, 范围, 空地；[计] 区域；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'єәriә/",
+  "pos": ""
  },
  "argue": {
-  "phonetic": "/ˈɑːrɡjuː/",
-  "pos": "v.",
-  "meaning": "争论；主张"
+  "meaning": "vi. 提出理由, 争论, 辩论；vt. 主张, 辩论, 证明, 说服；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ɑ:gju/",
+  "pos": ""
+ },
+ "argument": {
+  "meaning": "n. 争论, 论证, 论据, 自变量；[计] 参数；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ɑ:gjumәnt/",
+  "pos": ""
+ },
+ "arise": {
+  "meaning": "vi. 站立, 出现, 起来；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'raiz/",
+  "pos": ""
+ },
+ "arithmetic": {
+  "meaning": "n. 算术, 算术知识；[机] 算术; 算术的；【标签】四级大纲",
+  "phonetic": "/ә'riθmәtik/",
+  "pos": ""
+ },
+ "arm": {
+  "meaning": "n. 手臂, 袖子, 狭长港湾, 武器；vt. 武装, 装备；vi. 武装起来；[计] 异步应答方式; 自动货品销路管理；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ɑ:m/",
+  "pos": ""
+ },
+ "army": {
+  "meaning": "n. 军队, 陆军；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ɑ:mi/",
+  "pos": ""
+ },
+ "around": {
+  "meaning": "prep. 包围, 在...周围, 四处；adv. 兜着圈子, 在附近, 到处；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ә'raund/",
+  "pos": ""
+ },
+ "arouse": {
+  "meaning": "vt. 唤醒, 鼓励, 引起；vi. 醒来；【标签】四级大纲",
+  "phonetic": "/ә'rauz/",
+  "pos": ""
  },
  "arrange": {
-  "phonetic": "/əˈreɪndʒ/",
-  "pos": "v.",
-  "meaning": "安排"
+  "meaning": "v. 安排, 排列, 达成协议；[计] 重排；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'reindʒ/",
+  "pos": ""
+ },
+ "arrangement": {
+  "meaning": "n. 排列, 整齐, 安排；[计] 排列；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'reindʒmәnt/",
+  "pos": ""
+ },
+ "arrest": {
+  "meaning": "n. 逮捕, 监禁；vt. 拘捕, 抑制, 吸引, 阻止；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'rest/",
+  "pos": ""
+ },
+ "arrival": {
+  "meaning": "n. 到达, 抵达, 到达者；[经] 到达, 到达物；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'raivl/",
+  "pos": ""
+ },
+ "arrive": {
+  "meaning": "vi. 到达, 抵达；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'raiv/",
+  "pos": ""
+ },
+ "arrow": {
+  "meaning": "n. 箭, 箭状物, 箭头记号；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'ærәu/",
+  "pos": ""
+ },
+ "art": {
+  "meaning": "n. 艺术, 人文科学, 技术, 巧妙, 诡计, 美术；[计] 实际保持时间, 特许权和资源表, 平均检索时间, 平均运行时间；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ɑ:t/",
+  "pos": ""
+ },
+ "article": {
+  "meaning": "n. 文章, 冠词, 物品, 物件, 条款, 契约；[计] 信件；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ɑ:tikl/",
+  "pos": ""
+ },
+ "artificial": {
+  "meaning": "a. 人造的, 假的, 非原地产的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.ɑ:ti'fiʃәl/",
+  "pos": ""
+ },
+ "artist": {
+  "meaning": "n. 艺术家, 画家；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ɑ:tist/",
+  "pos": ""
+ },
+ "artistic": {
+  "meaning": "a. 艺术的, 艺术家的, 富有艺术性的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ɑ:'tistik/",
+  "pos": ""
+ },
+ "as": {
+  "meaning": "adv. 同样地, 例如；prep. 做为, 当作；conj. 当...之时, 以...的方式, 像...一样, 因为；[计] 高级系统, 先进系统, 辅助存储器, 自治系统；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/æz/",
+  "pos": ""
+ },
+ "ash": {
+  "meaning": "n. 灰, 灰烬；【标签】四级大纲",
+  "phonetic": "/æʃ/",
+  "pos": ""
+ },
+ "ashamed": {
+  "meaning": "a. 惭愧的, 羞耻的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ә'ʃeimd/",
+  "pos": ""
+ },
+ "asia": {
+  "meaning": "n. 亚洲；【标签】高频词、四级大纲",
+  "phonetic": "/'eiʒә/",
+  "pos": ""
+ },
+ "asian": {
+  "meaning": "n. 亚洲人；a. 亚洲的, 亚洲人的；【标签】高频词、四级大纲",
+  "phonetic": "/'eiʃәn/",
+  "pos": ""
+ },
+ "aside": {
+  "meaning": "n. 小声说的话, 旁白；adv. 在一边, 离开, 另外；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'said/",
+  "pos": ""
+ },
+ "ask": {
+  "meaning": "vi. 问, 要求；vt. 问, 要求, 邀请, 需要；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ɑ:sk/",
+  "pos": ""
+ },
+ "asking": {
+  "meaning": "n. 请求",
+  "phonetic": "/'ɑ:skiŋ/",
+  "pos": ""
+ },
+ "asleep": {
+  "meaning": "a. 睡着的, 长眠的, 麻木的；adv. 熟睡地；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ә'sli:p/",
+  "pos": ""
  },
  "aspect": {
-  "phonetic": "/ˈæspekt/",
-  "pos": "n.",
-  "meaning": "方面"
+  "meaning": "n. 外观, 方面, 面貌, 方向；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'æspekt/",
+  "pos": ""
+ },
+ "assemble": {
+  "meaning": "vt. 集合, 收集, 装配；vi. 集合；[计] 汇编；【标签】四级大纲",
+  "phonetic": "/ә'sembl/",
+  "pos": ""
+ },
+ "assembly": {
+  "meaning": "n. 与会者, 集会, 装配, 组件；【标签】高频词、四级大纲",
+  "phonetic": "/ә'sembli/",
+  "pos": ""
+ },
+ "assess": {
+  "meaning": "vt. 估定, 对...征税, 评定；[经] 估计, 估价, 确定(税款罚款等)的金额；【标签】柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'ses/",
+  "pos": ""
+ },
+ "assign": {
+  "meaning": "vt. 分配, 指派, 赋值；[计] 赋值；【标签】高频词、四级大纲",
+  "phonetic": "/ә'sain/",
+  "pos": ""
+ },
+ "assignment": {
+  "meaning": "n. 分配, 功课, 任务, 转让, 归因, 陈述；[计] 赋值；【标签】四级大纲",
+  "phonetic": "/ә'sainmәnt/",
+  "pos": ""
  },
  "assist": {
-  "phonetic": "/əˈsɪst/",
-  "pos": "v.",
-  "meaning": "协助"
+  "meaning": "n. 帮助, 协助；vt. 帮助, 促进；vi. 协助, 参加；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'sist/",
+  "pos": ""
+ },
+ "assistant": {
+  "meaning": "n. 助手, 助理, 助教；a. 有帮助的, 辅助的, 助理的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'sistәnt/",
+  "pos": ""
+ },
+ "associate": {
+  "meaning": "n. 同伴, 伙伴, 关联的事物；vt. 使联合, 使发生联系；vi. 交往；[计] 关联；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'sәuʃieit/",
+  "pos": ""
+ },
+ "association": {
+  "meaning": "n. 协会；[计] 关联；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә.sәuʃә'eiʃәn/",
+  "pos": ""
+ },
+ "assume": {
+  "meaning": "vt. 假定, 承担, 呈现；vi. 装腔作势, 僭越；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'sju:m/",
+  "pos": ""
+ },
+ "assure": {
+  "meaning": "vt. 保证, 使确信, 弄清楚, 担保；[法] 确信, 保证, 保障；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'ʃuә/",
+  "pos": ""
+ },
+ "astonish": {
+  "meaning": "vt. 使惊讶；【标签】四级大纲",
+  "phonetic": "/ә'stɒniʃ/",
+  "pos": ""
+ },
+ "astronaut": {
+  "meaning": "n. 太空旅行者, 宇航员；[法] 美国太空人；【标签】四级大纲",
+  "phonetic": "/'æstrәnɒ:t/",
+  "pos": ""
+ },
+ "at": {
+  "meaning": "prep. 在, 向, 对；[计] 地址转换器, 异常传输, 自动订票；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/æt/",
+  "pos": ""
+ },
+ "athlete": {
+  "meaning": "n. 运动员, 运动选手；【标签】高频词、四级大纲",
+  "phonetic": "/'æθli:t/",
+  "pos": ""
+ },
+ "atlantic": {
+  "meaning": "n. 大西洋；a. 大西洋的；【标签】四级大纲",
+  "phonetic": "/әt'læntik/",
+  "pos": ""
+ },
+ "atmosphere": {
+  "meaning": "n. 大气, 空气, 气氛；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ætmәsfiә/",
+  "pos": ""
+ },
+ "atmospheric": {
+  "meaning": "a. 大气的；【标签】四级大纲",
+  "phonetic": "/ætmәs'ferik/",
+  "pos": ""
+ },
+ "atom": {
+  "meaning": "n. 原子, 核能, 微粒, 微量；[计] 原子；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'ætәm/",
+  "pos": ""
+ },
+ "atomic": {
+  "meaning": "a. 原子的, 原子能的；【标签】四级大纲",
+  "phonetic": "/ә'tɒmik/",
+  "pos": ""
+ },
+ "attach": {
+  "meaning": "vt. 附上, 使依附, 使附属, 使喜爱, 系, 缚；vi. 附属, 归属, 联系在一起；[计] 挂接服务器命令, 关联, 挂接, 附加；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'tætʃ/",
+  "pos": ""
+ },
+ "attack": {
+  "meaning": "n. 攻击, 抨击；vt. 攻击, 抨击, 动手干；vi. 攻击；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ә'tæk/",
+  "pos": ""
  },
  "attain": {
-  "phonetic": "/əˈteɪn/",
-  "pos": "v.",
-  "meaning": "达到"
+  "meaning": "vt. 达到, 获得；vi. 达到；【标签】四级大纲",
+  "phonetic": "/ә'tein/",
+  "pos": ""
+ },
+ "attempt": {
+  "meaning": "n. 尝试, 企图；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ә'tempt/",
+  "pos": ""
+ },
+ "attend": {
+  "meaning": "vt. 参加, 照料, 伴随；vi. 专心于, 照顾, 服侍, 出席；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'tend/",
+  "pos": ""
+ },
+ "attention": {
+  "meaning": "n. 注意, 注意力；[计] 引起注意信号；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'tenʃәn/",
+  "pos": ""
+ },
+ "attentive": {
+  "meaning": "a. 注意的, 留心的；【标签】四级大纲",
+  "phonetic": "/ә'tentiv/",
+  "pos": ""
+ },
+ "attitude": {
+  "meaning": "n. 态度, 看法, 姿势；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ætitju:d/",
+  "pos": ""
+ },
+ "attract": {
+  "meaning": "vt. 吸引, 诱惑；vi. 有吸引力；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'trækt/",
+  "pos": ""
+ },
+ "attraction": {
+  "meaning": "n. 吸引, 吸引人的事物, 吸引力；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ә'trækʃәn/",
+  "pos": ""
+ },
+ "attractive": {
+  "meaning": "a. 吸引人的, 有魅力的；[法] 有吸引力的, 有迷惑力的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ә'træktiv/",
+  "pos": ""
+ },
+ "attribute": {
+  "meaning": "n. 属性, 标志, 定语；vt. 把...归于, 认为...属于；[计] 属性；【标签】四级大纲",
+  "phonetic": "/ә'tribju:t/",
+  "pos": ""
  },
  "audience": {
-  "phonetic": "/ˈɔːdiəns/",
-  "pos": "n.",
-  "meaning": "观众；读者"
+  "meaning": "n. 听众, 观众, 读者；[法] 听讼, 观众, 听众；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ɒ:diәns/",
+  "pos": ""
+ },
+ "august": {
+  "meaning": "n. 八月；a. 威严的, 令人敬畏的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ɒ:'gʌst. 'ɒ:gәst/",
+  "pos": ""
+ },
+ "aunt": {
+  "meaning": "n. 阿姨, 姨妈, 舅妈, 姑妈, 伯母；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ɑ:nt/",
+  "pos": ""
+ },
+ "aural": {
+  "meaning": "a. 耳的, 听觉的, 气氛的, 气味的, 光环的；【标签】四级大纲",
+  "phonetic": "/'ɒ:rәl/",
+  "pos": ""
+ },
+ "australia": {
+  "meaning": "n. 澳洲, 澳大利亚；【标签】高频词、四级大纲",
+  "phonetic": "/ɒ'streiljә/",
+  "pos": ""
+ },
+ "australian": {
+  "meaning": "n. 澳大利亚人；a. 澳大利亚的, 澳洲的, 澳洲人的；【标签】四级大纲",
+  "phonetic": "/ɒ'streiljәn/",
+  "pos": ""
+ },
+ "author": {
+  "meaning": "n. 作家, 作家的著作, 创始人；[法] 作者, 著作人, 本人；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ɒ:θә/",
+  "pos": ""
  },
  "authority": {
-  "phonetic": "/əˈθɔːrəti/",
-  "pos": "n.",
-  "meaning": "当局；权威"
+  "meaning": "n. 权力, 当权者, 当局, 权威, 专家；[经] 代理权, 授权, 权威；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ɒ:'θɒriti/",
+  "pos": ""
+ },
+ "auto": {
+  "meaning": "n. 汽车；pref. 表示\"自己\"、\"本身\", 表示\"自己的\", 表示\"自动的\"；【标签】四级大纲",
+  "phonetic": "/'ɒ:tәu/",
+  "pos": ""
+ },
+ "automatic": {
+  "meaning": "n. 自动手枪, 自动机械；a. 自动的, 机械的, 必然的, 无意识的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.ɒ:tә'mætik/",
+  "pos": ""
+ },
+ "automation": {
+  "meaning": "n. 自动化, 自动操作；[计] 自动学; 自动化；【标签】四级大纲",
+  "phonetic": "/.ɒ:tә'meiʃәn/",
+  "pos": ""
+ },
+ "automobile": {
+  "meaning": "n. 汽车；[机] 汽车；【标签】四级大纲",
+  "phonetic": "/'ɒ:tәmәbi:l/",
+  "pos": ""
+ },
+ "autumn": {
+  "meaning": "n. 秋天, 成熟期；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ɒ:tәm/",
+  "pos": ""
+ },
+ "auxiliary": {
+  "meaning": "n. 辅助者, 辅助物, 附属机构, 助动词；a. 辅助的, 备用的；【标签】四级大纲",
+  "phonetic": "/ɒ:g'ziljәri/",
+  "pos": ""
+ },
+ "available": {
+  "meaning": "a. 可利用的, 可获得的, 有效的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ә'veilәbl/",
+  "pos": ""
+ },
+ "avenue": {
+  "meaning": "n. 大街, 途径, 林荫路；【标签】四级大纲",
+  "phonetic": "/'ævәnju:/",
+  "pos": ""
+ },
+ "average": {
+  "meaning": "n. 平均, 平均数, 一般水平, 海损；a. 平均的, 中等的, 平常的；vt. 算出...平均数, 平均做, 均分, 使平衡；vi. 平均为, 呈中间色；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ævәridʒ/",
+  "pos": ""
+ },
+ "aviation": {
+  "meaning": "n. 航空, 航空学, 飞行术；[法] 航空, 飞行, 飞行术；【标签】四级大纲",
+  "phonetic": "/.eivi'eiʃәn/",
+  "pos": ""
+ },
+ "avoid": {
+  "meaning": "vt. 避免, 防止, 撤消；[法] 避免, 回避, 躲开；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'vɒid/",
+  "pos": ""
+ },
+ "await": {
+  "meaning": "vt. 等候；vi. 等待着；【标签】四级大纲",
+  "phonetic": "/ә'weit/",
+  "pos": ""
+ },
+ "awake": {
+  "meaning": "a. 醒着的；vt. 唤醒, 唤起, 使意识到；vi. 醒来, 被唤起, 意识到；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ә'weik/",
+  "pos": ""
+ },
+ "award": {
+  "meaning": "n. 奖品, 裁定, 判决；vt. 授予, 给予；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'wɒ:d/",
+  "pos": ""
+ },
+ "aware": {
+  "meaning": "a. 知道的, 有觉悟的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'wєә/",
+  "pos": ""
+ },
+ "away": {
+  "meaning": "adv. 离去；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ә'wei/",
+  "pos": ""
+ },
+ "awful": {
+  "meaning": "a. 可怕的, 庄严的, 虔敬的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ɒ:ful/",
+  "pos": ""
+ },
+ "awfully": {
+  "meaning": "adv. 恶劣地, 非常地, 极端地；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'ɒ:fuli/",
+  "pos": ""
+ },
+ "awkward": {
+  "meaning": "a. 笨拙的, 棘手的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'ɒ:kwәd/",
+  "pos": ""
+ },
+ "ax": {
+  "meaning": "n. 斧头；vt. 用斧削或砍, 削减；【标签】四级大纲",
+  "phonetic": "/æks/",
+  "pos": ""
+ },
+ "axis": {
+  "meaning": "n. 轴；[计] 坐标轴；【标签】四级大纲",
+  "phonetic": "/'æksis/",
+  "pos": ""
  }
 }

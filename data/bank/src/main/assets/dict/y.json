@@ -1,1 +1,92 @@
-{}
+{
+ "yard": {
+  "meaning": "n. 码, 庭院, 工场；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/jɑ:d/",
+  "pos": ""
+ },
+ "yawn": {
+  "meaning": "n. 哈欠；vi. 打哈欠, 裂开；vt. 打着哈欠说；【标签】牛津核心词、四级大纲",
+  "phonetic": "/jɒ:n/",
+  "pos": ""
+ },
+ "year": {
+  "meaning": "n. 年, 年度, 年龄；[经] 年度；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/jiә/",
+  "pos": ""
+ },
+ "yearly": {
+  "meaning": "a. 每年的, 一年一度的；adv. 一年一次, 每年；【标签】四级大纲",
+  "phonetic": "/'jiәli/",
+  "pos": ""
+ },
+ "yell": {
+  "meaning": "vi. 叫喊, 大叫, (齐声)呐喊欢呼；vt. 喊叫着说；n. 叫声, 喊声, 呐喊；【标签】高频词、四级大纲",
+  "phonetic": "/jel/",
+  "pos": ""
+ },
+ "yellow": {
+  "meaning": "n. 黄色；a. 黄色的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'jelәu/",
+  "pos": ""
+ },
+ "yes": {
+  "meaning": "adv. 是；n. 是, 同意；v. 同意；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/jes/",
+  "pos": ""
+ },
+ "yesterday": {
+  "meaning": "n. 昨天；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'jestәdi/",
+  "pos": ""
+ },
+ "yet": {
+  "meaning": "adv. 还, 尚, 仍然, 已经, 然而；conj. 然而；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/jet/",
+  "pos": ""
+ },
+ "yield": {
+  "meaning": "n. 生产量, 投资收益；vt. 出产, 给予, 让出, 放弃, 使屈服；vi. 出产, 屈服, 投降, 倒塌；【标签】高频词、四级大纲",
+  "phonetic": "/ji:ld/",
+  "pos": ""
+ },
+ "you": {
+  "meaning": "pron. 你, 你们；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ju:/",
+  "pos": ""
+ },
+ "young": {
+  "meaning": "a. 年轻的, 无经验的, 朝气蓬勃的；n. 青年们, 幼小动物, 崽；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/jʌŋ/",
+  "pos": ""
+ },
+ "your": {
+  "meaning": "pron. 你的, 你们的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/juә/",
+  "pos": ""
+ },
+ "yours": {
+  "meaning": "pron. 你的(东西), 你们的(东西)；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/juәz/",
+  "pos": ""
+ },
+ "yourself": {
+  "meaning": "pron. 你自己；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/juә'self/",
+  "pos": ""
+ },
+ "youth": {
+  "meaning": "n. 年轻, 青年时代, 青年们, 青春；[法] 青年, 青年时期, 青春时期；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ju:θ/",
+  "pos": ""
+ },
+ "youthful": {
+  "meaning": "a. 年轻的, 青年的；[法] 青年的, 年轻的；【标签】四级大纲",
+  "phonetic": "/'ju:θful/",
+  "pos": ""
+ },
+ "yuan": {
+  "meaning": "n. 元(中国货币单位)；[经] 元",
+  "phonetic": "/ju:'ɑ:n/",
+  "pos": ""
+ }
+}

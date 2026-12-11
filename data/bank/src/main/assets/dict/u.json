@@ -1,12 +1,407 @@
 {
- "unique": {
-  "phonetic": "/juˈniːk/",
-  "pos": "adj.",
-  "meaning": "独特的"
+ "ugly": {
+  "meaning": "a. 丑陋的, 邪恶的, 险恶的, 不祥的；n. 丑陋的人(或物)；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'ʌgli/",
+  "pos": ""
  },
- "urban": {
-  "phonetic": "/ˈɜːrbən/",
-  "pos": "adj.",
-  "meaning": "城市的"
+ "ultimate": {
+  "meaning": "n. 终极, 根本, 顶点, 基本原则；a. 终极的, 根本的, 极限的, 最远的, 最后的, 最大的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ʌltimit/",
+  "pos": ""
+ },
+ "ultimately": {
+  "meaning": "adv. 最后, 最终；[法] 最后, 终究, 总之；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ʌltimәtli/",
+  "pos": ""
+ },
+ "umbrella": {
+  "meaning": "n. 伞, 雨伞, 保护伞；a. 伞的, 包罗万象的；vt. 用伞遮掩；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ʌm'brelә/",
+  "pos": ""
+ },
+ "unable": {
+  "meaning": "a. 不能的, 不会的；[法] 无能力的, 无资格的, 没有办法的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ʌn'eibl/",
+  "pos": ""
+ },
+ "unbearable": {
+  "meaning": "a. 无法忍受的, 承受不住的；【标签】四级大纲",
+  "phonetic": "/.ʌn'bєәrәbl/",
+  "pos": ""
+ },
+ "uncertain": {
+  "meaning": "a. 不确定的, 无常的, 不确信的, 不可预测的；[法] 不确定的, 未定的, 不确信的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.ʌn'sә:tn/",
+  "pos": ""
+ },
+ "uncle": {
+  "meaning": "n. 叔父, 伯父, 姨丈；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ʌŋkl/",
+  "pos": ""
+ },
+ "uncomfortable": {
+  "meaning": "a. 不舒服的, 不自在的, 不安的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.ʌn'kʌmfәtәbl/",
+  "pos": ""
+ },
+ "unconscious": {
+  "meaning": "a. 未意识到的, 无意识的, 无知觉的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.ʌn'kɒnʃәs/",
+  "pos": ""
+ },
+ "uncover": {
+  "meaning": "vt. 揭露, 揭开, 暴露, 脱帽致敬；vi. 脱帽致敬, 揭去盖子；【标签】四级大纲",
+  "phonetic": "/.ʌn'kʌvә/",
+  "pos": ""
+ },
+ "under": {
+  "meaning": "prep. 在...之下, 低于；a. 下面的, 从属的；adv. 在下面；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ʌndә/",
+  "pos": ""
+ },
+ "undergo": {
+  "meaning": "vt. 遭受, 经历, 忍受；[法] 经受, 经历, 忍受；【标签】四级大纲",
+  "phonetic": "/.ʌndә'gәu/",
+  "pos": ""
+ },
+ "undergraduate": {
+  "meaning": "n. 大学本科生, 大学肄业生；a. 大学生的；【标签】四级大纲",
+  "phonetic": "/.ʌndә'grædjuit/",
+  "pos": ""
+ },
+ "underground": {
+  "meaning": "n. 地下, 地铁, 地道, 秘密活动；a. 地下的, 秘密的；adv. 在地下, 秘密地；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'ʌndәgraund/",
+  "pos": ""
+ },
+ "underline": {
+  "meaning": "vt. 在...下面划线, 作...的衬里, 强调；n. 下划线, 图下说明文字；[计] 加下划线; 下划线；【标签】四级大纲",
+  "phonetic": "/'ʌndәlain/",
+  "pos": ""
+ },
+ "underneath": {
+  "meaning": "adv. 在下面；prep. 在...的下面；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.ʌndә'ni:θ/",
+  "pos": ""
+ },
+ "understand": {
+  "meaning": "vt. 理解, 了解, 领会, 听说, 懂；vi. 懂得, 认为；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/.ʌndә'stænd/",
+  "pos": ""
+ },
+ "understanding": {
+  "meaning": "n. 理解, 谅解；[法] 协商, 协议, 谅解；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.ʌndә'stændiŋ/",
+  "pos": ""
+ },
+ "undertake": {
+  "meaning": "vt. 试图, 从事, 保证, 承担, 同意, 接受；【标签】高频词、四级大纲",
+  "phonetic": "/.ʌndә'teik/",
+  "pos": ""
+ },
+ "undertaking": {
+  "meaning": "n. 事业, 企业, 保证；[经] 企业, 事业, 承担；【标签】四级大纲",
+  "phonetic": "/.ʌndә'teikiŋ/",
+  "pos": ""
+ },
+ "undo": {
+  "meaning": "vt. 解开, 取消, 破坏, 毁灭, 扰乱；vi. 松开；[计] 撤消；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.ʌn'du:/",
+  "pos": ""
+ },
+ "undoubtedly": {
+  "meaning": "adv. 无疑, 必定, 确实地；【标签】四级大纲",
+  "phonetic": "/ʌn'dajtidli/",
+  "pos": ""
+ },
+ "uneasy": {
+  "meaning": "a. 心神不安的, 不自在的, 不稳定的, 不舒服的；【标签】四级大纲",
+  "phonetic": "/.ʌn'i:zi/",
+  "pos": ""
+ },
+ "unexpected": {
+  "meaning": "a. 料想不到的, 突然的, 意外的；[法] 不能预料的, 意外的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.ʌnik'spektid/",
+  "pos": ""
+ },
+ "unfair": {
+  "meaning": "a. 不公平的, 不正直的, 不正当的；[法] 不正直的, 不公平的, 偏颇的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.ʌn'fєә/",
+  "pos": ""
+ },
+ "unfortunate": {
+  "meaning": "a. 不幸的, 不合适的, 不吉利的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.ʌn'fɒ:tʃәnit/",
+  "pos": ""
+ },
+ "unfortunately": {
+  "meaning": "adv. 恐怕, 不幸的是；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ʌn'fɔ:tjjnәtli/",
+  "pos": ""
+ },
+ "unhappy": {
+  "meaning": "a. 不快乐的, 不幸的, 不适当的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.ʌn'hæpi/",
+  "pos": ""
+ },
+ "uniform": {
+  "meaning": "n. 制服；a. 统一的, 一律的, 始终如一的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'ju:nifɒ:m/",
+  "pos": ""
+ },
+ "union": {
+  "meaning": "n. 联盟, 联合, 结合, 工会；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ju:njәn/",
+  "pos": ""
+ },
+ "unique": {
+  "meaning": "a. 独一无二的, 独特的, 稀罕的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ju:'ni:k/",
+  "pos": ""
+ },
+ "unit": {
+  "meaning": "n. 单位, 分队, 部队, 单元, 部件, 装置；a. 单位的, 单元的；[计] 单元常数; 部件；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ju:nit/",
+  "pos": ""
+ },
+ "unite": {
+  "meaning": "vi. 联合, 接合, 混合；vt. 使联合, 统一, 使粘合, 使结合；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ju:'nait/",
+  "pos": ""
+ },
+ "unity": {
+  "meaning": "n. 一致, 联合, 单一(性), 个体；[经] 统一；【标签】高频词、四级大纲",
+  "phonetic": "/'ju:niti/",
+  "pos": ""
+ },
+ "universal": {
+  "meaning": "a. 全世界的, 普遍的, 宇宙的, 通用的；n. 一般概念；【标签】高频词、四级大纲",
+  "phonetic": "/.ju:ni'vә:sl/",
+  "pos": ""
+ },
+ "universe": {
+  "meaning": "n. 宇宙, 星系, (思想等)范围；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ju:nivә:s/",
+  "pos": ""
+ },
+ "university": {
+  "meaning": "n. 大学；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/.ju:ni'vә:siti/",
+  "pos": ""
+ },
+ "unjust": {
+  "meaning": "a. 不公平的；[法] 不公正的人; 不公正的, 不公平的, 不合理的；【标签】四级大纲",
+  "phonetic": "/.ʌn'dʒʌst/",
+  "pos": ""
+ },
+ "unkind": {
+  "meaning": "a. 不仁慈的, 不亲切的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.ʌn'kaind/",
+  "pos": ""
+ },
+ "unknown": {
+  "meaning": "a. 不知道的, 未知的, 陌生的；n. 未知物, 未知数；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.ʌn'nәun/",
+  "pos": ""
+ },
+ "unless": {
+  "meaning": "conj. 除非；prep. 除...之外；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/.ʌn'les/",
+  "pos": ""
+ },
+ "unlike": {
+  "meaning": "a. 不像的, 不同的；prep. 不像, 和...不同；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.ʌn'laik/",
+  "pos": ""
+ },
+ "unlikely": {
+  "meaning": "a. 不太可能的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/.ʌn'laikli/",
+  "pos": ""
+ },
+ "unload": {
+  "meaning": "vi. 卸货；vt. 从...卸下, 摆脱...之负担, 倾销, 卸(货)；[计] 卸载；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.ʌn'lәud/",
+  "pos": ""
+ },
+ "unlock": {
+  "meaning": "vt. 开...的锁, 开启, 表露, 放出；vi. 被开启, 揭开, 解放；[计] 解出锁定",
+  "phonetic": "/.ʌn'lɒk/",
+  "pos": ""
+ },
+ "unlucky": {
+  "meaning": "a. 不吉利的, 不祥的, 不幸的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.ʌn'lʌki/",
+  "pos": ""
+ },
+ "unnecessary": {
+  "meaning": "a. 不必要的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.ʌn'nesәsәri/",
+  "pos": ""
+ },
+ "unpleasant": {
+  "meaning": "a. 使人不愉快的, 使人厌恶的, 煞风景的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.ʌn'pleznt/",
+  "pos": ""
+ },
+ "unsatisfactory": {
+  "meaning": "a. 不令人满意的；【标签】四级大纲",
+  "phonetic": "/'ʌn.sætis'fæktәri/",
+  "pos": ""
+ },
+ "unstable": {
+  "meaning": "a. 不稳定的；【标签】四级大纲",
+  "phonetic": "/.ʌn'steibl/",
+  "pos": ""
+ },
+ "unsuitable": {
+  "meaning": "a. 不适合的；[法] 不适合的, 不适当的；【标签】四级大纲",
+  "phonetic": "/.ʌn'sju:tәbl/",
+  "pos": ""
+ },
+ "until": {
+  "meaning": "prep. 直到, 在...以前；conj. 直到...时, 在...以前；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/әn'til/",
+  "pos": ""
+ },
+ "unusual": {
+  "meaning": "a. 不寻常的, 罕见的, 与众不同的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.ʌn'ju:ʒu:l/",
+  "pos": ""
+ },
+ "unusually": {
+  "meaning": "adv. 不寻常地, 异乎寻常地, (非正式)非常；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ʌn'ju:ʒәli/",
+  "pos": ""
+ },
+ "unwilling": {
+  "meaning": "a. 不愿意的, 勉强的；[法] 不愿意的, 勉强的, 不服从的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.ʌn'wiliŋ/",
+  "pos": ""
+ },
+ "up": {
+  "meaning": "a. 向上的, 起床的, 涨的；adv. 向上, 上涨；prep. 在...上面, 向...的较高处；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ʌp/",
+  "pos": ""
+ },
+ "up-to-date": {
+  "meaning": "a. 直到现在的, 最近的, 现代化的；【标签】四级大纲",
+  "phonetic": "/'ʌptә'deit/",
+  "pos": ""
+ },
+ "upon": {
+  "meaning": "prep. 在...之上, 迫近, 紧接着；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә'pɒn/",
+  "pos": ""
+ },
+ "upper": {
+  "meaning": "a. 上面的, 较高的, 上级的, 上院的, 穿在外面的, 北部的, 地表的, 后期的；n. 鞋帮, 上齿；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ʌpә/",
+  "pos": ""
+ },
+ "upright": {
+  "meaning": "a. 正直的, 诚实的, 公正的, 垂直的, 竖式的；【标签】四级大纲",
+  "phonetic": "/'ʌprait/",
+  "pos": ""
+ },
+ "upset": {
+  "meaning": "a. 弄翻的, 混乱的, 心烦的；vt. 弄翻, 颠覆, 推翻, 打乱, 使不适, 使心烦；vi. 翻倒；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ʌp'set/",
+  "pos": ""
+ },
+ "upside-down": {
+  "meaning": "a. 颠倒的, 乱七八糟的；【标签】四级大纲",
+  "phonetic": "/'ʌpsaid'daun/",
+  "pos": ""
+ },
+ "upstairs": {
+  "meaning": "a. 楼上的；adv. 在楼上, 向楼上, 处于更高地位；n. 楼层；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'ʌp'stєәz/",
+  "pos": ""
+ },
+ "upward": {
+  "meaning": "a. 向上的；adv. 以上；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'ʌpwәd/",
+  "pos": ""
+ },
+ "upwards": {
+  "meaning": "adv. 以上, 向上；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'ʌpwәdz/",
+  "pos": ""
+ },
+ "urge": {
+  "meaning": "n. 冲动, 推动力, 迫切的要求；vt. 驱策, 力劝, 竭力主张, 推动；vi. 强烈要求；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә:dʒ/",
+  "pos": ""
+ },
+ "urgent": {
+  "meaning": "a. 紧急的, 急迫的, 催逼的；[经] 紧急的, 急迫的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'ә:dʒәnt/",
+  "pos": ""
+ },
+ "us": {
+  "meaning": "pron. 我们；[经] 美国；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ʌs/",
+  "pos": ""
+ },
+ "usage": {
+  "meaning": "n. 用法, 使用, 习惯, 惯用法, 习惯法；[经] 使用情况, 使用用途, 惯例；【标签】四级大纲",
+  "phonetic": "/'ju:sidʒ/",
+  "pos": ""
+ },
+ "use": {
+  "meaning": "n. 使用, 习惯, 使用价值, 用法, 使用权；vt. 使用, 利用, 运用, 耗费；vi. 惯常；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ju:s/",
+  "pos": ""
+ },
+ "used": {
+  "meaning": "a. 使用过的, 二手的, 习惯的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ju:st/",
+  "pos": ""
+ },
+ "useful": {
+  "meaning": "a. 有用的, 有益的；[机] 有用的, 有效的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ju:sful/",
+  "pos": ""
+ },
+ "useless": {
+  "meaning": "a. 无用的, 无效的, 无益的；[机] 无用, 无价值, 无效；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'ju:slis/",
+  "pos": ""
+ },
+ "user": {
+  "meaning": "n. 使用者；[计] 用户；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'ju:zә/",
+  "pos": ""
+ },
+ "usual": {
+  "meaning": "a. 平常的, 通常的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ju:ʒuәl/",
+  "pos": ""
+ },
+ "usually": {
+  "meaning": "adv. 通常, 大抵；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ju:ʒuәli/",
+  "pos": ""
+ },
+ "utility": {
+  "meaning": "n. 功用, 有用之物, 实用, 公用事业, 实用程序；a. 实用的, 有多种用途的；[计] 实用程序, 工具；【标签】高频词、四级大纲",
+  "phonetic": "/ju:'tiliti/",
+  "pos": ""
+ },
+ "utilize": {
+  "meaning": "vt. 利用；【标签】四级大纲",
+  "phonetic": "/'ju:tilaiz/",
+  "pos": ""
+ },
+ "utmost": {
+  "meaning": "n. 极限, 最大限度, 极度；a. 极度的, 最远的；【标签】四级大纲",
+  "phonetic": "/'ʌtmәust/",
+  "pos": ""
+ },
+ "utter": {
+  "meaning": "a. 全然的, 绝对的, 完全的；vt. 发出声音, 做声, 发表, 发射, 流通；【标签】四级大纲",
+  "phonetic": "/'ʌtә/",
+  "pos": ""
  }
 }

@@ -2,17 +2,21 @@ package cn.edu.sicnu.cs.stu.baixinyuan.cet4.feature;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.view.View;
+import android.widget.ProgressBar;
 import android.widget.TextView;
 
-import androidx.appcompat.app.AppCompatActivity;
 
-import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.api.StudyFacade;
+import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.Policy;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.BankReport;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.StudyStats;
 import cn.edu.sicnu.cs.stu.baixinyuan.cet4.contract.model.UserProfile;
 
-/** 首页：等级积分、今日量、四个入口。 */
-public final class HomeActivity extends AppCompatActivity {
+/** 首页：等级积分、今日目标、四个入口。 */
+public final class HomeActivity extends BaseActivity {
+
+    /** 今日目标题数：达标后进度条满，文案也换一句。 */
+    private static final int DAILY_GOAL = 10;
 
     private TextView hello;
     private TextView helloSub;
@@ -21,6 +25,7 @@ public final class HomeActivity extends AppCompatActivity {
     private TextView today;
     private TextView errorCount;
     private TextView bankStatus;
+    private ProgressBar todayBar;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -34,40 +39,38 @@ public final class HomeActivity extends AppCompatActivity {
         today = findViewById(R.id.tv_today);
         errorCount = findViewById(R.id.tv_error_count);
         bankStatus = findViewById(R.id.tv_bank_status);
+        todayBar = findViewById(R.id.pb_today);
 
         findViewById(R.id.btn_read).setOnClickListener(v ->
                 startActivity(new Intent(this, ReadPracticeActivity.class)));
-        findViewById(R.id.btn_listen).setOnClickListener(v -> {
-            Intent i = new Intent(this, ListenGroupListActivity.class);
-            i.putExtra(ListenGroupListActivity.EXTRA_MODE, ListenGroupListActivity.MODE_LISTEN);
-            startActivity(i);
-        });
-        findViewById(R.id.btn_fine).setOnClickListener(v -> {
-            Intent i = new Intent(this, ListenGroupListActivity.class);
-            i.putExtra(ListenGroupListActivity.EXTRA_MODE, ListenGroupListActivity.MODE_FINE);
-            startActivity(i);
-        });
+        findViewById(R.id.btn_listen).setOnClickListener(v -> openGroups(
+                ListenGroupListActivity.MODE_LISTEN));
+        findViewById(R.id.btn_fine).setOnClickListener(v -> openGroups(
+                ListenGroupListActivity.MODE_FINE));
         findViewById(R.id.btn_errors).setOnClickListener(v ->
                 startActivity(new Intent(this, ErrorBookActivity.class)));
         findViewById(R.id.btn_profile).setOnClickListener(v ->
                 startActivity(new Intent(this, ProfileActivity.class)));
     }
 
+    private void openGroups(int mode) {
+        Intent i = new Intent(this, ListenGroupListActivity.class);
+        i.putExtra(ListenGroupListActivity.EXTRA_MODE, mode);
+        startActivity(i);
+    }
+
     @Override
     protected void onResume() {
         super.onResume();
-        StudyFacade facade = FeatureHost.facade();
         Tasks.run(this, () -> {
             Snapshot s = new Snapshot();
-            s.user = facade.currentUser();
-            s.stats = facade.stats();
-            s.openErrors = facade.errors(0).size();
-            s.bank = facade.bankReport();
+            s.user = facade().currentUser();
+            s.stats = facade().stats();
+            s.openErrors = facade().errors(0).size();
+            s.bank = facade().bankReport();
             return s;
         }, (Snapshot s, Throwable error) -> {
-            if (error != null) {
-                startActivity(new Intent(this, LoginActivity.class));
-                finish();
+            if (handleError(error)) {
                 return;
             }
             render(s);
@@ -85,15 +88,21 @@ public final class HomeActivity extends AppCompatActivity {
 
         StudyStats st = s.stats;
         if (st != null) {
-            helloSub.setText("已答 " + st.distinctAnswered + " 题 · 正确率 " + st.accuracyText()
-                    + " · 近 7 天 " + sum(st.last7Days) + " 题");
-            today.setText(st.totalAnswered == 0 ? "今天还没开始，先来一篇阅读吧" : "累计作答 " + st.totalAnswered + " 次");
+            helloSub.setText("已答 " + st.distinctAnswered + " 题 · 正确率 " + st.accuracyText());
+            int todayCount = st.last7Days != null && st.last7Days.length > 0
+                    ? st.last7Days[st.last7Days.length - 1] : 0;
+            renderToday(todayCount, st.totalAnswered);
         } else {
             helloSub.setText("");
-            today.setText("");
+            renderToday(0, 0);
         }
 
-        errorCount.setText(s.openErrors == 0 ? "没有待订正" : ("待订正 " + s.openErrors));
+        if (s.openErrors <= 0) {
+            errorCount.setVisibility(View.GONE);
+        } else {
+            errorCount.setVisibility(View.VISIBLE);
+            errorCount.setText("待订正 " + s.openErrors);
+        }
 
         BankReport r = s.bank;
         if (r == null) {
@@ -106,25 +115,22 @@ public final class HomeActivity extends AppCompatActivity {
         }
     }
 
-    private static String classify(int total) {
-        if (total >= 201) {
-            return "冲刺阶段";
+    /** 今日目标：today 是近七天数组的最后一格，超过目标按满格算。 */
+    private void renderToday(int todayCount, int totalAnswered) {
+        int done = Math.min(todayCount, DAILY_GOAL);
+        todayBar.setProgress(done * 100 / DAILY_GOAL);
+        if (totalAnswered == 0) {
+            today.setText(getString(R.string.f_home_goal, 0, DAILY_GOAL) + "，先来一篇阅读吧");
+        } else if (todayCount >= DAILY_GOAL) {
+            today.setText(getString(R.string.f_home_goal_done) + "（今天 " + todayCount + " 题）");
+        } else {
+            today.setText(getString(R.string.f_home_goal, todayCount, DAILY_GOAL));
         }
-        if (total >= 51) {
-            return "稳步备考";
-        }
-        return "新手";
     }
 
-    private static int sum(int[] arr) {
-        if (arr == null) {
-            return 0;
-        }
-        int n = 0;
-        for (int v : arr) {
-            n += v;
-        }
-        return n;
+    /** 等级名统一走契约层的 Policy，别在前端再抄一份阈值。 */
+    private static String classify(int total) {
+        return Policy.levelName(total);
     }
 
     private static final class Snapshot {

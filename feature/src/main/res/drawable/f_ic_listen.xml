@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 整体听力：耳机 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="42dp"
+    android:height="42dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M12,4h24a8,8 0 0 1 8,8v24a8,8 0 0 1 -8,8H12a8,8 0 0 1 -8,-8V12a8,8 0 0 1 8,-8z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,11c-6.08,0 -11,4.92 -11,11v5h4v-5c0,-3.87 3.13,-7 7,-7s7,3.13 7,7v5h4v-5c0,-6.08 -4.92,-11 -11,-11z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,27h4v8h-4zM32,27h4v8h-4z" />
+</vector>

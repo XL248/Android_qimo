@@ -1,147 +1,1077 @@
 {
- "efficient": {
-  "phonetic": "/ɪˈfɪʃnt/",
-  "pos": "adj.",
-  "meaning": "高效的"
+ "each": {
+  "meaning": "a. 每个, 每一；adv. 每个；pron. 每个, 个人, 各自；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/i:tʃ/",
+  "pos": ""
  },
- "essential": {
-  "phonetic": "/ɪˈsenʃl/",
-  "pos": "adj.",
-  "meaning": "必要的；本质的"
+ "eager": {
+  "meaning": "a. 热心的, 渴望的, 热望的；【标签】四级大纲",
+  "phonetic": "/'i:gә/",
+  "pos": ""
+ },
+ "eagle": {
+  "meaning": "n. 鹰, 鹰状标饰；【标签】四级大纲",
+  "phonetic": "/'i:gl/",
+  "pos": ""
+ },
+ "ear": {
+  "meaning": "n. 耳朵, 倾听, 听觉, 穗；vi. 抽穗；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/iә/",
+  "pos": ""
+ },
+ "earlier": {
+  "meaning": "a. 早的；初期的；【标签】柯林斯4星、高频词",
+  "phonetic": "/'ә:li/",
+  "pos": ""
+ },
+ "early": {
+  "meaning": "a. 早的, 早熟的；adv. 很早, 初；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ә:li/",
+  "pos": ""
+ },
+ "earn": {
+  "meaning": "vt. 赚得, 获得, 博得；[计] 欧州科学研究网；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә:n/",
+  "pos": ""
+ },
+ "earnest": {
+  "meaning": "n. 定金, 诚挚, 认真；a. 认真的, 热心的, 重要的；【标签】四级大纲",
+  "phonetic": "/'ә:nist/",
+  "pos": ""
+ },
+ "earth": {
+  "meaning": "n. 地球, 泥土, 世界, 尘世；vt. 埋入土中, 赶入洞内；vi. 躲入洞内；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ә:θ/",
+  "pos": ""
+ },
+ "earthquake": {
+  "meaning": "n. 地震；【标签】四级大纲",
+  "phonetic": "/'ә:θkweik/",
+  "pos": ""
+ },
+ "ease": {
+  "meaning": "n. 安乐, 安逸, 悠闲；vt. 使安乐, 使安心, 减轻, 放松；vi. 减轻, 放松, 灵活地移动；【标签】牛津核心词、四级大纲",
+  "phonetic": "/i:z/",
+  "pos": ""
+ },
+ "easily": {
+  "meaning": "adv. 容易地, 轻易地, 流利地；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'i:zili/",
+  "pos": ""
+ },
+ "east": {
+  "meaning": "n. 东方, 东；a. 东方的, 向东的；adv. 向东方, 朝东方；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/i:st/",
+  "pos": ""
+ },
+ "eastern": {
+  "meaning": "n. 东方人, 东正教徒；a. 东方的, 向东的, 自东的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'i:stәn/",
+  "pos": ""
+ },
+ "easy": {
+  "meaning": "a. 容易的, 缓缓的, 舒适的, 从容的, 宽容的, 流畅的, 随便的, 自在的, 疲软的；adv. 容易地, 慢慢地；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'i:zi/",
+  "pos": ""
+ },
+ "eat": {
+  "meaning": "v. 吃, 腐蚀；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/i:t/",
+  "pos": ""
+ },
+ "echo": {
+  "meaning": "n. 回声, 回音, 回波；vi. 发回声, 随声附和；vt. 摹仿, 重复, 反射；[计] 回显; DOS批处理命令:控制MS-DOS命令是否在屏幕上显示；【标签】四级大纲",
+  "phonetic": "/'ekәu/",
+  "pos": ""
+ },
+ "economic": {
+  "meaning": "a. 经济上的, 实用的, 节省的；[经] 经济的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/.i:kә'nɒmik/",
+  "pos": ""
+ },
+ "economical": {
+  "meaning": "a. 节俭的, 经济的, 合算的；[经] 经济的, 节约的；【标签】四级大纲",
+  "phonetic": "/.i:kә'nɒmikәl/",
+  "pos": ""
  },
  "economy": {
-  "phonetic": "/ɪˈkɑːnəmi/",
-  "pos": "n.",
-  "meaning": "经济"
+  "meaning": "n. 经济, 理财, 节约；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/i'kɒnәmi/",
+  "pos": ""
+ },
+ "edge": {
+  "meaning": "n. 边缘, 尖锐, 刀刃, 优势；vt. 使锐利, 挤进, 镶边；vi. 缓缓移动；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/edʒ/",
+  "pos": ""
+ },
+ "edition": {
+  "meaning": "n. 版本, 版, 翻版；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/i'diʃәn/",
+  "pos": ""
+ },
+ "editor": {
+  "meaning": "n. 编者, 编辑, 主笔, 编辑器, 编辑装置；[计] 编辑器；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'editә/",
+  "pos": ""
+ },
+ "educate": {
+  "meaning": "vt. 教育, 培养, 训练；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'edjukeit/",
+  "pos": ""
+ },
+ "education": {
+  "meaning": "n. 教育, 训练, 教育学；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/.edju'keiʃәn/",
+  "pos": ""
+ },
+ "effect": {
+  "meaning": "n. 结果, 影响, 效果, 印象；vt. 实行, 引起, 完成；[计] 效果；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/i'fekt/",
+  "pos": ""
+ },
+ "effective": {
+  "meaning": "a. 有效的, 有力的, 实际的；n. 有生力量；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/i'fektiv/",
+  "pos": ""
+ },
+ "efficiency": {
+  "meaning": "n. 效率, 效能, 功效；【标签】高频词、四级大纲",
+  "phonetic": "/i'fiʃәnsi/",
+  "pos": ""
+ },
+ "efficient": {
+  "meaning": "a. 有效率的, 能干的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/i'fiʃәnt/",
+  "pos": ""
  },
  "effort": {
-  "phonetic": "/ˈefərt/",
-  "pos": "n.",
-  "meaning": "努力"
+  "meaning": "n. 努力, 成就；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'efәt/",
+  "pos": ""
+ },
+ "egg": {
+  "meaning": "n. 蛋, 卵；vt. 挑唆, 煽动, 调蛋黄；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/eg/",
+  "pos": ""
+ },
+ "eight": {
+  "meaning": "num. 八, 八个；【标签】柯林斯5星、高频词、四级大纲",
+  "phonetic": "/eit/",
+  "pos": ""
+ },
+ "eighteen": {
+  "meaning": "num. 十八, 十八个；【标签】柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'ei'ti:n/",
+  "pos": ""
+ },
+ "eighth": {
+  "meaning": "num. 第八, 八分之一；【标签】柯林斯4星、四级大纲",
+  "phonetic": "/eitθ/",
+  "pos": ""
+ },
+ "eighty": {
+  "meaning": "num. 八十, 八十个；【标签】柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'eiti/",
+  "pos": ""
+ },
+ "either": {
+  "meaning": "a. (两者之中)任一的, (两者之中)各一的；pron. (两者之中)任一；conj. 或, 要么；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'i:ðә/",
+  "pos": ""
+ },
+ "elaborate": {
+  "meaning": "a. 精细的, 详尽的, 精心计划(或制作)的；vt. 详细地说明, 用心地制作, 发挥；vi. 变复杂, 作详细说明；【标签】四级大纲",
+  "phonetic": "/i'læbәreit/",
+  "pos": ""
+ },
+ "elastic": {
+  "meaning": "n. 松紧带, 橡皮筋；a. 有弹性的, 能伸缩的, 可通融的；【标签】四级大纲",
+  "phonetic": "/i'læstik/",
+  "pos": ""
+ },
+ "elbow": {
+  "meaning": "n. 手肘, 弯头, 扶手；v. 用手肘推开, 推挤；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'elbәu/",
+  "pos": ""
+ },
+ "elder": {
+  "meaning": "n. 年长者, 老人, 前辈；a. 年长的, 资深的；【标签】四级大纲",
+  "phonetic": "/'eldә/",
+  "pos": ""
+ },
+ "elect": {
+  "meaning": "n. 当选人, 被选的人；a. 被选的, 选出的；vt. 选举, 选择；vi. 作选择；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/i'lekt/",
+  "pos": ""
+ },
+ "election": {
+  "meaning": "n. 选举, 当选, 选择权；[法] 选举, 当选；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/i'lekʃәn/",
+  "pos": ""
+ },
+ "electric": {
+  "meaning": "a. 电的, 导电的, 电动的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/i'lektik/",
+  "pos": ""
+ },
+ "electrical": {
+  "meaning": "a. 电的, 有关电的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/i'lektrikәl/",
+  "pos": ""
+ },
+ "electricity": {
+  "meaning": "n. 电, 电流, 电学, 热情, 电力供应；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.ilek'trisiti/",
+  "pos": ""
+ },
+ "electron": {
+  "meaning": "n. 电子；【标签】四级大纲",
+  "phonetic": "/i'lektrɒn/",
+  "pos": ""
+ },
+ "electronic": {
+  "meaning": "a. 电子的；[计] 电子工业协会接口；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.ilek'trɒnik/",
+  "pos": ""
+ },
+ "electronics": {
+  "meaning": "n. 电子学；[计] 电子学；【标签】四级大纲",
+  "phonetic": "/.ilek'trɒniks/",
+  "pos": ""
+ },
+ "element": {
+  "meaning": "n. 元件, 元素, 要素；[计] 部分; 成分; 单元; 码元; 元件; 元素; 单元；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'elimәnt/",
+  "pos": ""
+ },
+ "elementary": {
+  "meaning": "a. 初步的, 基本的；【标签】高频词、四级大纲",
+  "phonetic": "/.eli'mentәri/",
+  "pos": ""
+ },
+ "elephant": {
+  "meaning": "n. 象；【标签】四级大纲",
+  "phonetic": "/'elifәnt/",
+  "pos": ""
+ },
+ "elevator": {
+  "meaning": "n. 电梯, 升降机；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'eliveitә/",
+  "pos": ""
+ },
+ "eleven": {
+  "meaning": "num. 十一, 十一个；【标签】柯林斯5星、高频词、四级大纲",
+  "phonetic": "/i'levn/",
+  "pos": ""
+ },
+ "eleventh": {
+  "meaning": "num. 第十一, 十一分之一；【标签】柯林斯4星、四级大纲",
+  "phonetic": "/i'levnθ/",
+  "pos": ""
  },
  "eliminate": {
-  "phonetic": "/ɪˈlɪmɪneɪt/",
-  "pos": "v.",
-  "meaning": "消除"
+  "meaning": "vt. 除去, 排除, 剔除, 消除；【标签】高频词、四级大纲",
+  "phonetic": "/i'limineit/",
+  "pos": ""
+ },
+ "elimination": {
+  "meaning": "n. 除去, 消除, 消灭；【标签】四级大纲",
+  "phonetic": "/i.limi'neiʃәn/",
+  "pos": ""
+ },
+ "else": {
+  "meaning": "a. 别的, 其他的；adv. 另外, 否则, 不然；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/els/",
+  "pos": ""
+ },
+ "elsewhere": {
+  "meaning": "adv. 在别处；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'elshwєә/",
+  "pos": ""
+ },
+ "email": {
+  "meaning": "n. 电子信函；【标签】牛津核心词",
+  "phonetic": "/'i:'meil/",
+  "pos": ""
+ },
+ "embarrass": {
+  "meaning": "vt. 使困窘, 使局促不安, 阻碍；【标签】牛津核心词、四级大纲",
+  "phonetic": "/im'bærәs/",
+  "pos": ""
+ },
+ "embrace": {
+  "meaning": "n. 拥抱；vt. 拥抱, 互相拥抱, 包含, 收买；【标签】高频词、四级大纲",
+  "phonetic": "/im'breis/",
+  "pos": ""
  },
  "emerge": {
-  "phonetic": "/ɪˈmɜːrdʒ/",
-  "pos": "v.",
-  "meaning": "出现"
+  "meaning": "vi. 浮现, 形成, 出现, (事实)显露；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/i'mә:dʒ/",
+  "pos": ""
+ },
+ "emergency": {
+  "meaning": "n. 紧急状况, 紧急事件, 紧急需要；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/i'mә:dʒәnsi/",
+  "pos": ""
+ },
+ "emit": {
+  "meaning": "vt. 发出, 放射, 发表(意见等), 散发, 发行；【标签】四级大纲",
+  "phonetic": "/i'mit/",
+  "pos": ""
+ },
+ "emotion": {
+  "meaning": "n. 情绪, 激动, 强烈的情感；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/i'mәuʃәn/",
+  "pos": ""
+ },
+ "emotional": {
+  "meaning": "a. 情绪的, 情感的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/i'mәuʃәnәl/",
+  "pos": ""
+ },
+ "emperor": {
+  "meaning": "n. 皇帝, 君主；【标签】四级大纲",
+  "phonetic": "/'empәrә/",
+  "pos": ""
+ },
+ "emphasis": {
+  "meaning": "n. 强调, 加强, 重点, 强语气；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'emfәsis/",
+  "pos": ""
  },
  "emphasize": {
-  "phonetic": "/ˈemfəsaɪz/",
-  "pos": "v.",
-  "meaning": "强调"
+  "meaning": "vt. 强调, 加强语气, 着重；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'emfәsaiz/",
+  "pos": ""
+ },
+ "empire": {
+  "meaning": "n. 帝国, 帝权；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'empaiә/",
+  "pos": ""
+ },
+ "employ": {
+  "meaning": "n. 雇用；vt. 雇用, 使用, 使从事于；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/im'plɒi/",
+  "pos": ""
+ },
+ "employee": {
+  "meaning": "n. 职员, 员工, 受雇人员；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/.emplɒi'i:/",
+  "pos": ""
+ },
+ "employees": {
+  "meaning": "n. 员工；雇员；从业人员（emploee的复数）",
+  "phonetic": "/.emplɒi'i:/",
+  "pos": ""
+ },
+ "employer": {
+  "meaning": "n. 雇主, 老板；[经] 雇主, 业主；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/im'plɒiә/",
+  "pos": ""
+ },
+ "employment": {
+  "meaning": "n. 雇用, 职业, 工作；[经] 职业, 雇用, 职工招请；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/im'plɒimәnt/",
+  "pos": ""
+ },
+ "empty": {
+  "meaning": "a. 空的, 空虚的, 空腹的, 空洞的；n. 空的东西, 空车；vt. 倒空, 使变空, 使排出；vi. 流空；[计] 空；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'empti/",
+  "pos": ""
  },
  "enable": {
-  "phonetic": "/ɪˈneɪbl/",
-  "pos": "v.",
-  "meaning": "使能够"
+  "meaning": "vt. 使能够；[计] 允许, 使能, 打开；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/i'neibl/",
+  "pos": ""
+ },
+ "enclose": {
+  "meaning": "vt. 围绕, 圈起, 放入封套, 附上；【标签】四级大纲",
+  "phonetic": "/in'klәuz/",
+  "pos": ""
  },
  "encounter": {
-  "phonetic": "/ɪnˈkaʊntər/",
-  "pos": "v.",
-  "meaning": "遇到"
+  "meaning": "n. 相会, 相遇, 遭遇；vt. 遇见, 邂逅, 会战；vi. 偶然相遇；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/in'kauntә/",
+  "pos": ""
  },
  "encourage": {
-  "phonetic": "/ɪnˈkɜːrɪdʒ/",
-  "pos": "v.",
-  "meaning": "鼓励"
+  "meaning": "vt. 鼓励, 支持, 激励；[法] 怂恿, 煽动, 助长；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/in'kʌridʒ/",
+  "pos": ""
+ },
+ "end": {
+  "meaning": "n. 结束, 终点, 目标, 末端, 梢, 死亡, 残余；v. 结束, 终结, 终止；[计] 端; 结束；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/end/",
+  "pos": ""
+ },
+ "ending": {
+  "meaning": "n. 终止, 终了, 收场；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'endiŋ/",
+  "pos": ""
+ },
+ "endless": {
+  "meaning": "a. 不停的, 无穷尽的, 无尽的；[机] 无端的, 环状的；【标签】四级大纲",
+  "phonetic": "/'endlis/",
+  "pos": ""
+ },
+ "endure": {
+  "meaning": "vt. 忍受, 忍耐, 容忍, 耐；vi. (正式)持久, 持续；[计] 仍能工作, 继续工作；【标签】四级大纲",
+  "phonetic": "/in'djuә/",
+  "pos": ""
+ },
+ "enemy": {
+  "meaning": "n. 敌人, 仇敌, 敌军；a. 敌人的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'enimi/",
+  "pos": ""
+ },
+ "energy": {
+  "meaning": "n. 精力, 精神, 活力, 能量；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'enәdʒi/",
+  "pos": ""
+ },
+ "enforce": {
+  "meaning": "vt. 强迫, 执行, 坚持；[经] 予以强制执行；【标签】四级大纲",
+  "phonetic": "/in'fɒ:s/",
+  "pos": ""
+ },
+ "engage": {
+  "meaning": "vi. 答应, 从事, 交战；vt. 使忙碌, 雇佣, 预定, 使从事于, 使参加；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/in'geidʒ/",
+  "pos": ""
+ },
+ "engine": {
+  "meaning": "n. 引擎, 发动机, 机车；vt. 安装发动机于；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'endʒin/",
+  "pos": ""
+ },
+ "engineer": {
+  "meaning": "n. 工程师, 工兵；vt. 设计, 监造, 精明地处理, 策划；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.endʒi'niә/",
+  "pos": ""
+ },
+ "engineering": {
+  "meaning": "n. 工程学, 工程, 操纵；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.endʒi'niәriŋ/",
+  "pos": ""
+ },
+ "england": {
+  "meaning": "n. 英格兰；[法] 英格兰, 英国；【标签】高频词、四级大纲",
+  "phonetic": "/'iŋglәnd/",
+  "pos": ""
+ },
+ "english": {
+  "meaning": "n. 英语；a. 英文的, 英国人的；【标签】高频词、四级大纲",
+  "phonetic": "/'iŋgliʃ/",
+  "pos": ""
+ },
+ "englishman": {
+  "meaning": "n. 英国人；【标签】四级大纲",
+  "phonetic": "/'iŋgliʃmәn/",
+  "pos": ""
+ },
+ "enjoy": {
+  "meaning": "vt. 享受, 喜欢, 欣赏；[法] 享受, 享有, 获得某种利益；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/in'dʒɒi/",
+  "pos": ""
+ },
+ "enlarge": {
+  "meaning": "vt. 扩大, 增大；vi. 扩大, 详述；【标签】四级大纲",
+  "phonetic": "/in'lɑ:dʒ/",
+  "pos": ""
  },
  "enormous": {
-  "phonetic": "/ɪˈnɔːrməs/",
-  "pos": "adj.",
-  "meaning": "巨大的"
+  "meaning": "a. 巨大的, 庞大的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/i'nɒ:mәs/",
+  "pos": ""
+ },
+ "enough": {
+  "meaning": "n. 充足, 够, 很多；a. 充足的, 足够；adv. 足够；interj. 够了；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/i'nʌf/",
+  "pos": ""
  },
  "ensure": {
-  "phonetic": "/ɪnˈʃʊr/",
-  "pos": "v.",
-  "meaning": "确保"
+  "meaning": "vt. 确定, 保证, 担保, 保护；[经] 确保, 确定；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/in'ʃuә/",
+  "pos": ""
+ },
+ "enter": {
+  "meaning": "vt. 进入, 参加, 开始, 输入, 回车；vi. 进去, 参加；[计] 输入, 回车；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'entә/",
+  "pos": ""
+ },
+ "entertain": {
+  "meaning": "vt. 娱乐, 招待, 怀抱；vi. 款待；【标签】牛津核心词、四级大纲",
+  "phonetic": "/.entә'tein/",
+  "pos": ""
+ },
+ "enthusiasm": {
+  "meaning": "n. 巨大的热情, 热心；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/in'θju:ziæzәm/",
+  "pos": ""
+ },
+ "enthusiastic": {
+  "meaning": "a. 狂热的, 热心的, 热烈的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/in.θju:zi'æstik/",
+  "pos": ""
+ },
+ "entire": {
+  "meaning": "n. 整个, 全部；a. 全体的, 完全的, 全部的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/in'taiә/",
+  "pos": ""
+ },
+ "entitle": {
+  "meaning": "vt. 给...权利, 取名为, 给予名称, 叫做；[法] 给...权利, 使有资格, 称呼；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/in'taitl/",
+  "pos": ""
+ },
+ "entrance": {
+  "meaning": "n. 入口, 进入点, 入场, 入学, 进入, 开始(阶段), 就任；vt. 使出神, 使入迷；[计] 入口；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'entrәns/",
+  "pos": ""
+ },
+ "entry": {
+  "meaning": "n. 登录, 条目, 进入, 入口, 报关；[计] 登录项, 输入项, 条目；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'entri/",
+  "pos": ""
+ },
+ "envelope": {
+  "meaning": "n. 信封, 封套, 封袋；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'envәlәup/",
+  "pos": ""
  },
  "environment": {
-  "phonetic": "/ɪnˈvaɪrənmənt/",
-  "pos": "n.",
-  "meaning": "环境"
+  "meaning": "n. 环境, 外界, 围绕；[计] 环境；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/in'vairәnmәnt/",
+  "pos": ""
+ },
+ "envy": {
+  "meaning": "n. 羡慕, 嫉妒；【标签】四级大纲",
+  "phonetic": "/'envi/",
+  "pos": ""
+ },
+ "equal": {
+  "meaning": "n. 对手, 匹敌, 同辈；a. 相等的, 平等的, 胜任的, 合适的, 平静的, 不相上下的；vt. 等于, 比得上；[计] 等长度编码；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'i:kwәl/",
+  "pos": ""
+ },
+ "equality": {
+  "meaning": "n. 平等, 均匀, 相等；[法] 同等, 平等, 相等；【标签】四级大纲",
+  "phonetic": "/i:'kwɒliti/",
+  "pos": ""
+ },
+ "equation": {
+  "meaning": "n. 相等, 等式, 平衡；【标签】高频词、四级大纲",
+  "phonetic": "/i'kweiʃәn/",
+  "pos": ""
  },
  "equip": {
-  "phonetic": "/ɪˈkwɪp/",
-  "pos": "v.",
-  "meaning": "装备"
+  "meaning": "vt. 装备, 配备；[机] 设备, 装置；【标签】四级大纲",
+  "phonetic": "/i'kwip/",
+  "pos": ""
+ },
+ "equipment": {
+  "meaning": "n. 装备, 设备, 才能；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/i'kwipmәnt/",
+  "pos": ""
+ },
+ "equivalent": {
+  "meaning": "n. 同等物, 等价物, 相等物；a. 相等的, 相当的, 同意义的；[计] 等价的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/i'kwivәlәnt/",
+  "pos": ""
+ },
+ "era": {
+  "meaning": "n. 时代, 纪元, 时期；【标签】高频词、四级大纲",
+  "phonetic": "/'iәrә/",
+  "pos": ""
+ },
+ "erect": {
+  "meaning": "a. 直立的, 竖立的, 笔直的；vt. 使竖立, 使直立, 树立, 建立；vi. 勃起；【标签】四级大纲",
+  "phonetic": "/i'rekt/",
+  "pos": ""
+ },
+ "error": {
+  "meaning": "n. 错误, 过失, 失误, 误差；[计] 错误；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'erә/",
+  "pos": ""
+ },
+ "escape": {
+  "meaning": "n. 逃亡, 避难设备, 逃跑；vi. 逃脱, 避开, 溜走；vt. 逃避, 避免, 被...忘掉；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/i'skeip/",
+  "pos": ""
+ },
+ "especially": {
+  "meaning": "adv. 尤其, 特别, 格外；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/i'speʃәli/",
+  "pos": ""
+ },
+ "essay": {
+  "meaning": "n. 随笔, 短文, 评论, 企图；vt. 试图；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'esei. e'sei/",
+  "pos": ""
+ },
+ "essential": {
+  "meaning": "n. 要素, 要点, 本质；a. 必要的, 重要的, 本质的；[计] 本质冒险；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/i'senʃәl/",
+  "pos": ""
  },
  "establish": {
-  "phonetic": "/ɪˈstæblɪʃ/",
-  "pos": "v.",
-  "meaning": "建立"
+  "meaning": "vt. 建立, 确立, 制定；vi. 移植生长；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/i'stæbliʃ/",
+  "pos": ""
+ },
+ "establishment": {
+  "meaning": "n. 确立, 制定, 设施；[经] 企业, 公司, 商店；【标签】高频词、四级大纲",
+  "phonetic": "/i'stæbliʃmәnt/",
+  "pos": ""
  },
  "estimate": {
-  "phonetic": "/ˈestɪmeɪt/",
-  "pos": "v.",
-  "meaning": "估计"
+  "meaning": "n. 估计, 判断；vt. 估计, 评价, 判断；vi. 估计；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'estimeit/",
+  "pos": ""
+ },
+ "europe": {
+  "meaning": "n. 欧洲；【标签】高频词、四级大纲",
+  "phonetic": "/'juәrәp/",
+  "pos": ""
+ },
+ "european": {
+  "meaning": "n. 欧洲人；a. 欧洲的, 欧洲人的；【标签】高频词、四级大纲",
+  "phonetic": "/.juәrә'pi:әn/",
+  "pos": ""
+ },
+ "evaluate": {
+  "meaning": "vt. 评估, 评价, 赋值；【标签】高频词、四级大纲",
+  "phonetic": "/i'væljueit/",
+  "pos": ""
+ },
+ "evaporate": {
+  "meaning": "vi. 蒸发, 失去水分, 消失；vt. 使蒸发, 使脱水, 使消失；【标签】四级大纲",
+  "phonetic": "/i'væpәreit/",
+  "pos": ""
+ },
+ "eve": {
+  "meaning": "n. 前夕, 前夜；【标签】四级大纲",
+  "phonetic": "/i:v/",
+  "pos": ""
+ },
+ "even": {
+  "meaning": "a. 平坦的, 相等的, 连贯的, 均等的, 公平的, 偶数的, 平均的, 平衡的, 恰好的；vt. 使平坦, 使相等；vi. 变平, 成为相等；adv. 甚至, 实际上, 完全, 十分；n. 偶数, 偶校验；[计] 偶数, 偶校验；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'i:vәn/",
+  "pos": ""
+ },
+ "evening": {
+  "meaning": "n. 傍晚, 晚间, 末期；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'i:vniŋ/",
+  "pos": ""
+ },
+ "evenings": {
+  "meaning": "n. 每晚, 在任何晚上",
+  "phonetic": "/'i:vniŋz/",
+  "pos": ""
+ },
+ "event": {
+  "meaning": "n. 事件, 结果, 事情的进程, 竞赛项目；[计] 事件；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/i'vent/",
+  "pos": ""
  },
  "eventually": {
-  "phonetic": "/ɪˈventʃuəli/",
-  "pos": "adv.",
-  "meaning": "最终"
+  "meaning": "adv. 最后, 终于；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/i'ventʃuәli/",
+  "pos": ""
+ },
+ "ever": {
+  "meaning": "adv. 曾经, 究竟, 永远；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'evә/",
+  "pos": ""
+ },
+ "every": {
+  "meaning": "a. 每一, 所有的；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'evri/",
+  "pos": ""
+ },
+ "everybody": {
+  "meaning": "pron. 每个人, 人人；【标签】柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'evribɒdi/",
+  "pos": ""
+ },
+ "everyday": {
+  "meaning": "a. 每天的, 日常的, 平常的；【标签】四级大纲",
+  "phonetic": "/'evri'dei/",
+  "pos": ""
+ },
+ "everyone": {
+  "meaning": "pron. 每个人, 人人；[计] 系统中的一个组名；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'evriwʌn/",
+  "pos": ""
+ },
+ "everything": {
+  "meaning": "pron. 每件事物, 所有事物；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/'evriθiŋ/",
+  "pos": ""
+ },
+ "everywhere": {
+  "meaning": "adv. 各处, 到处；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/'evrihwєә/",
+  "pos": ""
  },
  "evidence": {
-  "phonetic": "/ˈevɪdəns/",
-  "pos": "n.",
-  "meaning": "证据"
+  "meaning": "n. 根据, 证据, 迹象；[经] 证据, 凭证；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'evidәns/",
+  "pos": ""
+ },
+ "evident": {
+  "meaning": "a. 显然的, 明显的；【标签】高频词、四级大纲",
+  "phonetic": "/'evidәnt/",
+  "pos": ""
+ },
+ "evil": {
+  "meaning": "n. 邪恶, 不幸, 罪恶；a. 邪恶的, 不幸的, 有害的, 讨厌的；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'i:vl/",
+  "pos": ""
+ },
+ "evolution": {
+  "meaning": "n. 进化, 发展, 进展, (气体)放出, 开方；【标签】高频词、四级大纲",
+  "phonetic": "/.i:vә'lu:ʃәn/",
+  "pos": ""
+ },
+ "evolve": {
+  "meaning": "vi. 进展, 进化, 展开；vt. 使发展, 使推断出, 使进化；【标签】高频词、四级大纲",
+  "phonetic": "/i'vɒlv/",
+  "pos": ""
+ },
+ "exact": {
+  "meaning": "a. 精确的, 准确的, 精密的；vt. 强求, 急需；【标签】牛津核心词、柯林斯4星、四级大纲",
+  "phonetic": "/ig'zækt/",
+  "pos": ""
+ },
+ "exactly": {
+  "meaning": "adv. 确切地, 精确地, 恰好, 完全地, 确实, 恰恰正是, 确实如此；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/i^'zæktli/",
+  "pos": ""
+ },
+ "exaggerate": {
+  "meaning": "v. 夸大, 夸张；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ig'zædʒәreit/",
+  "pos": ""
+ },
+ "exam": {
+  "meaning": "n. 考试, 测验；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ig'zæm/",
+  "pos": ""
+ },
+ "examination": {
+  "meaning": "n. 考试, 测验, 审查；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ig.zæmi'neiʃәn/",
+  "pos": ""
  },
  "examine": {
-  "phonetic": "/ɪɡˈzæmɪn/",
-  "pos": "v.",
-  "meaning": "检查"
+  "meaning": "v. 检查, 调查, 考试；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ig'zæmin/",
+  "pos": ""
+ },
+ "example": {
+  "meaning": "n. 例子, 样本, 实例；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ig'zæmpl/",
+  "pos": ""
+ },
+ "exams": {
+  "meaning": "n. 考试；检查（exam的复数）",
+  "phonetic": "/ig'zæm/",
+  "pos": ""
  },
  "exceed": {
-  "phonetic": "/ɪkˈsiːd/",
-  "pos": "v.",
-  "meaning": "超过"
+  "meaning": "vt. 超过, 超越, 胜过；vi. 超过其他；【标签】高频词、四级大纲",
+  "phonetic": "/ik'si:d/",
+  "pos": ""
+ },
+ "exceedingly": {
+  "meaning": "adv. 极端地, 极度地, 非常；【标签】四级大纲",
+  "phonetic": "/ik'si:diŋli/",
+  "pos": ""
+ },
+ "excellent": {
+  "meaning": "a. 优良的, 杰出的, 出色的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ekslәnt/",
+  "pos": ""
+ },
+ "except": {
+  "meaning": "vt. 除, 除外；vi. 反对；prep. 除了...之外, 若不是, 除非；conj. 只是；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ik'sept/",
+  "pos": ""
+ },
+ "exception": {
+  "meaning": "n. 例外, 除外, 异议；[计] 例外; 异常；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ik'sepʃәn/",
+  "pos": ""
+ },
+ "excess": {
+  "meaning": "n. 过度, 剩于, 超过, 超额；a. 过量的, 额外的；【标签】四级大纲",
+  "phonetic": "/ik'ses/",
+  "pos": ""
+ },
+ "excessive": {
+  "meaning": "a. 过度的, 过多的, 极端的；[法] 过度的, 过分的, 额外的；【标签】四级大纲",
+  "phonetic": "/ik'sesiv/",
+  "pos": ""
  },
  "exchange": {
-  "phonetic": "/ɪksˈtʃeɪndʒ/",
-  "pos": "v.",
-  "meaning": "交换"
+  "meaning": "n. 交换, (电话)交换局, 交换机, 汇兑, 交易所；v. 交换, 交易, 兑换；[计] 交换; 电话局；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/iks'tʃeindʒ/",
+  "pos": ""
+ },
+ "excite": {
+  "meaning": "vt. 刺激, 使兴奋, 激励；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ik'sait/",
+  "pos": ""
+ },
+ "exciting": {
+  "meaning": "a. 令人兴奋的, 刺激的；[电] 激磁；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ik'saitiŋ/",
+  "pos": ""
+ },
+ "exclaim": {
+  "meaning": "v. 大叫, 呼喊, 大声叫；【标签】四级大纲",
+  "phonetic": "/iks'kleim/",
+  "pos": ""
+ },
+ "exclude": {
+  "meaning": "vt. 除外, 排除, 排斥；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/iks'klu:d/",
+  "pos": ""
+ },
+ "exclusively": {
+  "meaning": "adv. 排他地, 仅仅, 专门, 只, 仅, 唯一地, 专有地；【标签】四级大纲",
+  "phonetic": "/ik'sklu:sivli/",
+  "pos": ""
+ },
+ "excursion": {
+  "meaning": "n. 远足, 游览圆, 短程旅行；【标签】四级大纲",
+  "phonetic": "/ik'skә:ʒәn/",
+  "pos": ""
+ },
+ "excuse": {
+  "meaning": "vt. 原谅, 申辩, 做为...的托辞；n. 致歉, 理由, 饶恕, 借口；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ik'skju:z/",
+  "pos": ""
+ },
+ "execute": {
+  "meaning": "vt. 执行, 实行, 完成, 处死, 制成；[计] 执行；【标签】四级大纲",
+  "phonetic": "/'eksikju:t/",
+  "pos": ""
+ },
+ "executive": {
+  "meaning": "n. 执行部门, 执行委员会, 执行者, 经理主管人员；a. 执行的, 善于执行的, 善于经营的；[计] 执行程序；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ig'zekjutiv/",
+  "pos": ""
+ },
+ "exercise": {
+  "meaning": "n. 行使, 执行, 运动, 练习, 作业；vt. 运用, 练习, 运动；vi. 练习, 锻炼；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'eksәsaiz/",
+  "pos": ""
+ },
+ "exert": {
+  "meaning": "vt. 发挥, 运用, 施以影响；[法] 施加, 产生, 行使；【标签】四级大纲",
+  "phonetic": "/ig'zә:t/",
+  "pos": ""
+ },
+ "exhaust": {
+  "meaning": "n. 排气, 排气装置, 废气；vt. 抽完, 用尽, 耗尽, 使精疲力尽；vi. 排气；【标签】四级大纲",
+  "phonetic": "/ig'zɒ:st/",
+  "pos": ""
+ },
+ "exhibit": {
+  "meaning": "n. 显示, 显现, 展览品, 陈列品, 展览；vt. 展现, 陈列, 展览；vi. 开展览会；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ig'zibit/",
+  "pos": ""
+ },
+ "exhibition": {
+  "meaning": "n. 表现, 展览会, 展览品；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.eksi'biʃәn/",
+  "pos": ""
+ },
+ "exist": {
+  "meaning": "vi. 存在, 生存, 发生；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ig'zist/",
+  "pos": ""
+ },
+ "existence": {
+  "meaning": "n. 存在, 生存；[法] 存在, 存在状态, 实体；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ig'zistәns/",
+  "pos": ""
+ },
+ "exit": {
+  "meaning": "n. 出口, 退场, 离去, 去世；vi. 退出, 脱离, 去世；[计] 退出; DOS内部命令:本命令用于退出当前的命令处理器(COMMAND.COM)；恢复前一个命令处理器；【标签】牛津核心词、四级大纲",
+  "phonetic": "/'eksit/",
+  "pos": ""
  },
  "expand": {
-  "phonetic": "/ɪkˈspænd/",
-  "pos": "v.",
-  "meaning": "扩大"
+  "meaning": "vt. 使膨胀, 详述, 扩张；vi. 张开, 发展；vt. 展开；[计] 展开; DOS外部命令:将原始DOS磁盘上的压缩文件解压缩并拷贝到硬盘上；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ik'spænd/",
+  "pos": ""
+ },
+ "expansion": {
+  "meaning": "n. 扩充, 开展, 膨胀；[计] 扩展；【标签】高频词、四级大纲",
+  "phonetic": "/ik'spænʃәn/",
+  "pos": ""
  },
  "expect": {
-  "phonetic": "/ɪkˈspekt/",
-  "pos": "v.",
-  "meaning": "期望"
+  "meaning": "vt. 预期, 盼望, 期待；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/iks'pekt/",
+  "pos": ""
+ },
+ "expectation": {
+  "meaning": "n. 期待, 指望, 展望；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.ekspek'teiʃәn/",
+  "pos": ""
  },
  "expense": {
-  "phonetic": "/ɪkˈspens/",
-  "pos": "n.",
-  "meaning": "费用"
+  "meaning": "n. 费用, 代价, 开支, 损失；[经] 费用, 开支, 将支出转为费用；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ik'spens/",
+  "pos": ""
+ },
+ "expensive": {
+  "meaning": "a. 贵的, 奢华的, 费用浩大的, 乱化钱的；[经] 高价的, 昂贵的, 浪费的；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ik'spensiv/",
+  "pos": ""
+ },
+ "experience": {
+  "meaning": "n. 经历, 经验, 体验；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ik'spiәriәns/",
+  "pos": ""
  },
  "experiment": {
-  "phonetic": "/ɪkˈsperɪmənt/",
-  "pos": "n.",
-  "meaning": "实验"
+  "meaning": "n. 实验, 试验, 实验仪器；vi. 实验, 尝试；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ik'sperimәnt/",
+  "pos": ""
+ },
+ "experimental": {
+  "meaning": "a. 实验的, 根据实验的；【标签】四级大纲",
+  "phonetic": "/ik.speri'mentәl/",
+  "pos": ""
  },
  "expert": {
-  "phonetic": "/ˈekspɜːrt/",
-  "pos": "n.",
-  "meaning": "专家"
+  "meaning": "n. 专家, 行家；a. 老练的, 内行的, 专门的；[计] 高级；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ekspә:t/",
+  "pos": ""
+ },
+ "explain": {
+  "meaning": "v. 解释, 说明；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ik'splein/",
+  "pos": ""
+ },
+ "explanation": {
+  "meaning": "n. 解释, 说明, 辩解, 表明；[经] 解释, 注释, 说明；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/.eksplә'neiʃәn/",
+  "pos": ""
+ },
+ "explode": {
+  "meaning": "vi. 爆炸, 爆发, 激增；vt. 使爆炸；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ik'splәud/",
+  "pos": ""
+ },
+ "exploit": {
+  "meaning": "n. 功绩, 勋绩；vt. 开发, 利用, 开拓, 剥削；【标签】四级大纲",
+  "phonetic": "/'eksplɒit/",
+  "pos": ""
  },
  "explore": {
-  "phonetic": "/ɪkˈsplɔːr/",
-  "pos": "v.",
-  "meaning": "探索"
+  "meaning": "v. 探险, 探测, 探究；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ik'splɒ:/",
+  "pos": ""
+ },
+ "explosion": {
+  "meaning": "n. 爆发, 激增, 爆炸(声)；【标签】牛津核心词、四级大纲",
+  "phonetic": "/ik'splәuʒәn/",
+  "pos": ""
+ },
+ "explosive": {
+  "meaning": "n. 炸药, 爆破音；a. 易爆发的, 爆炸的, 暴躁的；【标签】四级大纲",
+  "phonetic": "/ik'splәusiv/",
+  "pos": ""
+ },
+ "export": {
+  "meaning": "n. 输出品, 输出；vt. 输出, 出口；vi. 输出物资；[计] 导出；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ik'spɒ:t/",
+  "pos": ""
  },
  "expose": {
-  "phonetic": "/ɪkˈspoʊz/",
-  "pos": "v.",
-  "meaning": "暴露"
+  "meaning": "vt. 使暴露, 使曝光, 揭穿, 陈列；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ik'spәuz/",
+  "pos": ""
+ },
+ "exposure": {
+  "meaning": "n. 暴露, 揭发, 揭露；【标签】高频词、四级大纲",
+  "phonetic": "/ik'spәuʒә/",
+  "pos": ""
+ },
+ "express": {
+  "meaning": "n. 快车, 快递, 专使；a. 明确的, 丝毫不差的, 专门的, 快的；vt. 表达, 表示, 表露；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ik'spres/",
+  "pos": ""
+ },
+ "expression": {
+  "meaning": "n. 表达, 表现, 词语, 措辞；[计] 表达式；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ik'spreʃәn/",
+  "pos": ""
  },
  "extend": {
-  "phonetic": "/ɪkˈstend/",
-  "pos": "v.",
-  "meaning": "延长；扩展"
+  "meaning": "v. 扩充, 延伸, 伸展, 扩大；[计] 扩展；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ik'stend/",
+  "pos": ""
+ },
+ "extension": {
+  "meaning": "n. 延长, 扩充, 范围, 扩展名；a. 伸缩的；[计] 扩展名, 扩充名；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ik'stenʃәn/",
+  "pos": ""
+ },
+ "extensive": {
+  "meaning": "a. 广的, 广泛的, 多方面的；[经] 广大的, 扩大的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ik'stensiv/",
+  "pos": ""
+ },
+ "extent": {
+  "meaning": "n. 范围, 程度, 区域；[计] 范围；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ik'stent/",
+  "pos": ""
+ },
+ "exterior": {
+  "meaning": "n. 外部, 表面, 外貌；a. 外部的, 外在的, 表面的；【标签】四级大纲",
+  "phonetic": "/ik'stiәriә/",
+  "pos": ""
+ },
+ "external": {
+  "meaning": "n. 外部, 外面；a. 外部的, 客观的, 表面的；【标签】高频词、四级大纲",
+  "phonetic": "/ik'stә:nl/",
+  "pos": ""
+ },
+ "extra": {
+  "meaning": "n. 额外的事物, 另外的收费；a. 额外的, 特别的；adv. 额外地, 特别地, 非常地；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/'ekstrә/",
+  "pos": ""
+ },
+ "extraordinary": {
+  "meaning": "a. 非常的, 特别的, 非凡的；[经] 非常的, 特别的, 临时的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ik'strɒ:dәnәri/",
+  "pos": ""
+ },
+ "extreme": {
+  "meaning": "n. 极端, 末端；a. 极端的, 尽头的, 极度的, 偏激的；【标签】牛津核心词、高频词、四级大纲",
+  "phonetic": "/ik'stri:m/",
+  "pos": ""
+ },
+ "extremely": {
+  "meaning": "adv. 极端地, 非常地；【标签】牛津核心词、柯林斯4星、高频词、四级大纲",
+  "phonetic": "/ik'stri:mli/",
+  "pos": ""
+ },
+ "eye": {
+  "meaning": "n. 眼睛, 视力, 看；vt. 看, 注视；【标签】牛津核心词、柯林斯5星、高频词、四级大纲",
+  "phonetic": "/ai/",
+  "pos": ""
+ },
+ "eyesight": {
+  "meaning": "n. 视力, 目力；【标签】四级大纲",
+  "phonetic": "/'aisait/",
+  "pos": ""
  }
 }

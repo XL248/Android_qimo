@@ -5,40 +5,17 @@
     android:background="@color/f_bg"
     android:orientation="vertical">
 
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="56dp"
-        android:background="@color/f_primary"
-        android:gravity="center_vertical"
-        android:orientation="horizontal"
-        android:paddingStart="4dp"
-        android:paddingEnd="12dp">
-
-        <TextView
-            android:id="@+id/btn_back"
-            android:layout_width="44dp"
-            android:layout_height="match_parent"
-            android:gravity="center"
-            android:text="&lt;"
-            android:textColor="#FFFFFF"
-            android:textSize="22sp" />
-
-        <TextView
-            android:id="@+id/tv_bar_title"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:textColor="#FFFFFF"
-            android:textSize="17sp"
-            android:textStyle="bold" />
-    </LinearLayout>
+    <include layout="@layout/f_bar" />
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="#FFFFFF"
+        android:background="@color/f_card"
         android:orientation="vertical"
-        android:padding="12dp">
+        android:paddingStart="14dp"
+        android:paddingTop="12dp"
+        android:paddingEnd="14dp"
+        android:paddingBottom="12dp">
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -58,7 +35,7 @@
                 android:id="@+id/btn_play_full"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:background="@drawable/f_bg_chip"
+                android:background="@drawable/f_chip_off"
                 android:paddingStart="10dp"
                 android:paddingTop="5dp"
                 android:paddingEnd="10dp"
@@ -79,10 +56,10 @@
                 android:id="@+id/btn_play_sentence"
                 android:layout_width="56dp"
                 android:layout_height="44dp"
-                android:background="@drawable/f_bg_primary"
+                android:background="@drawable/f_btn_primary"
                 android:gravity="center"
                 android:text="▶"
-                android:textColor="#FFFFFF"
+                android:textColor="@color/f_white"
                 android:textSize="16sp" />
 
             <SeekBar
@@ -104,14 +81,14 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="6dp"
+            android:layout_marginTop="8dp"
             android:orientation="horizontal">
 
             <TextView
                 android:id="@+id/btn_loop"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:background="@drawable/f_bg_chip"
+                android:background="@drawable/f_chip_off"
                 android:paddingStart="10dp"
                 android:paddingTop="5dp"
                 android:paddingEnd="10dp"
@@ -125,7 +102,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="8dp"
-                android:background="@drawable/f_bg_chip"
+                android:background="@drawable/f_chip_off"
                 android:paddingStart="10dp"
                 android:paddingTop="5dp"
                 android:paddingEnd="10dp"
@@ -134,13 +111,20 @@
                 android:textColor="@color/f_primary"
                 android:textSize="11sp" />
         </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="12dp"
+            android:background="@color/f_line" />
     </LinearLayout>
 
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:fillViewport="true">
+        android:fillViewport="true"
+        android:scrollbars="none">
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -152,8 +136,8 @@
                 android:id="@+id/tv_sentence_en"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="@drawable/f_bg_card"
-                android:lineSpacingExtra="4dp"
+                android:background="@drawable/f_card"
+                android:lineSpacingExtra="5dp"
                 android:padding="14dp"
                 android:textColor="@color/f_text"
                 android:textSize="16sp" />
@@ -163,7 +147,9 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
-                android:lineSpacingExtra="3dp"
+                android:background="@drawable/f_card"
+                android:lineSpacingExtra="4dp"
+                android:padding="12dp"
                 android:textColor="@color/f_text_sub"
                 android:textSize="14sp"
                 android:visibility="gone" />
@@ -172,7 +158,7 @@
                 android:id="@+id/question_host"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
+                android:layout_marginTop="14dp"
                 android:orientation="vertical" />
 
             <LinearLayout
@@ -180,7 +166,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
-                android:background="@drawable/f_bg_card"
+                android:background="@drawable/f_card"
                 android:orientation="vertical"
                 android:padding="14dp"
                 android:visibility="gone">
@@ -208,43 +194,55 @@
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="#FFFFFF"
-        android:padding="12dp">
+        android:background="@color/f_card"
+        android:orientation="vertical">
 
-        <TextView
-            android:id="@+id/btn_prev_sentence"
-            android:layout_width="0dp"
-            android:layout_height="46dp"
-            android:layout_weight="1"
-            android:background="@drawable/f_bg_option"
-            android:gravity="center"
-            android:text="@string/f_prev"
-            android:textColor="@color/f_text"
-            android:textSize="14sp" />
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/f_line" />
 
-        <TextView
-            android:id="@+id/btn_submit_fine"
-            android:layout_width="0dp"
-            android:layout_height="46dp"
-            android:layout_marginStart="10dp"
-            android:layout_weight="1.4"
-            android:background="@drawable/f_bg_primary"
-            android:gravity="center"
-            android:text="@string/f_submit"
-            android:textColor="#FFFFFF"
-            android:textSize="15sp"
-            android:textStyle="bold" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="12dp">
 
-        <TextView
-            android:id="@+id/btn_next_sentence"
-            android:layout_width="0dp"
-            android:layout_height="46dp"
-            android:layout_marginStart="10dp"
-            android:layout_weight="1"
-            android:background="@drawable/f_bg_option"
-            android:gravity="center"
-            android:text="@string/f_next"
-            android:textColor="@color/f_text"
-            android:textSize="14sp" />
+            <TextView
+                android:id="@+id/btn_prev_sentence"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_weight="1"
+                android:background="@drawable/f_btn_outline"
+                android:gravity="center"
+                android:text="@string/f_prev"
+                android:textColor="@color/f_text"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/btn_submit_fine"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1.4"
+                android:background="@drawable/f_btn_primary"
+                android:gravity="center"
+                android:text="@string/f_submit"
+                android:textColor="@color/f_white"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/btn_next_sentence"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:background="@drawable/f_btn_outline"
+                android:gravity="center"
+                android:text="@string/f_next"
+                android:textColor="@color/f_text"
+                android:textSize="14sp" />
+        </LinearLayout>
     </LinearLayout>
 </LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 顶栏底色：比纯色多一层渐变，和状态栏拼在一起没有硬边 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:startColor="@color/f_primary"
+        android:endColor="#1B3283"
+        android:type="linear" />
+</shape>
